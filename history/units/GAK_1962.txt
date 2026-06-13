@@ -125,24 +125,3 @@ units = {
 		start_equipment_factor = 1
 	}
 }
-
-air_wings = {
-	576 = {
-		interceptor_equipment_1 = {
-			owner = "GAK"
-			amount = 25
-
-		}
-		name = "1. Air Squadron"
-		fighter_equipment_1 = {
-			owner = "GAK"
-			amount = 10
-		}
-		name = "2. Air Squadron"
-		CAS_equipment_1 = {
-			owner = "GAK"
-			amount = 10
-		}
-		name = "3. Air Squadron"
-	}
-}

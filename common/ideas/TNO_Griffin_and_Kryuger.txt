@@ -297,5 +297,20 @@ ideas = {
 				research_speed_factor = 0.20
 			}
 		}
+		GAK_the_united_rossatrist_front = {
+			on_add = { log = "[GetDateText]: [Root.GetName]: add idea GAK_the_united_rossatrist_front" }
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			picture = GAK_where_is_everyone
+			modifier = {
+				drift_defence_factor = 0.20
+				stability_factor = 0.15
+			}
+		}
 	}
 }

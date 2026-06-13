@@ -39,6 +39,14 @@ spriteTypes = {
 		texturefile = "gfx/interface/ideologies/ultranationalism_paradeus_system_subtype.png"
 	}
 	spriteType = {
+		name = "GFX_ideology_despotism_rossartrism_subtype"
+		texturefile = "gfx/interface/ideologies/GFX_ideology_despotism_rossartrism_subtype.png"
+	}
+	spriteType = {
+		name = "GFX_ideology_paternalism_rossartrism_subtype"
+		texturefile = "gfx/interface/ideologies/paternalism_rossartrism_subtype.png"
+	}
+	spriteType = {
 		name = "GFX_ideology_communist_rossartrism_subtype"
 		texturefile = "gfx/interface/ideologies/communist_rossartrism_subtype.png"
 	}

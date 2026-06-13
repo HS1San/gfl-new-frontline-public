@@ -624,13 +624,7 @@ guiTypes = {
 			quadTextureSprite ="GFX_country_selection_bg"
 		}
 
-		iconType = { # FALSE DAWN NEW -- BRAZIL
-			name = "country_selection_new_brazil"
-			position = { x = 102 y = 189 }
-			spriteType = "GFX_country_selection_new_big_shine"
-			pdx_tooltip = "BOOKMARK_BRAZIL_INFO"
-			pdx_tooltip_delayed = "BOOKMARK_BRAZIL_INFO_DELAYED"
-		}
+
 
 		containerWindowType = {
 			name ="countries"
@@ -660,6 +654,13 @@ guiTypes = {
 				spriteType = "GFX_country_selection_screen_blocker_big"
 				pdx_tooltip = "BOOKMARK_CANADA_BLOCKER"
 				pdx_tooltip_delayed = "BOOKMARK_CANADA_BLOCKER_DELAYED"
+			}
+			iconType = { # BRAZIL INFO
+				name = "country_selection_info_brazil"
+				position = { x = 87 y = 140 }
+				spriteType = "GFX_country_selection_alert_big_shine"
+				pdx_tooltip = "BOOKMARK_BRAZIL_INFO"
+				pdx_tooltip_delayed = "BOOKMARK_BRAZIL_INFO_DELAYED"
 			}
 			iconType = { # ITALY INFO
 				name = "country_selection_info_italy"
@@ -2117,7 +2118,7 @@ guiTypes = {
 					name = "name_textbox"
 					position = { x = 15 y = 6 }
 					font = "aldrich_18_outline"
-					maxWidth = 384
+					maxWidth = 364
 					maxHeight = 16
 					fixedsize = yes
 					format = left

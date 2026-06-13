@@ -22,7 +22,7 @@ on_actions = {
 			USA = {
 				##Variable Initiation
 				set_variable = { GDP = 397.644 } #in billions
-				set_variable = { GDP_growth = 6.75 } #as a percentage
+				set_variable = { GDP_growth = 6.9 } #as a percentage
 				set_variable = { income_tax_rate = 0.205 }
 				set_variable = { business_tax_rate = 0.25 }
 				set_variable = { poverty_rate = 28.4 }
@@ -45,8 +45,8 @@ on_actions = {
 			}
 			JAP = {
 				##Variable Initiation
-				set_variable = { GDP = 201.458 } #in billions
-				set_variable = { GDP_growth = 5.9 }
+				set_variable = { GDP = 200.330 } #in billions
+				set_variable = { GDP_growth = 6.1 }
 				set_variable = { income_tax_rate = 0.15 }
 				set_variable = { business_tax_rate = 0.25 }
 				set_variable = { poverty_rate = 29.2 }
@@ -84,35 +84,30 @@ on_actions = {
 			}
 			IND = {
 				##Variable Initiation
-				set_variable = { GDP = 35.629 } #in billions
-				set_variable = { GDP_growth = 3.1 }
+				set_variable = { GDP = 54.814 } #in billions
+				set_variable = { GDP_growth = 3.7 }
 				set_variable = { income_tax_rate = 0.125 }
 				set_variable = { business_tax_rate = 0.10 }
-				set_variable = { poverty_rate = 80 }
+				set_variable = { poverty_rate = 20 }
 				set_variable = { poverty_monthly_change = 0.1 }
 				set_variable = { money_reserves = 0.0 } #in billions
 				set_variable = { national_debt = 23.561 } #in billions
-				set_variable = { misc_income = 6.532 }
+				set_variable = { misc_income = 0.72 }
 				set_variable = { misc_costs = 0.532 }
-
-				set_temp_variable = { temp_credit_rating = 7 }
-				set_temp_variable = { temp_credit_rating_min = 7 }
-				set_temp_variable = { temp_credit_rating_max = 8 }
-				econ_initialize_credit_rating_system = yes
 
 				initiate_display_vars = yes
 			}
 			AZH = {
 				##Variable Initiation
-				set_variable = { GDP = 16.842 } #in billions
+				set_variable = { GDP = 24.842 } #in billions
 				set_variable = { GDP_growth = 0.3 }
 				set_variable = { income_tax_rate = 0.125 }
 				set_variable = { business_tax_rate = 0.10 }
-				set_variable = { poverty_rate = 70 }
+				set_variable = { poverty_rate = 20 }
 				set_variable = { poverty_monthly_change = 0.1 }
 				set_variable = { money_reserves = 0.0 } #in billions
 				set_variable = { national_debt = 17.265 } #in billions
-				set_variable = { misc_income = 8.637 }
+				set_variable = { misc_income = 4.637 }
 				set_variable = { misc_costs = 2.634 }
 
 				initiate_display_vars = yes
@@ -270,7 +265,7 @@ on_actions = {
 			GER = {
 				##Variable Initiation
 				set_variable = { GDP = 245.941 } #in billions
-				set_variable = { GDP_growth = 5.5 }
+				set_variable = { GDP_growth = 5.8 }
 				set_variable = { income_tax_rate = 0.224 }
 				set_variable = { business_tax_rate = 0.41 }
 				set_variable = { base_inflation_rate = 5.4 }
@@ -294,10 +289,10 @@ on_actions = {
 			BRG = {
 				##Variable Initiation
 				set_variable = { GDP = 23.997 } #in billions
-				set_variable = { GDP_growth = 6 }
+				set_variable = { GDP_growth = 0.2 }
 				set_variable = { income_tax_rate = 0.125 }
 				set_variable = { business_tax_rate = 0.10 }
-				set_variable = { base_inflation_rate = 2 }
+				set_variable = { base_inflation_rate = 7.1 }
 				set_variable = { poverty_rate = 72 }
 				set_variable = { poverty_monthly_change = 0.4 }
 				set_variable = { money_reserves = 0.0 } #in billions
@@ -316,14 +311,14 @@ on_actions = {
 			}
 			CHI = {
 				##Variable Initiation
-				set_variable = { GDP = 45.684 } #in billions
+				set_variable = { GDP = 59.923 } #in billions
 				set_variable = { GDP_growth = 8.0 }
 				set_variable = { income_tax_rate = 0.36 }
 				set_variable = { business_tax_rate = 0.245 }
-				set_variable = { poverty_rate = 92 }
+				set_variable = { poverty_rate = 77 }
 				set_variable = { poverty_monthly_change = 0.05 }
-				set_variable = { money_reserves = 0 } #in billions
-				set_variable = { national_debt = 47.418 } #in billions
+				set_variable = { money_reserves = 2.56 } #in billions
+				set_variable = { national_debt = 66.546 } #in billions
 				set_variable = { misc_income = 0.0 }
 				set_variable = { misc_costs = 0.0 }
 				set_variable = { base_inflation_rate = 2.6 }
@@ -337,14 +332,14 @@ on_actions = {
 			}
 			MAN = {
 				##Variable Initiation
-				set_variable = { GDP = 29.563 } #in billions
+				set_variable = { GDP = 39.000 } #in billions
 				set_variable = { GDP_growth = 4.0 }
 				set_variable = { income_tax_rate = 0.125 }
 				set_variable = { business_tax_rate = 0.10 }
-				set_variable = { poverty_rate = 72 }
+				set_variable = { poverty_rate = 56 }
 				set_variable = { poverty_monthly_change = 0.1 }
 				set_variable = { money_reserves = 0.0 } #in billions
-				set_variable = { national_debt = 27.482 } #in billions
+				set_variable = { national_debt = 32.332 } #in billions
 				set_variable = { misc_income = 0.0 }
 				set_variable = { misc_costs = 0.0 }
 				set_variable = { base_inflation_rate = 3.2 }
@@ -359,12 +354,12 @@ on_actions = {
 			}
 			GNG = {
 				##Variable Initiation
-				set_variable = { GDP = 16.968 } #in billions
+				set_variable = { GDP = 21.216 } #in billions
 				set_variable = { GDP_growth = 6.8 }
 				set_variable = { income_tax_rate = 0.15 }
 				set_variable = { business_tax_rate = 0.08 }
 				set_variable = { sales_tax_rate = 0.03 }
-				set_variable = { poverty_rate = 81 }
+				set_variable = { poverty_rate = 67 }
 				set_variable = { poverty_monthly_change = 0.20 }
 				set_variable = { money_reserves = 0.0 } #in billions
 				set_variable = { national_debt = 3.211 } #in billions
@@ -383,11 +378,11 @@ on_actions = {
 			}
 			MEN = {
 				##Variable Initiation
-				set_variable = { GDP = 2.047 } #in billions
+				set_variable = { GDP = 3.117 } #in billions
 				set_variable = { GDP_growth = 1.5 }
 				set_variable = { income_tax_rate = 0.125 }
 				set_variable = { business_tax_rate = 0.10 }
-				set_variable = { poverty_rate = 87 }
+				set_variable = { poverty_rate = 20 }
 				set_variable = { poverty_monthly_change = 0.1 }
 				set_variable = { money_reserves = 0.0 } #in billions
 				set_variable = { national_debt = 0.865 } #in billions
@@ -402,7 +397,7 @@ on_actions = {
 				set_variable = { GDP_growth = 1.2 }
 				set_variable = { income_tax_rate = 0.125 }
 				set_variable = { business_tax_rate = 0.10 }
-				set_variable = { poverty_rate = 66 }
+				set_variable = { poverty_rate = 20 }
 				set_variable = { poverty_monthly_change = 0.1 }
 				set_variable = { money_reserves = 0.0 } #in billions
 				set_variable = { national_debt = 0.856 } #in billions
@@ -417,7 +412,7 @@ on_actions = {
 				set_variable = { GDP_growth = 7.4 }
 				set_variable = { income_tax_rate = 0.125 }
 				set_variable = { business_tax_rate = 0.10 }
-				set_variable = { poverty_rate = 53 }
+				set_variable = { poverty_rate = 16 }
 				set_variable = { poverty_monthly_change = 0.1 }
 				set_variable = { money_reserves = 0.0 } #in billions
 				set_variable = { national_debt = 0.943 } #in billions
@@ -432,7 +427,7 @@ on_actions = {
 				set_variable = { GDP_growth = 1.4 }
 				set_variable = { income_tax_rate = 0.125 }
 				set_variable = { business_tax_rate = 0.10 }
-				set_variable = { poverty_rate = 83 }
+				set_variable = { poverty_rate = 20 }
 				set_variable = { poverty_monthly_change = 0.1 }
 				set_variable = { money_reserves = 0.0 } #in billions
 				set_variable = { national_debt = 0.237 } #in billions
@@ -444,10 +439,10 @@ on_actions = {
 			EGY = {
 				##Variable Initiation
 				set_variable = { GDP = 7.903 } #in billions
-				set_variable = { GDP_growth = 1.9 }
+				set_variable = { GDP_growth = 0.9 }
 				set_variable = { income_tax_rate = 0.125 }
 				set_variable = { business_tax_rate = 0.10 }
-				set_variable = { poverty_rate = 88 }
+				set_variable = { poverty_rate = 20 }
 				set_variable = { poverty_monthly_change = 0.1 }
 				set_variable = { money_reserves = 0.0 } #in billions
 				set_variable = { national_debt = 4.496 } #in billions
@@ -462,7 +457,7 @@ on_actions = {
 				set_variable = { GDP_growth = 1.4 }
 				set_variable = { income_tax_rate = 0.125 }
 				set_variable = { business_tax_rate = 0.10 }
-				set_variable = { poverty_rate = 93 }
+				set_variable = { poverty_rate = 20 }
 				set_variable = { poverty_monthly_change = 0.1 }
 				set_variable = { money_reserves = 0.0 } #in billions
 				set_variable = { national_debt = 4.952 } #in billions
@@ -473,8 +468,8 @@ on_actions = {
 			}
 			ITA = {
 				##Variable Initiation
-				set_variable = { GDP = 95.165 } #in billions
-				set_variable = { GDP_growth = 5.76 }
+				set_variable = { GDP = 95.035 } #in billions
+				set_variable = { GDP_growth = 4.76 }
 				set_variable = { income_tax_rate = 0.12 }
 				set_variable = { business_tax_rate = 0.15 }
 				set_variable = { poverty_rate = 20 }
@@ -519,11 +514,11 @@ on_actions = {
 			}
 			TUN = {
 				##Variable Initiation
-				set_variable = { GDP = 1.269 } #in billions
+				set_variable = { GDP = 1.169 } #in billions
 				set_variable = { GDP_growth = 4.24 }
 				set_variable = { income_tax_rate = 0.18 }
 				set_variable = { business_tax_rate = 0.18 }
-				set_variable = { poverty_rate = 86 }
+				set_variable = { poverty_rate = 70 }
 				set_variable = { poverty_monthly_change = 0.1 }
 				set_variable = { money_reserves = 0.0 } #in billions
 				set_variable = { national_debt = 0.673 } #in billions
@@ -572,7 +567,7 @@ on_actions = {
 					set_variable = { poverty_rate = 41.23 }
 					set_variable = { poverty_monthly_change = 0.04 }
 					set_variable = { money_reserves = 0.0 } #in billions
-					set_variable = { national_debt = 60.811 } #in billions
+					set_variable = { national_debt = 65.811 } #in billions
 
 					set_variable = { economic_centralization = 55 }
 
@@ -593,7 +588,7 @@ on_actions = {
 				set_variable = { GDP_growth = 3.6 }
 				set_variable = { income_tax_rate = 0.125 }
 				set_variable = { business_tax_rate = 0.10 }
-				set_variable = { poverty_rate = 93 }
+				set_variable = { poverty_rate = 20 }
 				set_variable = { poverty_monthly_change = 0.1 }
 				set_variable = { money_reserves = 0.0 } #in billions
 				set_variable = { national_debt = 0.0 } #in billions
@@ -609,7 +604,7 @@ on_actions = {
 				set_variable = { GDP_growth = 11.1 }
 				set_variable = { income_tax_rate = 0.125 }
 				set_variable = { business_tax_rate = 0.10 }
-				set_variable = { poverty_rate = 88 }
+				set_variable = { poverty_rate = 20 }
 				set_variable = { poverty_monthly_change = 0.1 }
 				set_variable = { money_reserves = 0.0 } #in billions
 				set_variable = { national_debt = 0 } #in billions
@@ -625,7 +620,7 @@ on_actions = {
 				set_variable = { GDP_growth = 11.0 }
 				set_variable = { income_tax_rate = 0.125 }
 				set_variable = { business_tax_rate = 0.10 }
-				set_variable = { poverty_rate = 86 }
+				set_variable = { poverty_rate = 20 }
 				set_variable = { poverty_monthly_change = 0.1 }
 				set_variable = { money_reserves = 0.0 } #in billions
 				set_variable = { national_debt = 0.739 } #in billions
@@ -638,13 +633,13 @@ on_actions = {
 			ROM = {
 				##Variable Initiation
 				set_variable = { GDP = 7.159 } #in billions
-				set_variable = { GDP_growth = 6.84 }
+				set_variable = { GDP_growth = 1.3 }
 				set_variable = { income_tax_rate = 0.125 }
 				set_variable = { business_tax_rate = 0.10 }
-				set_variable = { poverty_rate = 60 }
+				set_variable = { poverty_rate = 20 }
 				set_variable = { poverty_monthly_change = 0.1 }
 				set_variable = { money_reserves = 0.0 } #in billions
-				set_variable = { national_debt = 4.768 } #in billions
+				set_variable = { national_debt = 5.768 } #in billions
 				set_variable = { misc_income = 0.0 }
 				set_variable = { misc_costs = 0.0 }
 
@@ -656,7 +651,7 @@ on_actions = {
 				set_variable = { GDP_growth = 0.5 }
 				set_variable = { income_tax_rate = 0.1 }
 				set_variable = { business_tax_rate = 0.1 }
-				set_variable = { poverty_rate = 68 }
+				set_variable = { poverty_rate = 20 }
 				set_variable = { poverty_monthly_change = 0.1 }
 				set_variable = { money_reserves = 0.0 } #in billions
 				set_variable = { national_debt = 0.2 } #in billions
@@ -671,7 +666,7 @@ on_actions = {
 				set_variable = { GDP_growth = 0.9 }
 				set_variable = { income_tax_rate = 0.125 }
 				set_variable = { business_tax_rate = 0.10 }
-				set_variable = { poverty_rate = 56 }
+				set_variable = { poverty_rate = 20 }
 				set_variable = { poverty_monthly_change = 0.1 }
 				set_variable = { money_reserves = 0.0 } #in billions
 				set_variable = { national_debt = 10.291 } #in billions
@@ -701,7 +696,7 @@ on_actions = {
 				set_variable = { GDP_growth = 1.9 }
 				set_variable = { income_tax_rate = 0.125 }
 				set_variable = { business_tax_rate = 0.10 }
-				set_variable = { poverty_rate = 58 }
+				set_variable = { poverty_rate = 20 }
 				set_variable = { poverty_monthly_change = 0.1 }
 				set_variable = { money_reserves = 0.0 } #in billions
 				set_variable = { national_debt = 3.704 } #in billions
@@ -716,7 +711,7 @@ on_actions = {
 				set_variable = { GDP_growth = 0.3 }
 				set_variable = { income_tax_rate = 0.125 }
 				set_variable = { business_tax_rate = 0.10 }
-				set_variable = { poverty_rate = 72 }
+				set_variable = { poverty_rate = 20 }
 				set_variable = { poverty_monthly_change = 0.1 }
 				set_variable = { money_reserves = 0.0 } #in billions
 				set_variable = { national_debt = 1.266 } #in billions
@@ -731,7 +726,7 @@ on_actions = {
 				set_variable = { GDP_growth = 1.2 }
 				set_variable = { income_tax_rate = 0.125 }
 				set_variable = { business_tax_rate = 0.10 }
-				set_variable = { poverty_rate = 59 }
+				set_variable = { poverty_rate = 20 }
 				set_variable = { poverty_monthly_change = 0.1 }
 				set_variable = { money_reserves = 0.0 } #in billions
 				set_variable = { national_debt = 2.541 } #in billions
@@ -793,7 +788,7 @@ on_actions = {
 				set_variable = { GDP_growth = 7.6 }
 				set_variable = { income_tax_rate = 0.125 }
 				set_variable = { business_tax_rate = 0.10 }
-				set_variable = { poverty_rate = 34 }
+				set_variable = { poverty_rate = 20 }
 				set_variable = { poverty_monthly_change = 0.1 }
 				set_variable = { money_reserves = 0.0 } #in billions
 				set_variable = { national_debt = 3.602 } #in billions
@@ -839,11 +834,11 @@ on_actions = {
 
 			ANG = {
 				##Variable Initiation
-				set_variable = { GDP = 0.926 } #in billions
+				set_variable = { GDP = 0.726 } #in billions
 				set_variable = { GDP_growth = 4.3 }
 				set_variable = { income_tax_rate = 0.25 }
 				set_variable = { business_tax_rate = 0.10 }
-				set_variable = { poverty_rate = 90 }
+				set_variable = { poverty_rate = 83 }
 				set_variable = { poverty_monthly_change = 0.1 }
 				set_variable = { money_reserves = 0.0 } #in billions
 				set_variable = { national_debt = 0.301 } #in billions
@@ -866,7 +861,7 @@ on_actions = {
 				set_variable = { GDP_growth = 1.2 }
 				set_variable = { income_tax_rate = 0.125 }
 				set_variable = { business_tax_rate = 0.10 }
-				set_variable = { poverty_rate = 93 }
+				set_variable = { poverty_rate = 20 }
 				set_variable = { poverty_monthly_change = 0.1 }
 				set_variable = { money_reserves = 0.0 } #in billions
 				set_variable = { national_debt = 0.0 } #in billions
@@ -928,7 +923,7 @@ on_actions = {
 				set_variable = { GDP_growth = 0.9 }
 				set_variable = { income_tax_rate = 0.125 }
 				set_variable = { business_tax_rate = 0.10 }
-				set_variable = { poverty_rate = 90 }
+				set_variable = { poverty_rate = 20 }
 				set_variable = { poverty_monthly_change = 0.1 }
 				set_variable = { money_reserves = 0.0 } #in billions
 				set_variable = { national_debt = 1.415 } #in billions
@@ -939,11 +934,11 @@ on_actions = {
 			}
 			SHO = {
 				##Variable Initiation
-				set_variable = { GDP = 1.528 } #in billions
+				set_variable = { GDP = 1.228 } #in billions
 				set_variable = { GDP_growth = 1.5 }
 				set_variable = { income_tax_rate = 0.125 }
 				set_variable = { business_tax_rate = 0.10 }
-				set_variable = { poverty_rate = 80 }
+				set_variable = { poverty_rate = 20 }
 				set_variable = { poverty_monthly_change = 0.1 }
 				set_variable = { money_reserves = 0.0 } #in billions
 				set_variable = { national_debt = 0.672 } #in billions
@@ -1027,7 +1022,7 @@ on_actions = {
 				set_variable = { GDP_growth = 2.8 }
 				set_variable = { income_tax_rate = 0.125 }
 				set_variable = { business_tax_rate = 0.10 }
-				set_variable = { poverty_rate = 56 }
+				set_variable = { poverty_rate = 20 }
 				set_variable = { poverty_monthly_change = 0.1 }
 				set_variable = { money_reserves = 0.0 } #in billions
 				set_variable = { national_debt = 0.0 } #in billions
@@ -1042,8 +1037,7 @@ on_actions = {
 			AST = {
 				##Variable Initiation
 				set_variable = { GDP = 18.012 } #in billions
-				set_variable = { GDP_growth = 3.12 }
-				set_variable = { poverty_rate = 31.02 }
+				set_variable = { GDP_growth = 2.12 }
 				set_variable = { income_tax_rate = 0.2 }
 				set_variable = { business_tax_rate = 0.2 }
 				set_variable = { base_inflation_rate = 1.67 }
@@ -1054,8 +1048,7 @@ on_actions = {
 			NZL = {
 				##Variable Initiation
 				set_variable = { GDP = 4.972 } #in billions
-				set_variable = { GDP_growth = 3.45 }
-				set_variable = { poverty_rate = 31.02 }
+				set_variable = { GDP_growth = 1.45 }
 				set_variable = { income_tax_rate = 0.18 }
 				set_variable = { business_tax_rate = 0.2 }
 				set_variable = { base_inflation_rate = 1.34 }
@@ -1066,11 +1059,11 @@ on_actions = {
 			FIJ = {
 				##Variable Initiation
 				set_variable = { GDP = 0.072 } #in billions
-				set_variable = { GDP_growth = 3.45 }
-				set_variable = { poverty_rate = 51.02 }
+				set_variable = { GDP_growth = 2.45 }
 				set_variable = { income_tax_rate = 0.18 }
 				set_variable = { business_tax_rate = 0.2 }
 				set_variable = { base_inflation_rate = 1.34 }
+				set_variable = { national_debt = 1.542 } #in billions
 				initiate_display_vars = yes
 			}
 
@@ -1080,7 +1073,6 @@ on_actions = {
 				##Variable Initiation
 				set_variable = { GDP = 0.253 } #in billions
 				set_variable = { GDP_growth = 1.32 }
-				set_variable = { poverty_rate = 31.02 }
 				set_variable = { income_tax_rate = 0.2 }
 				set_variable = { business_tax_rate = 0.2 }
 				set_variable = { base_inflation_rate = 0.56 }
@@ -1133,9 +1125,9 @@ on_actions = {
 
 			FRS = {
 				##Variable Initiation
-				set_variable = { GDP = 68.174 } #in billions
-				set_variable = { GDP_growth = 6.21 }
-				set_variable = { base_inflation_rate = 3 }
+				set_variable = { GDP = 60.484 } #in billions
+				set_variable = { GDP_growth = 1 }
+				set_variable = { base_inflation_rate = 0.1 }
 				set_variable = { income_tax_rate = 0.30 }
 				set_variable = { business_tax_rate = 0.33 }
 				set_variable = { poverty_rate = 45.01 }
@@ -1225,7 +1217,7 @@ on_actions = {
 				set_variable = { income_tax_rate = 0.32 }
 				set_variable = { business_tax_rate = 0.19 }
 				set_variable = { base_inflation_rate = 0.8 }
-				set_variable = { poverty_rate = 67.34 }
+				set_variable = { poverty_rate = 28.34 }
 				set_variable = { poverty_monthly_change = 0.09 }
 				set_variable = { money_reserves = 0.0 } #in billions
 				set_variable = { national_debt = 1.112 } #in billions
@@ -1236,8 +1228,8 @@ on_actions = {
 			}
 
 			CAU = {
-				set_variable = { GDP = 10.722 } #in billions
-				set_variable = { GDP_growth = 8.6 }
+				set_variable = { GDP = 10.522 } #in billions
+				set_variable = { GDP_growth = 4.2 }
 				set_variable = { income_tax_rate = 0.31 }
 				set_variable = { business_tax_rate = 0.12 }
 				set_variable = { base_inflation_rate = 1.8 }
@@ -1255,13 +1247,12 @@ on_actions = {
 
 			LIB = {
 				##Variable Initiation
-				set_variable = { GDP = 0.212 } #in billions
+				set_variable = { GDP = 0.402 } #in billions
 				set_variable = { GDP_growth = 2.12 }
 				set_variable = { income_tax_rate = 0.22 }
 				set_variable = { business_tax_rate = 0.18 }
 				set_variable = { base_inflation_rate = 0.11 }
 				set_variable = { national_debt = 0.000 } #in billions
-				set_variable = { poverty_rate = 90 }
 				initiate_display_vars = yes
 			}
 
@@ -1273,7 +1264,6 @@ on_actions = {
 				set_variable = { business_tax_rate = 0.19 }
 				set_variable = { base_inflation_rate = 0.13 }
 				set_variable = { national_debt = 0.000 } #in billions
-				set_variable = { poverty_rate = 94 }
 				initiate_display_vars = yes
 			}
 
@@ -1285,7 +1275,6 @@ on_actions = {
 				set_variable = { business_tax_rate = 0.18 }
 				set_variable = { base_inflation_rate = 0.17 }
 				set_variable = { national_debt = 0.000 } #in billions
-				set_variable = { poverty_rate = 88 }
 				initiate_display_vars = yes
 			}
 
@@ -1297,7 +1286,6 @@ on_actions = {
 				set_variable = { business_tax_rate = 0.17 }
 				set_variable = { base_inflation_rate = 0.07 }
 				set_variable = { national_debt = 0.000 } #in billions
-				set_variable = { poverty_rate = 95 }
 				initiate_display_vars = yes
 			}
 
@@ -1309,7 +1297,6 @@ on_actions = {
 				set_variable = { business_tax_rate = 0.17 }
 				set_variable = { base_inflation_rate = 0.07 }
 				set_variable = { national_debt = 0.000 } #in billions
-				set_variable = { poverty_rate = 89 }
 				initiate_display_vars = yes
 			}
 
@@ -1321,7 +1308,6 @@ on_actions = {
 				set_variable = { business_tax_rate = 0.17 }
 				set_variable = { base_inflation_rate = 0.07 }
 				set_variable = { national_debt = 0.000 } #in billions
-				set_variable = { poverty_rate = 95 }
 				initiate_display_vars = yes
 			}
 
@@ -1333,7 +1319,6 @@ on_actions = {
 				set_variable = { business_tax_rate = 0.18 }
 				set_variable = { base_inflation_rate = 0.11 }
 				set_variable = { national_debt = 0.000 } #in billions
-				set_variable = { poverty_rate = 90 }
 				initiate_display_vars = yes
 			}
 
@@ -1345,7 +1330,6 @@ on_actions = {
 				set_variable = { business_tax_rate = 0.17 }
 				set_variable = { base_inflation_rate = 0.07 }
 				set_variable = { national_debt = 0.000 } #in billions
-				set_variable = { poverty_rate = 95 }
 				initiate_display_vars = yes
 			}
 
@@ -1357,7 +1341,6 @@ on_actions = {
 				set_variable = { business_tax_rate = 0.17 }
 				set_variable = { base_inflation_rate = 0.07 }
 				set_variable = { national_debt = 0.000 } #in billions
-				set_variable = { poverty_rate = 97 }
 				initiate_display_vars = yes
 			}
 
@@ -1369,7 +1352,6 @@ on_actions = {
 				set_variable = { business_tax_rate = 0.17 }
 				set_variable = { base_inflation_rate = 0.07 }
 				set_variable = { national_debt = 0.000 } #in billions
-				set_variable = { poverty_rate = 95 }
 				initiate_display_vars = yes
 			}
 
@@ -1380,7 +1362,6 @@ on_actions = {
 				set_variable = { income_tax_rate = 0.20 }
 				set_variable = { business_tax_rate = 0.17 }
 				set_variable = { base_inflation_rate = 0.12 }
-				set_variable = { poverty_rate = 93 }
 				initiate_display_vars = yes
 			}
 
@@ -1391,7 +1372,6 @@ on_actions = {
 				set_variable = { income_tax_rate = 0.18 }
 				set_variable = { business_tax_rate = 0.17 }
 				set_variable = { base_inflation_rate = 0.07 }
-				set_variable = { poverty_rate = 96 }
 				initiate_display_vars = yes
 			}
 
@@ -1402,7 +1382,6 @@ on_actions = {
 				set_variable = { income_tax_rate = 0.18 }
 				set_variable = { business_tax_rate = 0.17 }
 				set_variable = { base_inflation_rate = 0.07 }
-				set_variable = { poverty_rate = 95 }
 				initiate_display_vars = yes
 			}
 
@@ -1413,7 +1392,6 @@ on_actions = {
 				set_variable = { income_tax_rate = 0.18 }
 				set_variable = { business_tax_rate = 0.17 }
 				set_variable = { base_inflation_rate = 0.07 }
-				set_variable = { poverty_rate = 90 }
 				initiate_display_vars = yes
 			}
 
@@ -1424,7 +1402,6 @@ on_actions = {
 				set_variable = { income_tax_rate = 0.18 }
 				set_variable = { business_tax_rate = 0.17 }
 				set_variable = { base_inflation_rate = 0.07 }
-				set_variable = { poverty_rate = 91 }
 				initiate_display_vars = yes
 			}
 
@@ -1435,7 +1412,6 @@ on_actions = {
 				set_variable = { income_tax_rate = 0.18 }
 				set_variable = { business_tax_rate = 0.17 }
 				set_variable = { base_inflation_rate = 0.07 }
-				set_variable = { poverty_rate = 89 }
 				initiate_display_vars = yes
 			}
 
@@ -1446,7 +1422,6 @@ on_actions = {
 				set_variable = { income_tax_rate = 0.18 }
 				set_variable = { business_tax_rate = 0.17 }
 				set_variable = { base_inflation_rate = 0.07 }
-				set_variable = { poverty_rate = 90 }
 				initiate_display_vars = yes
 			}
 
@@ -1455,11 +1430,10 @@ on_actions = {
 			BLZ = {
 				##Variable Initiation
 				set_variable = { GDP = 0.028 } #in billions
-				set_variable = { GDP_growth = 1 }
+				set_variable = { GDP_growth = 0.08 }
 				set_variable = { income_tax_rate = 0.18 }
 				set_variable = { business_tax_rate = 0.17 }
 				set_variable = { base_inflation_rate = 0.07 }
-				set_variable = { poverty_rate = 67 }
 				initiate_display_vars = yes
 			}
 
@@ -1470,40 +1444,36 @@ on_actions = {
 				set_variable = { income_tax_rate = 0.18 }
 				set_variable = { business_tax_rate = 0.17 }
 				set_variable = { base_inflation_rate = 0.31 }
-				set_variable = { poverty_rate = 51 }
 				initiate_display_vars = yes
 			}
 
 			GUA = {
 				##Variable Initiation
 				set_variable = { GDP = 2.011 } #in billions
-				set_variable = { GDP_growth = 2.85 }
+				set_variable = { GDP_growth = 0.35 }
 				set_variable = { income_tax_rate = 0.18 }
 				set_variable = { business_tax_rate = 0.17 }
 				set_variable = { base_inflation_rate = 0.31 }
-				set_variable = { poverty_rate = 57 }
 				initiate_display_vars = yes
 			}
 
 			NIC = {
 				##Variable Initiation
 				set_variable = { GDP = 0.665 } #in billions
-				set_variable = { GDP_growth = 2.08 }
+				set_variable = { GDP_growth = 0.08 }
 				set_variable = { income_tax_rate = 0.18 }
 				set_variable = { business_tax_rate = 0.17 }
 				set_variable = { base_inflation_rate = 0.07 }
-				set_variable = { poverty_rate = 69 }
 				initiate_display_vars = yes
 			}
 
 			COS = {
 				##Variable Initiation
 				set_variable = { GDP = 0.741 } #in billions
-				set_variable = { GDP_growth = 3.08 }
+				set_variable = { GDP_growth = 0.08 }
 				set_variable = { income_tax_rate = 0.18 }
 				set_variable = { business_tax_rate = 0.17 }
 				set_variable = { base_inflation_rate = 0.07 }
-				set_variable = { poverty_rate = 67 }
 				initiate_display_vars = yes
 			}
 
@@ -1514,29 +1484,26 @@ on_actions = {
 				set_variable = { income_tax_rate = 0.18 }
 				set_variable = { business_tax_rate = 0.17 }
 				set_variable = { base_inflation_rate = 0.07 }
-				set_variable = { poverty_rate = 61 }
 				initiate_display_vars = yes
 			}
 
 			ELS = {
 				##Variable Initiation
 				set_variable = { GDP = 1.107 } #in billions
-				set_variable = { GDP_growth = 4.58 }
+				set_variable = { GDP_growth = 3.08 }
 				set_variable = { income_tax_rate = 0.18 }
 				set_variable = { business_tax_rate = 0.17 }
 				set_variable = { base_inflation_rate = 0.07 }
-				set_variable = { poverty_rate = 65 }
 				initiate_display_vars = yes
 			}
 
 			PAN = {
 				##Variable Initiation
 				set_variable = { GDP = 0.586 } #in billions
-				set_variable = { GDP_growth = 2.38 }
+				set_variable = { GDP_growth = 0.08 }
 				set_variable = { income_tax_rate = 0.18 }
 				set_variable = { business_tax_rate = 0.17 }
 				set_variable = { base_inflation_rate = 0.07 }
-				set_variable = { poverty_rate = 66 }
 				initiate_display_vars = yes
 			}
 
@@ -1566,7 +1533,7 @@ on_actions = {
 				set_variable = { income_tax_rate = 0.14 }
 				set_variable = { business_tax_rate = 0.08 }
 				set_variable = { poverty_rate = 62 }
-				set_variable = { poverty_monthly_change = 0.31 }
+				set_variable = { poverty_monthly_change = 0.4 }
 				set_variable = { money_reserves = 0.0 } #in billions
 				set_variable = { national_debt = 9.020 } #in billions
 				set_variable = { misc_income = 0.2 }
@@ -1579,82 +1546,11 @@ on_actions = {
 
 				set_temp_variable = { temp_credit_rating = 4 }
 				set_temp_variable = { temp_credit_rating_min = 3 }
-				set_temp_variable = { temp_credit_rating_max = 9 }
+				set_temp_variable = { temp_credit_rating_max = 10 }
 				econ_initialize_credit_rating_system = yes
 
 				initiate_display_vars = yes
 			}
-			
-			BRR = {
-				set_variable = { GDP = 32.060 } #in billions
-				set_variable = { GDP_growth = 8.2 }
-				set_variable = { income_tax_rate = 0.3 }
-				set_variable = { business_tax_rate = 0.3 }
-				set_variable = { poverty_rate = 68.2 }
-				set_variable = { poverty_monthly_change = 0.1 }
-				set_variable = { money_reserves = 0.0 } #in billions
-				set_variable = { national_debt = 3.2 } #in billions
-				set_variable = { misc_income = 0.2 }
-				set_variable = { misc_costs = 0.05 }
-				set_variable = { base_inflation_rate = 6.3 }
-
-				set_variable = { economic_centralization = 100 }
-
-				set_temp_variable = { temp_credit_rating = 3 }
-				set_temp_variable = { temp_credit_rating_min = 2 }
-				set_temp_variable = { temp_credit_rating_max = 5 }
-				econ_initialize_credit_rating_system = yes
-				
-				initiate_display_vars = yes
-			}
-			
-			CAS = {
-				set_variable = { GDP = 21.060 } #in billions
-				set_variable = { GDP_growth = 4.2 }
-				set_variable = { income_tax_rate = 0.2 }
-				set_variable = { business_tax_rate = 0.2 }
-				set_variable = { poverty_rate = 68.2 }
-				set_variable = { poverty_monthly_change = 0.1 }
-				set_variable = { money_reserves = 0.0 } #in billions
-				set_variable = { national_debt = 3.2 } #in billions
-				set_variable = { misc_income = 0.2 }
-				set_variable = { misc_costs = 0.05 }
-				set_variable = { base_inflation_rate = 2.3 }
-
-				set_variable = { economic_centralization = 80 }
-
-				set_temp_variable = { temp_credit_rating = 4 }
-				set_temp_variable = { temp_credit_rating_min = 2 }
-				set_temp_variable = { temp_credit_rating_max = 6 }
-				econ_initialize_credit_rating_system = yes
-				
-				initiate_display_vars = yes
-			}
-			
-			GUN = {
-				set_variable = { GDP = 15.060 } #in billions
-				set_variable = { GDP_growth = 2.2 }
-				set_variable = { income_tax_rate = 0.05 }
-				set_variable = { business_tax_rate = 0.2 }
-				set_variable = { poverty_rate = 64.2 }
-				set_variable = { poverty_monthly_change = 0.04 }
-				set_variable = { money_reserves = 0.0 } #in billions
-				set_variable = { national_debt = 7.2 } #in billions
-				set_variable = { misc_income = 0.2 }
-				set_variable = { misc_costs = 0.05 }
-				set_variable = { base_inflation_rate = 1.3 }
-
-				set_variable = { economic_centralization = 45 }
-
-				set_temp_variable = { temp_credit_rating = 3 }
-				set_temp_variable = { temp_credit_rating_min = 2 }
-				set_temp_variable = { temp_credit_rating_max = 6 }
-				econ_initialize_credit_rating_system = yes
-				
-				initiate_display_vars = yes
-			}
-			
-			ZZZ = { SA_calculate_balance_of_power = yes } # need to do this after economic startup
 
 			CHL = {
 				##Variable Initiation
@@ -1697,8 +1593,7 @@ on_actions = {
 				set_variable = { income_tax_rate = 0.2 }
 				set_variable = { business_tax_rate = 0.2 }
 				set_variable = { base_inflation_rate = 1.5 }
-				set_variable = { poverty_rate = 73 }
-				set_variable = { misc_income = 0.15 }
+				set_variable = { poverty_rate = 58 }
 				initiate_display_vars = yes
 			}
 			CLC = {
@@ -1715,8 +1610,7 @@ on_actions = {
 			VEN = {
 				##Variable Initiation
 				set_variable = { GDP = 12.049 } #in billions
-				set_variable = { GDP_growth = 5.86 }
-				set_variable = { poverty_rate = 41.02 }
+				set_variable = { GDP_growth = 1.86 }
 				set_variable = { income_tax_rate = 0.2 }
 				set_variable = { business_tax_rate = 0.19 }
 				set_variable = { base_inflation_rate = 1.67 }
@@ -1727,7 +1621,6 @@ on_actions = {
 				##Variable Initiation
 				set_variable = { GDP = 2.289 } #in billions
 				set_variable = { GDP_growth = 1.56 }
-				set_variable = { poverty_rate = 68.02 }
 				set_variable = { income_tax_rate = 0.2 }
 				set_variable = { business_tax_rate = 0.19 }
 				set_variable = { base_inflation_rate = 1.40 }
@@ -1761,7 +1654,7 @@ on_actions = {
 				set_variable = { income_tax_rate = 0.2 }
 				set_variable = { business_tax_rate = 0.2 }
 				set_variable = { base_inflation_rate = 0.56 }
-				set_variable = { poverty_rate = 84 }
+				set_variable = { poverty_rate = 70 }
 
 				set_variable = { economic_centralization = 15 }
 
@@ -1815,8 +1708,8 @@ on_actions = {
 
 			SUR = {
 				##Variable Initiation
-				set_variable = { GDP = 0.240 } #in billions
-				set_variable = { GDP_growth = 5.22 }
+				set_variable = { GDP = 0.087 } #in billions
+				set_variable = { GDP_growth = 1.22 }
 				set_variable = { income_tax_rate = 0.2 }
 				set_variable = { business_tax_rate = 0.2 }
 				set_variable = { base_inflation_rate = 0.51 }
@@ -1888,7 +1781,7 @@ on_actions = {
 			STC = {
 				##Variable Initiation
 				set_variable = { GDP = 0.153 } #in billions
-				set_variable = { GDP_growth = 6.51 }
+				set_variable = { GDP_growth = 2.51 }
 				set_variable = { base_inflation_rate = 0.62 }
 				set_variable = { income_tax_rate = 0.22 }
 				set_variable = { business_tax_rate = 0.30 }
@@ -1948,10 +1841,11 @@ on_actions = {
 			}
 
 			SIC = {
+				set_variable = { GDP = 3.42 } #in billions
 				set_variable = { GDP_growth = 2.8 }
 				set_variable = { income_tax_rate = 0.125 }
 				set_variable = { business_tax_rate = 0.10 }
-				set_variable = { poverty_rate = 88 }
+				set_variable = { poverty_rate = 20 }
 				set_variable = { poverty_monthly_change = 0.1 }
 				set_variable = { money_reserves = 0.0 } #in billions
 				set_variable = { national_debt = 0.0 } #in billions
@@ -1966,7 +1860,7 @@ on_actions = {
 				set_variable = { GDP_growth = 8.4 }
 				set_variable = { income_tax_rate = 0.125 }
 				set_variable = { business_tax_rate = 0.10 }
-				set_variable = { poverty_rate = 60 }
+				set_variable = { poverty_rate = 20 }
 				set_variable = { poverty_monthly_change = 0.1 }
 				set_variable = { money_reserves = 0.0 } #in billions
 				set_variable = { national_debt = 0.0 } #in billions
@@ -1978,10 +1872,10 @@ on_actions = {
 
 			VIN = {
 				set_variable = { GDP = 6.145 } #in billions
-				set_variable = { GDP_growth = 7.4 }
+				set_variable = { GDP_growth = 3.4 }
 				set_variable = { income_tax_rate = 0.125 }
 				set_variable = { business_tax_rate = 0.10 }
-				set_variable = { poverty_rate = 86 }
+				set_variable = { poverty_rate = 20 }
 				set_variable = { poverty_monthly_change = 0.1 }
 				set_variable = { money_reserves = 0.0 } #in billions
 				set_variable = { national_debt = 0.0 } #in billions
@@ -1995,7 +1889,7 @@ on_actions = {
 				set_variable = { GDP_growth = 1.4 }
 				set_variable = { income_tax_rate = 0.03 }
 				set_variable = { business_tax_rate = 0.2 }
-				set_variable = { poverty_rate = 90 }
+				set_variable = { poverty_rate = 80 }
 				set_variable = { poverty_monthly_change = 0.1 }
 				set_variable = { money_reserves = 0.0 } #in billions
 				set_variable = { national_debt = 0.0 } #in billions
@@ -2018,7 +1912,7 @@ on_actions = {
 				set_variable = { base_inflation_rate = 5.48 }
 				set_variable = { income_tax_rate = 0.125 }
 				set_variable = { business_tax_rate = 0.10 }
-				set_variable = { poverty_rate = 73 }
+				set_variable = { poverty_rate = 20 }
 				set_variable = { poverty_monthly_change = 0.1 }
 				set_variable = { money_reserves = 0.0 } #in billions
 				set_variable = { national_debt = 0.0 } #in billions
@@ -2034,7 +1928,7 @@ on_actions = {
 				set_variable = { base_inflation_rate = 2.3 }
 				set_variable = { income_tax_rate = 0.125 }
 				set_variable = { business_tax_rate = 0.10 }
-				set_variable = { poverty_rate = 75 }
+				set_variable = { poverty_rate = 20 }
 				set_variable = { poverty_monthly_change = 0.1 }
 				set_variable = { money_reserves = 0.0 } #in billions
 				set_variable = { national_debt = 0.0 } #in billions
@@ -2050,7 +1944,7 @@ on_actions = {
 				set_variable = { base_inflation_rate = 3 }
 				set_variable = { income_tax_rate = 0.125 }
 				set_variable = { business_tax_rate = 0.10 }
-				set_variable = { poverty_rate = 71 }
+				set_variable = { poverty_rate = 20 }
 				set_variable = { poverty_monthly_change = 0.1 }
 				set_variable = { money_reserves = 0.0 } #in billions
 				set_variable = { national_debt = 0.0 } #in billions
@@ -2065,7 +1959,7 @@ on_actions = {
 				set_variable = { GDP_growth = 4.2 }
 				set_variable = { income_tax_rate = 0.125 }
 				set_variable = { business_tax_rate = 0.10 }
-				set_variable = { poverty_rate = 84 }
+				set_variable = { poverty_rate = 20 }
 				set_variable = { poverty_monthly_change = 0.1 }
 				set_variable = { money_reserves = 0.0 } #in billions
 				set_variable = { national_debt = 0.0 } #in billions
@@ -2080,7 +1974,7 @@ on_actions = {
 				set_variable = { GDP_growth = 3.7 }
 				set_variable = { income_tax_rate = 0.125 }
 				set_variable = { business_tax_rate = 0.10 }
-				set_variable = { poverty_rate = 69 }
+				set_variable = { poverty_rate = 20 }
 				set_variable = { poverty_monthly_change = 0.1 }
 				set_variable = { money_reserves = 0.0 } #in billions
 				set_variable = { national_debt = 0.0 } #in billions
@@ -2091,11 +1985,11 @@ on_actions = {
 			}
 
 			GUZ = {
-				set_variable = { GDP = 1.171 } #in billions
+				set_variable = { GDP = 1.468 } #in billions
 				set_variable = { GDP_growth = 1.4 }
 				set_variable = { income_tax_rate = 0.125 }
 				set_variable = { business_tax_rate = 0.10 }
-				set_variable = { poverty_rate = 90 }
+				set_variable = { poverty_rate = 20 }
 				set_variable = { poverty_monthly_change = 0.1 }
 				set_variable = { money_reserves = 0.0 } #in billions
 				set_variable = { national_debt = 0.0 } #in billions
@@ -2106,14 +2000,14 @@ on_actions = {
 			}
 
 			YUN = {
-				set_variable = { GDP = 1.318 } #in billions
+				set_variable = { GDP = 2.022 } #in billions
 				set_variable = { GDP_growth = 2.1 }
 				set_variable = { income_tax_rate = 0.41 }
 				set_variable = { business_tax_rate = 0.27 }
-				set_variable = { poverty_rate = 93 }
+				set_variable = { poverty_rate = 71 }
 				set_variable = { poverty_monthly_change = 0.1 }
 				set_variable = { money_reserves = 0.0 } #in billions
-				set_variable = { national_debt = 0.982 } #in billions
+				set_variable = { national_debt = 1.30 } #in billions
 				set_variable = { misc_income = 0.41 }
 				set_variable = { misc_costs = 0.2 }
 				set_variable = { base_inflation_rate = 1.3 }
@@ -2127,11 +2021,11 @@ on_actions = {
 			}
 
 			SHX = {
-				set_variable = { GDP = 3.055 } #in billions
+				set_variable = { GDP = 3.707 } #in billions
 				set_variable = { GDP_growth = 1.2 }
 				set_variable = { income_tax_rate = 0.125 }
 				set_variable = { business_tax_rate = 0.10 }
-				set_variable = { poverty_rate = 91 }
+				set_variable = { poverty_rate = 20 }
 				set_variable = { poverty_monthly_change = 0.1 }
 				set_variable = { money_reserves = 0.0 } #in billions
 				set_variable = { national_debt = 0.0 } #in billions
@@ -2142,11 +2036,11 @@ on_actions = {
 			}
 
 			GUX = {
-				set_variable = { GDP = 1.637 } #in billions
+				set_variable = { GDP = 2.654 } #in billions
 				set_variable = { GDP_growth = 1.6 }
 				set_variable = { income_tax_rate = 0.125 }
 				set_variable = { business_tax_rate = 0.10 }
-				set_variable = { poverty_rate = 89 }
+				set_variable = { poverty_rate = 20 }
 				set_variable = { poverty_monthly_change = 0.1 }
 				set_variable = { money_reserves = 0.0 } #in billions
 				set_variable = { national_debt = 0.0 } #in billions
@@ -2157,11 +2051,11 @@ on_actions = {
 			}
 
 			GAN = {
-				set_variable = { GDP = 1.386 } #in billions
+				set_variable = { GDP = 2.140 } #in billions
 				set_variable = { GDP_growth = 0.15 }
 				set_variable = { income_tax_rate = 0.125 }
 				set_variable = { business_tax_rate = 0.10 }
-				set_variable = { poverty_rate = 90 }
+				set_variable = { poverty_rate = 20 }
 				set_variable = { poverty_monthly_change = 0.1 }
 				set_variable = { money_reserves = 0.0 } #in billions
 				set_variable = { national_debt = 0.0 } #in billions
@@ -2172,11 +2066,11 @@ on_actions = {
 			}
 
 			XIN = {
-				set_variable = { GDP = 0.885 } #in billions
+				set_variable = { GDP = 1.358 } #in billions
 				set_variable = { GDP_growth = 1.8 }
 				set_variable = { income_tax_rate = 0.125 }
 				set_variable = { business_tax_rate = 0.10 }
-				set_variable = { poverty_rate = 93 }
+				set_variable = { poverty_rate = 20 }
 				set_variable = { poverty_monthly_change = 0.1 }
 				set_variable = { money_reserves = 0.0 } #in billions
 				set_variable = { national_debt = 0.0 } #in billions
@@ -2187,11 +2081,11 @@ on_actions = {
 			}
 
 			CYL = {
-				set_variable = { GDP = 1.423 } #in billions
+				set_variable = { GDP = 2.846 } #in billions
 				set_variable = { GDP_growth = 3.2 }
 				set_variable = { income_tax_rate = 0.125 }
 				set_variable = { business_tax_rate = 0.10 }
-				set_variable = { poverty_rate = 80 }
+				set_variable = { poverty_rate = 20 }
 				set_variable = { poverty_monthly_change = 0.1 }
 				set_variable = { money_reserves = 0.0 } #in billions
 				set_variable = { national_debt = 0.0 } #in billions
@@ -2206,7 +2100,7 @@ on_actions = {
 				set_variable = { GDP_growth = 2.3 }
 				set_variable = { income_tax_rate = 0.125 }
 				set_variable = { business_tax_rate = 0.10 }
-				set_variable = { poverty_rate = 84 }
+				set_variable = { poverty_rate = 20 }
 				set_variable = { poverty_monthly_change = 0.1 }
 				set_variable = { money_reserves = 0.0 } #in billions
 				set_variable = { national_debt = 0.0 } #in billions
@@ -2217,11 +2111,11 @@ on_actions = {
 			}
 
 			KLT = {
-				set_variable = { GDP = 0.062 } #in billions
+				set_variable = { GDP = 0.104 } #in billions
 				set_variable = { GDP_growth = 2.3 }
 				set_variable = { income_tax_rate = 0.125 }
 				set_variable = { business_tax_rate = 0.10 }
-				set_variable = { poverty_rate = 87 }
+				set_variable = { poverty_rate = 20 }
 				set_variable = { poverty_monthly_change = 0.1 }
 				set_variable = { money_reserves = 0.0 } #in billions
 				set_variable = { national_debt = 0.0 } #in billions
@@ -2236,7 +2130,7 @@ on_actions = {
 				set_variable = { GDP_growth = 2.3 }
 				set_variable = { income_tax_rate = 0.125 }
 				set_variable = { business_tax_rate = 0.10 }
-				set_variable = { poverty_rate = 84 }
+				set_variable = { poverty_rate = 20 }
 				set_variable = { poverty_monthly_change = 0.1 }
 				set_variable = { money_reserves = 0.0 } #in billions
 				set_variable = { national_debt = 0.0 } #in billions
@@ -2249,11 +2143,11 @@ on_actions = {
 			## Central Asia
 
 			TRK = {
-				set_variable = { GDP = 0.393 } #in billions
+				set_variable = { GDP = 0.573 } #in billions
 				set_variable = { GDP_growth = 2.3 }
 				set_variable = { income_tax_rate = 0.125 }
 				set_variable = { business_tax_rate = 0.10 }
-				set_variable = { poverty_rate = 87 }
+				set_variable = { poverty_rate = 20 }
 				set_variable = { poverty_monthly_change = 0.1 }
 				set_variable = { money_reserves = 0.0 } #in billions
 				set_variable = { national_debt = 0.0 } #in billions
@@ -2268,7 +2162,7 @@ on_actions = {
 				set_variable = { GDP_growth = 2.3 }
 				set_variable = { income_tax_rate = 0.125 }
 				set_variable = { business_tax_rate = 0.10 }
-				set_variable = { poverty_rate = 88 }
+				set_variable = { poverty_rate = 20 }
 				set_variable = { poverty_monthly_change = 0.1 }
 				set_variable = { money_reserves = 0.0 } #in billions
 				set_variable = { national_debt = 0.0 } #in billions
@@ -2283,7 +2177,7 @@ on_actions = {
 				set_variable = { GDP_growth = 0.43 }
 				set_variable = { income_tax_rate = 0.125 }
 				set_variable = { business_tax_rate = 0.10 }
-				set_variable = { poverty_rate = 83 }
+				set_variable = { poverty_rate = 20 }
 				set_variable = { poverty_monthly_change = 0.1 }
 				set_variable = { money_reserves = 0.0 } #in billions
 				set_variable = { national_debt = 0.0 } #in billions
@@ -2294,11 +2188,11 @@ on_actions = {
 			}
 
 			KYR = {
-				set_variable = { GDP = 0.597 } #in billions
+				set_variable = { GDP = 0.897 } #in billions
 				set_variable = { GDP_growth = 2.3 }
 				set_variable = { income_tax_rate = 0.125 }
 				set_variable = { business_tax_rate = 0.10 }
-				set_variable = { poverty_rate = 87 }
+				set_variable = { poverty_rate = 20 }
 				set_variable = { poverty_monthly_change = 0.1 }
 				set_variable = { money_reserves = 0.0 } #in billions
 				set_variable = { national_debt = 0.0 } #in billions
@@ -2309,11 +2203,11 @@ on_actions = {
 			}
 
 			UZB = {
-				set_variable = { GDP = 1.493 } #in billions
+				set_variable = { GDP = 1.093 } #in billions
 				set_variable = { GDP_growth = 2.3 }
 				set_variable = { income_tax_rate = 0.125 }
 				set_variable = { business_tax_rate = 0.10 }
-				set_variable = { poverty_rate = 80 }
+				set_variable = { poverty_rate = 20 }
 				set_variable = { poverty_monthly_change = 0.1 }
 				set_variable = { money_reserves = 0.0 } #in billions
 				set_variable = { national_debt = 0.0 } #in billions
@@ -2324,11 +2218,11 @@ on_actions = {
 			}
 
 			KRK = {
-				set_variable = { GDP = 0.106 } #in billions
+				set_variable = { GDP = 0.136 } #in billions
 				set_variable = { GDP_growth = 2.3 }
 				set_variable = { income_tax_rate = 0.125 }
 				set_variable = { business_tax_rate = 0.10 }
-				set_variable = { poverty_rate = 85 }
+				set_variable = { poverty_rate = 20 }
 				set_variable = { poverty_monthly_change = 0.1 }
 				set_variable = { money_reserves = 0.0 } #in billions
 				set_variable = { national_debt = 0.0 } #in billions
@@ -2346,7 +2240,7 @@ on_actions = {
 				set_variable = { GDP_growth = 1.6 }
 				set_variable = { income_tax_rate = 0.125 }
 				set_variable = { business_tax_rate = 0.10 }
-				set_variable = { poverty_rate = 40 }
+				set_variable = { poverty_rate = 20 }
 				set_variable = { national_debt = 5.042 } #in billions
 				set_variable = { poverty_monthly_change = 0.1 }
 				set_variable = { money_reserves = 0.0 } #in billions
@@ -2359,11 +2253,11 @@ on_actions = {
 
 			SNS = {
 				##Variable Initiation
-				set_variable = { GDP = 2.203 } #in billions
+				set_variable = { GDP = 2.173 } #in billions
 				set_variable = { GDP_growth = 2.25 }
 				set_variable = { income_tax_rate = 0.125 }
 				set_variable = { business_tax_rate = 0.10 }
-				set_variable = { poverty_rate = 61 }
+				set_variable = { poverty_rate = 20 }
 				set_variable = { poverty_monthly_change = 0.1 }
 				set_variable = { money_reserves = 0.0 } #in billions
 				set_variable = { national_debt = 0.0 } #in billions
@@ -2374,11 +2268,11 @@ on_actions = {
 
 			BKU = {
 				##Variable Initiation
-				set_variable = { GDP = 0.817 } #in billions #Boosted due to Oil
+				set_variable = { GDP = 1.517 } #in billions
 				set_variable = { GDP_growth = 2.25 }
 				set_variable = { income_tax_rate = 0.125 }
 				set_variable = { business_tax_rate = 0.10 }
-				set_variable = { poverty_rate = 74 }
+				set_variable = { poverty_rate = 20 }
 				set_variable = { poverty_monthly_change = 0.1 }
 				set_variable = { money_reserves = 0.0 } #in billions
 				set_variable = { national_debt = 0.0 } #in billions
@@ -2393,7 +2287,7 @@ on_actions = {
 				set_variable = { GDP_growth = 2.25 }
 				set_variable = { income_tax_rate = 0.125 }
 				set_variable = { business_tax_rate = 0.10 }
-				set_variable = { poverty_rate = 60 }
+				set_variable = { poverty_rate = 20 }
 				set_variable = { poverty_monthly_change = 0.1 }
 				set_variable = { money_reserves = 0.0 } #in billions
 				set_variable = { national_debt = 0.467 } #in billions
@@ -2403,11 +2297,11 @@ on_actions = {
 			}
 
 			IRQ = {
-				set_variable = { GDP = 3.396 } #in billions
+				set_variable = { GDP = 5.071 } #in billions
 				set_variable = { GDP_growth = 3.85 }
 				set_variable = { income_tax_rate = 0.125 }
 				set_variable = { business_tax_rate = 0.10 }
-				set_variable = { poverty_rate = 68 }
+				set_variable = { poverty_rate = 20 }
 				set_variable = { poverty_monthly_change = 0.1 }
 				set_variable = { money_reserves = 0.0 } #in billions
 				set_variable = { national_debt = 0.0 } #in billions
@@ -2422,7 +2316,7 @@ on_actions = {
 				set_variable = { GDP_growth = 11.25 }
 				set_variable = { income_tax_rate = 0.125 }
 				set_variable = { business_tax_rate = 0.10 }
-				set_variable = { poverty_rate = 83 }
+				set_variable = { poverty_rate = 20 }
 				set_variable = { poverty_monthly_change = 0.1 }
 				set_variable = { money_reserves = 0.0 } #in billions
 				set_variable = { national_debt = 0.0 } #in billions
@@ -2436,11 +2330,11 @@ on_actions = {
 			##Unplayable Asian Nations
 
 			XIK = {
-				set_variable = { GDP = 0.342 } #in billions
+				set_variable = { GDP = 0.240 } #in billions
 				set_variable = { GDP_growth = 1.4 }
 				set_variable = { income_tax_rate = 0.125 }
 				set_variable = { business_tax_rate = 0.10 }
-				set_variable = { poverty_rate = 86 }
+				set_variable = { poverty_rate = 20 }
 				set_variable = { poverty_monthly_change = 0.1 }
 				set_variable = { money_reserves = 0.0 } #in billions
 				set_variable = { national_debt = 0.0 } #in billions
@@ -2452,10 +2346,10 @@ on_actions = {
 
 			CAM = {
 				set_variable = { GDP = 0.649 } #in billions
-				set_variable = { GDP_growth = 4.9 }
+				set_variable = { GDP_growth = 1.4 }
 				set_variable = { income_tax_rate = 0.125 }
 				set_variable = { business_tax_rate = 0.10 }
-				set_variable = { poverty_rate = 69.5 }
+				set_variable = { poverty_rate = 20 }
 				set_variable = { poverty_monthly_change = 0.1 }
 				set_variable = { money_reserves = 0.0 } #in billions
 				set_variable = { national_debt = 0.0 } #in billions
@@ -2470,7 +2364,7 @@ on_actions = {
 				set_variable = { GDP_growth = 1.3 }
 				set_variable = { income_tax_rate = 0.125 }
 				set_variable = { business_tax_rate = 0.10 }
-				set_variable = { poverty_rate = 90 }
+				set_variable = { poverty_rate = 20 }
 				set_variable = { poverty_monthly_change = 0.1 }
 				set_variable = { money_reserves = 0.0 } #in billions
 				set_variable = { national_debt = 0.0 } #in billions
@@ -2485,7 +2379,7 @@ on_actions = {
 				set_variable = { GDP_growth = 0.9 }
 				set_variable = { income_tax_rate = 0.125 }
 				set_variable = { business_tax_rate = 0.10 }
-				set_variable = { poverty_rate = 73 }
+				set_variable = { poverty_rate = 20 }
 				set_variable = { poverty_monthly_change = 0.1 }
 				set_variable = { money_reserves = 0.0 } #in billions
 				set_variable = { national_debt = 0.0 } #in billions
@@ -2500,7 +2394,7 @@ on_actions = {
 				set_variable = { GDP_growth = 0.3 }
 				set_variable = { income_tax_rate = 0.21 }
 				set_variable = { business_tax_rate = 0.15 }
-				set_variable = { poverty_rate = 90 }
+				set_variable = { poverty_rate = 20 }
 				set_variable = { poverty_monthly_change = 0.1 }
 				set_variable = { money_reserves = 0.0 } #in billions
 				set_variable = { national_debt = 0.0 } #in billions
@@ -2515,7 +2409,7 @@ on_actions = {
 				set_variable = { GDP_growth = 1.2 }
 				set_variable = { income_tax_rate = 0.125 }
 				set_variable = { business_tax_rate = 0.10 }
-				set_variable = { poverty_rate = 95 }
+				set_variable = { poverty_rate = 20 }
 				set_variable = { poverty_monthly_change = 0.1 }
 				set_variable = { money_reserves = 0.0 } #in billions
 				set_variable = { national_debt = 0.0 } #in billions
@@ -2526,11 +2420,11 @@ on_actions = {
 			}
 
 			TIB = {
-				set_variable = { GDP = 0.148 } #in billions
+				set_variable = { GDP = 0.225 } #in billions
 				set_variable = { GDP_growth = 1.2 }
 				set_variable = { income_tax_rate = 0.125 }
 				set_variable = { business_tax_rate = 0.10 }
-				set_variable = { poverty_rate = 97 }
+				set_variable = { poverty_rate = 20 }
 				set_variable = { poverty_monthly_change = 0.1 }
 				set_variable = { money_reserves = 0.0 } #in billions
 				set_variable = { national_debt = 0.0 } #in billions
@@ -2541,11 +2435,11 @@ on_actions = {
 			}
 
 			QIN = {
-				set_variable = { GDP = 0.868 } #in billions
+				set_variable = { GDP = 0.718 } #in billions
 				set_variable = { GDP_growth = 1.2 }
 				set_variable = { income_tax_rate = 0.125 }
 				set_variable = { business_tax_rate = 0.10 }
-				set_variable = { poverty_rate = 78 }
+				set_variable = { poverty_rate = 20 }
 				set_variable = { poverty_monthly_change = 0.1 }
 				set_variable = { money_reserves = 0.0 } #in billions
 				set_variable = { national_debt = 0.0 } #in billions
@@ -2578,10 +2472,10 @@ on_actions = {
 				set_variable = { GDP_growth = 1.6 }
 				set_variable = { income_tax_rate = 0.35 }
 				set_variable = { business_tax_rate = 0.25 }
-				set_variable = { poverty_rate = 88.6 }
+				set_variable = { poverty_rate = 75.0 }
 				set_variable = { poverty_monthly_change = 0 }
-				set_variable = { money_reserves = 0 } #in billions #already converted to billion
-				set_variable = { national_debt = 0.003 } #billions
+				set_variable = { money_reserves = 0.002 } #in billions #already converted to billion
+				set_variable = { national_debt = 0.005 } #billions
 				set_variable = { base_inflation_rate = 0.9 }
 				set_temp_variable = { temp_credit_rating = 2 }
 				set_temp_variable = { temp_credit_rating_min = 1 }
@@ -2596,9 +2490,9 @@ on_actions = {
 				set_variable = { GDP_growth = 0.6 }
 				set_variable = { income_tax_rate = 0.33 }
 				set_variable = { business_tax_rate = 0.26 }
-				set_variable = { poverty_rate = 86.2 }
+				set_variable = { poverty_rate = 95.2 }
 				set_variable = { poverty_monthly_change = 0 }
-				set_variable = { national_debt = 0.196 } #billions
+				set_variable = { national_debt = 0.396 } #billions
 				set_variable = { base_inflation_rate = 0.5 }
 				set_variable = { economic_centralization = 75 }
 
@@ -2611,14 +2505,14 @@ on_actions = {
 			}
 
 			ZLT = { #guns,guns,cash
-				set_variable = { GDP = 0.85 } #in billions #already converted to billion
+				set_variable = { GDP = 1.49 } #in billions #already converted to billion
 				set_variable = { GDP_growth = 2.4 }
 				set_variable = { income_tax_rate = 0.61 }
 				set_variable = { business_tax_rate = 0.35 }
-				set_variable = { poverty_rate = 65.9 }
+				set_variable = { poverty_rate = 45.9 }
 				set_variable = { poverty_monthly_change = 0.1 }
-				set_variable = { money_reserves = 0.0 } #in billions #already converted to billion
-				set_variable = { national_debt = 0.381 } #billions #already converted to billion
+				set_variable = { money_reserves = 0.3 } #in billions #already converted to billion
+				set_variable = { national_debt = 0.981 } #billions #already converted to billion
 				set_variable = { misc_income = 0.2 }#already converted to billion
 				set_variable = { misc_costs = 0.4 } #already converted to billion
 				set_variable = { base_inflation_rate = 1.8 }
@@ -2640,8 +2534,8 @@ on_actions = {
 				set_variable = { business_tax_rate = 0.47 }
 				set_variable = { poverty_rate = 71.5 }
 				set_variable = { poverty_monthly_change = 0.03 }
-				set_variable = { money_reserves = 0 } #in billions
-				set_variable = { national_debt = 0.414 } #billions
+				set_variable = { money_reserves = 0.12 } #in billions
+				set_variable = { national_debt = 0.534 } #billions
 				set_variable = { base_inflation_rate = 0.7 }
 				set_variable = { economic_centralization = 85 }
 
@@ -2658,10 +2552,10 @@ on_actions = {
 				set_variable = { GDP_growth = 1.1 }
 				set_variable = { income_tax_rate = 0.33 }
 				set_variable = { business_tax_rate = 0.27 }
-				set_variable = { poverty_rate = 70.3 }
+				set_variable = { poverty_rate = 69.3 }
 				set_variable = { poverty_monthly_change = 0.08 }
-				set_variable = { money_reserves = 0 } #in billions
-				set_variable = { national_debt = 0.36 } #billions
+				set_variable = { money_reserves = 0.05 } #in billions
+				set_variable = { national_debt = 0.431 } #billions
 				set_variable = { base_inflation_rate = 0.8 }
 				set_variable = { misc_income = 0.02 }
 				set_variable = { economic_centralization = 45 }
@@ -2675,7 +2569,7 @@ on_actions = {
 			}
 
 			CHT = { #
-				set_variable = { GDP = 0.321 } #in billions
+				set_variable = { GDP = 0.356 } #in billions
 				set_variable = { GDP_growth = 0.9 }
 				set_variable = { income_tax_rate = 0.32 }
 				set_variable = { business_tax_rate = 0.22 }
@@ -2698,11 +2592,11 @@ on_actions = {
 			}
 
 			BRY = { #lenin economics
-				set_variable = { GDP = 0.303 } #in billions #already converted to billion
+				set_variable = { GDP = 0.339 } #in billions #already converted to billion
 				set_variable = { GDP_growth = 1.4 }
 				set_variable = { income_tax_rate = 0.38 }
 				set_variable = { business_tax_rate = 0.35 }
-				set_variable = { poverty_rate = 76.8 }
+				set_variable = { poverty_rate = 79.8 }
 				set_variable = { poverty_monthly_change = 0.05 }
 				set_variable = { money_reserves = 0.0 } #in billions #already converted to billion
 				set_variable = { national_debt = 0.000 }#only just revolted, no time to get any
@@ -2722,14 +2616,14 @@ on_actions = {
 			}
 
 			IRK = {
-				set_variable = { GDP = 0.774 } #in billions #already converted to billion
+				set_variable = { GDP = 0.860 } #in billions #already converted to billion
 				set_variable = { GDP_growth = 1.5 }
 				set_variable = { income_tax_rate = 0.28 }
 				set_variable = { business_tax_rate = 0.35 }
-				set_variable = { poverty_rate = 70.9 }
+				set_variable = { poverty_rate = 68.9 }
 				set_variable = { poverty_monthly_change = 0.1 }
-				set_variable = { money_reserves = 0 } #in billions #already converted to billion
-				set_variable = { national_debt = 0.25 }#billions #already converted to billion
+				set_variable = { money_reserves = 0.035 } #in billions #already converted to billion
+				set_variable = { national_debt = 0.073 }#billions #already converted to billion
 				set_variable = { misc_income = 0.3 }#already converted to billion
 				set_variable = { misc_costs = 0.0 } #already converted to billion
 				set_variable = { base_inflation_rate = 1.2 }
@@ -2746,11 +2640,11 @@ on_actions = {
 			}
 
 			OMO = { # what's an economy?
-				set_variable = { GDP = 0.005 } #in billions #already converted to billion
-				set_variable = { GDP_growth = 0.1 }
+				set_variable = { GDP = 0.026 } #in billions #already converted to billion
+				set_variable = { GDP_growth = 0.65 }
 				set_variable = { income_tax_rate = 0.22 }
 				set_variable = { business_tax_rate = 0.15 }
-				set_variable = { poverty_rate = 100 }
+				set_variable = { poverty_rate = 83.5 }
 				set_variable = { poverty_monthly_change = 0.01 }
 				set_variable = { money_reserves = 0.0 } #in billions #already converted to billion
 				set_variable = { national_debt = 0.00 }#I don't think Chaos has debt
@@ -2770,11 +2664,11 @@ on_actions = {
 			}
 
 			NRL = { # what's an economy? 2
-				set_variable = { GDP = 0.016 } #in billions #already converted to billion
-				set_variable = { GDP_growth = 0.2 }
+				set_variable = { GDP = 0.030 } #in billions #already converted to billion
+				set_variable = { GDP_growth = 0.65 }
 				set_variable = { income_tax_rate = 0.22 }
 				set_variable = { business_tax_rate = 0.15 }
-				set_variable = { poverty_rate = 96.5 }
+				set_variable = { poverty_rate = 83.5 }
 				set_variable = { poverty_monthly_change = 0.01 }
 				set_variable = { money_reserves = 0.0 } #in billions #already converted to billion
 				set_variable = { national_debt = 0.00 }#I don't think Chaos has debt
@@ -2790,17 +2684,21 @@ on_actions = {
 				set_temp_variable = { temp_credit_rating_max = 3 }
 				econ_initialize_credit_rating_system = yes
 
+				initiate_display_vars = yes
+				516 = { set_variable = { defined_state_value = 12.84 } } # Norilsk
+				575 = { set_variable = { defined_state_value = 13.08 } } # Evenk
+				761 = { set_variable = { defined_state_value = 4.08 } } # Olenk
 			}
 
 			SBA = { #GDP sounds kinda statist ngl
-				set_variable = { GDP = 0.093 } #in billions #already converted to billion
-				set_variable = { GDP_growth = 1.34 }
+				set_variable = { GDP = 0.103 } #in billions #already converted to billion
+				set_variable = { GDP_growth = 1.24 }
 				set_variable = { income_tax_rate = 0.17 }
 				set_variable = { business_tax_rate = 0.3 }
 				set_variable = { poverty_rate = 81.2 }
 				set_variable = { poverty_monthly_change = 0.03 }
-				set_variable = { money_reserves = 0 } #in billions #already converted to billion
-				set_variable = { national_debt = 0.006 }#billions #already converted to billion
+				set_variable = { money_reserves = 0.08 } #in billions #already converted to billion
+				set_variable = { national_debt = 0.014 }#billions #already converted to billion
 				set_variable = { misc_income = 0.1 }#already converted to billion
 				set_variable = { misc_costs = 0.2 } #already converted to billion
 				set_variable = { base_inflation_rate = 1.14 }
@@ -2818,14 +2716,14 @@ on_actions = {
 			}
 
 			DRL = { #gross,cant even think of a joke
-				set_variable = { GDP = 0.11 } #in billions #already converted to billion
+				set_variable = { GDP = 0.07 } #in billions #already converted to billion
 				set_variable = { GDP_growth = 0.4 }
 				set_variable = { income_tax_rate = 0.19 }
 				set_variable = { business_tax_rate = 0.02 }
 				set_variable = { poverty_rate = 97.4 }
 				set_variable = { poverty_monthly_change = -0.08 }
-				set_variable = { money_reserves = 0 } #in billions #already converted to billion
-				set_variable = { national_debt = 0 }#billions #already converted to billion
+				set_variable = { money_reserves = 0.04 } #in billions #already converted to billion
+				set_variable = { national_debt = 0.01 }#billions #already converted to billion
 				set_variable = { misc_income = 0.02 }#already converted to billion
 				set_variable = { misc_costs = 0.04 } #already converted to billion
 				set_variable = { base_inflation_rate = 2.5 }
@@ -2841,14 +2739,14 @@ on_actions = {
 			}
 
 			MGN = { #big mountain expy
-				set_variable = { GDP = 0.3 } #in billions #already converted to billion
+				set_variable = { GDP = 0.12 } #in billions #already converted to billion
 				set_variable = { GDP_growth = 0.7 }
 				set_variable = { income_tax_rate = 0.22 }
 				set_variable = { business_tax_rate = 0.04 }
-				set_variable = { poverty_rate = 86.2 }
+				set_variable = { poverty_rate = 96.2 }
 				set_variable = { poverty_monthly_change = -0.08 }
-				set_variable = { money_reserves = 0 } #in billions #already converted to billion
-				set_variable = { national_debt = 0 }#billions #already converted to billion
+				set_variable = { money_reserves = 0.07 } #in billions #already converted to billion
+				set_variable = { national_debt = 0.04 }#billions #already converted to billion
 				set_variable = { misc_income = 0.04 }#already converted to billion
 				set_variable = { misc_costs = 0.05 } #already converted to billion
 				set_variable = { base_inflation_rate = 2.5 }
@@ -2862,14 +2760,14 @@ on_actions = {
 			}
 
 			TOM = { #hogwarts country
-				set_variable = { GDP = 0.701 } #in billions #already converted to billion
+				set_variable = { GDP = 0.790 } #in billions #already converted to billion
 				set_variable = { GDP_growth = 1.5 }
 				set_variable = { income_tax_rate = 0.33 }
 				set_variable = { business_tax_rate = 0.42 }
-				set_variable = { poverty_rate = 68.2 }
+				set_variable = { poverty_rate = 64.2 }
 				set_variable = { poverty_monthly_change = 0 }
-				set_variable = { money_reserves = 0 } #in billions #already converted to billion
-				set_variable = { national_debt = 0.241 }#billions #already converted to billion
+				set_variable = { money_reserves = 0.06 } #in billions #already converted to billion
+				set_variable = { national_debt = 0.357 }#billions #already converted to billion
 				set_variable = { base_inflation_rate = 1.4 }
 				set_variable = { economic_centralization = 35 }
 				### Credit Rating
@@ -2879,18 +2777,24 @@ on_actions = {
 				econ_initialize_credit_rating_system = yes
 				# Civilian Costs
 				initiate_display_vars = yes
+				### States
+				578 = { set_variable = { defined_state_value = 600.153 } } # Tomsk
+				887 = { set_variable = { defined_state_value = 75.594 } } # Asinovsky
+				888 = { set_variable = { defined_state_value = 84.118 } } # Lesosibirsk
+				576 = { set_variable = { defined_state_value = 14.016 } } # Bahkta
+				577 = { set_variable = { defined_state_value = 52.635 } } # Kolpashevo
 			}
 
 
 			NOV = { #centrism and its benefits
-				set_variable = { GDP = 2.07 } #in billions #already converted to billion
+				set_variable = { GDP = 2.3 } #in billions #already converted to billion
 				set_variable = { GDP_growth = 2.1 }
 				set_variable = { income_tax_rate = 0.15 }
 				set_variable = { business_tax_rate = 0.15 }
-				set_variable = { poverty_rate = 64.3 }
+				set_variable = { poverty_rate = 58.4 }
 				set_variable = { poverty_monthly_change = 0.2 }
-				set_variable = { money_reserves = 0 } #in billions #already converted to billion
-				set_variable = { national_debt = 0.55 } #billions #already converted to billion
+				set_variable = { money_reserves = 0.05 } #in billions #already converted to billion
+				set_variable = { national_debt = 0.8 } #billions #already converted to billion
 				set_variable = { misc_income = 0 } #already converted to billion
 				set_variable = { misc_costs = 0 } #already converted to billion
 				set_variable = { base_inflation_rate = 2.5 }
@@ -2913,11 +2817,11 @@ on_actions = {
 			}
 
 			KEM = { #inside you there are two wolves (quip by motharchoddar)
-				set_variable = { GDP = 1.65 } #in billions #already converted to billion
-				set_variable = { GDP_growth = 2.6 }
+				set_variable = { GDP = 1.87 } #in billions #already converted to billion
+				set_variable = { GDP_growth = 1.1 }
 				set_variable = { income_tax_rate = 0.23 }
 				set_variable = { business_tax_rate = 0.27 }
-				set_variable = { poverty_rate = 66.3 }
+				set_variable = { poverty_rate = 61.2 }
 				set_variable = { poverty_monthly_change = 0 }
 				set_variable = { money_reserves = 0 } #in billions #already converted to billion
 				set_variable = { national_debt = 0.009 } #billions #already converted to billion
@@ -2941,7 +2845,7 @@ on_actions = {
 				set_variable = { GDP_growth = 3.1 }
 				set_variable = { income_tax_rate = 0.30 }
 				set_variable = { business_tax_rate = 0.55 }
-				set_variable = { poverty_rate = 78 }
+				set_variable = { poverty_rate = 73 }
 				set_variable = { poverty_monthly_change = 0 }
 				set_variable = { money_reserves = 0 } #in billions #already converted to billion
 				set_variable = { national_debt = 0.05 }#billions #already converted to billion
@@ -2964,10 +2868,10 @@ on_actions = {
 				set_variable = { GDP_growth = 1.8 }
 				set_variable = { income_tax_rate = 0.30 }
 				set_variable = { business_tax_rate = 0.55 }
-				set_variable = { poverty_rate = 78.2 }
+				set_variable = { poverty_rate = 67.2 }
 				set_variable = { poverty_monthly_change = 0 }
-				set_variable = { money_reserves = 0 } #in billions #already converted to billion
-				set_variable = { national_debt = 0.029 }#billions #already converted to billion
+				set_variable = { money_reserves = 0.025 } #in billions #already converted to billion
+				set_variable = { national_debt = 0.064 }#billions #already converted to billion
 				set_variable = { misc_income = 0.00 }#already converted to billion
 				set_variable = { misc_costs = 0.00 } #already converted to billion
 				set_variable = { base_inflation_rate = 1.2 }
@@ -2989,7 +2893,7 @@ on_actions = {
 				set_variable = { income_tax_rate = 0.25 }
 				set_variable = { business_tax_rate = 0.37 }
 				set_variable = { sales_tax_rate = 0.025 }
-				set_variable = { poverty_rate = 71.5 }
+				set_variable = { poverty_rate = 68.7 }
 				set_variable = { poverty_monthly_change = 0.02 }
 				set_variable = { money_reserves = 0.0 } #in billions #already converted to billion
 				set_variable = { national_debt = 0.073 }#billions #already converted to billion
@@ -3010,11 +2914,11 @@ on_actions = {
 			}
 
 			OMS = { #hmm yes great trial
-				set_variable = { GDP = 0.63 } #in billions
+				set_variable = { GDP = 0.32 } #in billions
 				set_variable = { GDP_growth = 0.6 }
 				set_variable = { income_tax_rate = 0.33 }
 				set_variable = { business_tax_rate = 0.73 }
-				set_variable = { poverty_rate = 73.10 }
+				set_variable = { poverty_rate = 93.10 }
 				set_variable = { poverty_monthly_change = 0.01 }
 				set_variable = { money_reserves = 0.0 } #in billions
 				set_variable = { national_debt = 0.02 } #in billions
@@ -3039,16 +2943,16 @@ on_actions = {
 				initiate_display_vars = yes
 			}
 			MAG = { #least americanaboo in russia
-				set_variable = { GDP = 0.106 } #in billions #already converted to billion
+				set_variable = { GDP = 0.151 } #in billions #already converted to billion
 				set_variable = { GDP_growth = 3.4 }
 				set_variable = { income_tax_rate = 0.31 }
 				set_variable = { business_tax_rate = 0.17 }
-				set_variable = { poverty_rate = 80.8 }
+				set_variable = { poverty_rate = 78.8 }
 				set_variable = { poverty_monthly_change = 0.1 }
-				set_variable = { money_reserves = 0 } #in billions #already converted to billion
-				set_variable = { national_debt = 0.06 }#billions #already converted to billion
-				set_variable = { misc_income = 0.09 }#already converted to billion
-				set_variable = { misc_costs = 0 } #already converted to billion
+				set_variable = { money_reserves = 0.01 } #in billions #already converted to billion
+				set_variable = { national_debt = 0.10 }#billions #already converted to billion
+				set_variable = { misc_income = 0.1 }#already converted to billion
+				set_variable = { misc_costs = 0.05 } #already converted to billion
 				set_variable = { base_inflation_rate = 1.8 }
 				### Credit Rating
 				set_temp_variable = { temp_credit_rating = 4 }
@@ -3062,17 +2966,17 @@ on_actions = {
 			}
 
 			SVR = { #Privatisation go brrrrr
-				set_variable = { GDP = 1.23 } #in billions #already converted to billion
-				set_variable = { GDP_growth = 2.1 }
+				set_variable = { GDP = 0.603 } #in billions #already converted to billion
+				set_variable = { GDP_growth = 1.1 }
 				set_variable = { income_tax_rate = 0.21 }
 				set_variable = { business_tax_rate = 0.20 }
-				set_variable = { poverty_rate = 67.3 }
+				set_variable = { poverty_rate = 66.3 }
 				set_variable = { poverty_monthly_change = 0.01 }
-				set_variable = { money_reserves = 0 } #in billions #already converted to billion
-				set_variable = { national_debt = 0 } #billions #already converted to billion
+				set_variable = { money_reserves = 0.015 } #in billions #already converted to billion
+				set_variable = { national_debt = 0.12 } #billions #already converted to billion
 				set_variable = { misc_income = 0 } #already converted to billion
 				set_variable = { misc_costs = 0 } #already converted to billion
-				set_variable = { base_inflation_rate = 1.3 }
+				set_variable = { base_inflation_rate = 1.5 }
 				### Credit Rating
 				set_temp_variable = { temp_credit_rating = 3 }
 				set_temp_variable = { temp_credit_rating_min = 2 }
@@ -3086,13 +2990,13 @@ on_actions = {
 
 			VYT = { #wholesome tsarism
 				set_variable = { GDP = 0.914 } #in billions #already converted to billion
-				set_variable = { GDP_growth = 1.5 }
+				set_variable = { GDP_growth = 1.3 }
 				set_variable = { income_tax_rate = 0.3 }
 				set_variable = { business_tax_rate = 0.3 }
-				set_variable = { poverty_rate = 72.3 }
+				set_variable = { poverty_rate = 74.3 }
 				set_variable = { poverty_monthly_change = 0.1 }
-				set_variable = { money_reserves = 0.0 } #in billions #already converted to billion
-				set_variable = { national_debt = 0.0 }#billions #already converted to billion
+				set_variable = { money_reserves = 0.17 } #in billions #already converted to billion
+				set_variable = { national_debt = 0.015 }#billions #already converted to billion
 				set_variable = { misc_income = 0.10 }#already converted to billion
 				set_variable = { misc_costs = 0.25 } #already converted to billion
 				set_variable = { base_inflation_rate = 1.12 }
@@ -3114,7 +3018,7 @@ on_actions = {
 			}
 
 			ORE = { #comrades isnt an economy fascist
-				set_variable = { GDP = 0.8 } #in billions #already converted to billion
+				set_variable = { GDP = 0.9 } #in billions #already converted to billion
 				set_variable = { GDP_growth = 3.8 }
 				set_variable = { income_tax_rate = 0.49 }
 				set_variable = { business_tax_rate = 0.05 }
@@ -3144,14 +3048,14 @@ on_actions = {
 			}
 
 			AMR = { # why
-				set_variable = { GDP = 0.100 } #in billions #already converted to billion
+				set_variable = { GDP = 0.115 } #in billions #already converted to billion
 				set_variable = { GDP_growth = 1.23 }
 				set_variable = { income_tax_rate = 0.25 }
 				set_variable = { business_tax_rate = 0.25 }
 				set_variable = { poverty_rate = 85.3 }
 				set_variable = { poverty_monthly_change = -0.01 }
 				set_variable = { money_reserves = 0.04 } #in billions #already converted to billion
-				set_variable = { national_debt = 0.011 } #billions #already converted to billion
+				set_variable = { national_debt = 0.013 } #billions #already converted to billion
 				set_variable = { misc_income = 0 } #already converted to billion
 				set_variable = { misc_costs = 0 } #already converted to billion
 				set_variable = { base_inflation_rate = 1.12 }
@@ -3168,11 +3072,11 @@ on_actions = {
 			}
 
 			URL = {
-				set_variable = { GDP = 0.159 } #in billions #already converted to billion
+				set_variable = { GDP = 0.209 } #in billions #already converted to billion
 				set_variable = { GDP_growth = 1.4 }
 				set_variable = { income_tax_rate = 0.35 }
 				set_variable = { business_tax_rate = 0.11 }
-				set_variable = { poverty_rate = 78.7 }
+				set_variable = { poverty_rate = 74.7 }
 				set_variable = { poverty_monthly_change = 0.3 }
 				set_variable = { money_reserves = 0.03 } #in billions #already converted to billion
 				set_variable = { national_debt = 0.035 }#billions #already converted to billion
@@ -3222,7 +3126,7 @@ on_actions = {
 				set_variable = { GDP_growth = 1.9 }
 				set_variable = { income_tax_rate = 0.20 }
 				set_variable = { business_tax_rate = 0.30 }
-				set_variable = { poverty_rate = 75.3 }
+				set_variable = { poverty_rate = 65.3 }
 				set_variable = { poverty_monthly_change = 0 }
 				set_variable = { money_reserves = 0 } #in billions #already converted to billion
 				set_variable = { national_debt = 0 }#Exodus 22:25
@@ -3236,6 +3140,10 @@ on_actions = {
 				econ_initialize_credit_rating_system = yes
 
 				initiate_display_vars = yes
+
+				# State values in MILLIONS. Make sure they add up to GDP in BILLIONS
+				866 = { set_variable = { defined_state_value = 13.01 } } # Gayny
+				398 = { set_variable = { defined_state_value = 106.01 } } # Berezniki
 			}
 
 			GOR = {
@@ -3243,7 +3151,7 @@ on_actions = {
 				set_variable = { GDP_growth = 1.9 }
 				set_variable = { income_tax_rate = 0.20 }
 				set_variable = { business_tax_rate = 0.40 }
-				set_variable = { poverty_rate = 70.2 }
+				set_variable = { poverty_rate = 64.2 }
 				set_variable = { poverty_monthly_change = 0 }
 				set_variable = { money_reserves = 0 } #in billions #already converted to billion
 				set_variable = { national_debt = 0.141 }#billions #already converted to billion
@@ -3264,7 +3172,7 @@ on_actions = {
 				set_variable = { GDP_growth = 1.9 }
 				set_variable = { income_tax_rate = 0.20 }
 				set_variable = { business_tax_rate = 0.40 }
-				set_variable = { poverty_rate = 65.3 }
+				set_variable = { poverty_rate = 59.3 }
 				set_variable = { poverty_monthly_change = 0 }
 				set_variable = { money_reserves = 0 } #in billions #already converted to billion
 				set_variable = { national_debt = 0.141 }#billions #already converted to billion
@@ -3285,7 +3193,7 @@ on_actions = {
 				set_variable = { GDP_growth = 1.9 }
 				set_variable = { income_tax_rate = 0.20 }
 				set_variable = { business_tax_rate = 0.40 }
-				set_variable = { poverty_rate = 65.4 }
+				set_variable = { poverty_rate = 61.4 }
 				set_variable = { poverty_monthly_change = 0 }
 				set_variable = { money_reserves = 0 } #in billions #already converted to billion
 				set_variable = { national_debt = 0.141 }#billions #already converted to billion
@@ -3327,11 +3235,11 @@ on_actions = {
 			}
 
 			YGR = {
-				set_variable = { GDP = 0.089 } #in billions #already converted to billion
+				set_variable = { GDP = 0.076 } #in billions #already converted to billion
 				set_variable = { GDP_growth = 1.9 }
 				set_variable = { income_tax_rate = 0.20 }
 				set_variable = { business_tax_rate = 0.40 }
-				set_variable = { poverty_rate = 90.4 }
+				set_variable = { poverty_rate = 87.4 }
 				set_variable = { poverty_monthly_change = 0 }
 				set_variable = { money_reserves = 0 } #in billions #already converted to billion
 				set_variable = { national_debt = 0.013 }#billions #already converted to billion
@@ -3348,11 +3256,11 @@ on_actions = {
 			}
 
 			FAV = {
-				set_variable = { GDP = 0.026 } #in billions #already converted to billion
+				set_variable = { GDP = 0.023 } #in billions #already converted to billion
 				set_variable = { GDP_growth = 1.9 }
 				set_variable = { income_tax_rate = 0.20 }
 				set_variable = { business_tax_rate = 0.40 }
-				set_variable = { poverty_rate = 86.4 }
+				set_variable = { poverty_rate = 79.4 }
 				set_variable = { poverty_monthly_change = 0 }
 				set_variable = { money_reserves = 0 } #in billions #already converted to billion
 				set_variable = { national_debt = 0.01 }#billions #already converted to billion
@@ -3372,11 +3280,11 @@ on_actions = {
 			}
 
 			ALT = {
-				set_variable = { GDP = 0.091 } #in billions #already converted to billion
+				set_variable = { GDP = 0.211 } #in billions #already converted to billion
 				set_variable = { GDP_growth = 1.9 }
 				set_variable = { income_tax_rate = 0.20 }
 				set_variable = { business_tax_rate = 0.40 }
-				set_variable = { poverty_rate = 87.4 }
+				set_variable = { poverty_rate = 61.4 }
 				set_variable = { poverty_monthly_change = 0 }
 				set_variable = { money_reserves = 0 } #in billions #already converted to billion
 				set_variable = { national_debt = 0.023 }#billions #already converted to billion
@@ -3396,14 +3304,14 @@ on_actions = {
 			}
 
 			KRS = {
-				set_variable = { GDP = 0.866 } #in billions #already converted to billion
+				set_variable = { GDP = 0.961 } #in billions #already converted to billion
 				set_variable = { GDP_growth = 1.9 }
 				set_variable = { income_tax_rate = 0.20 }
 				set_variable = { business_tax_rate = 0.40 }
-				set_variable = { poverty_rate = 68.4 }
+				set_variable = { poverty_rate = 59.4 }
 				set_variable = { poverty_monthly_change = 0 }
 				set_variable = { money_reserves = 0 } #in billions #already converted to billion
-				set_variable = { national_debt = 0.1 }#billions #already converted to billion
+				set_variable = { national_debt = 0.12 }#billions #already converted to billion
 				set_variable = { misc_income = 0.00 }#already converted to billion
 				set_variable = { misc_costs = 0.00 } #already converted to billion
 				set_variable = { base_inflation_rate = 1.04 }
@@ -3417,11 +3325,11 @@ on_actions = {
 			}
 
 			KMC = { # Play Kamchatka: The Pacific Fleet. Great Submod
-				set_variable = { GDP = 0.063 } #in billions #already converted to billion
+				set_variable = { GDP = 0.069 } #in billions #already converted to billion
 				set_variable = { GDP_growth = 1.9 }
 				set_variable = { income_tax_rate = 0.20 }
 				set_variable = { business_tax_rate = 0.40 }
-				set_variable = { poverty_rate = 91.4 }
+				set_variable = { poverty_rate = 81.4 }
 				set_variable = { poverty_monthly_change = 0 }
 				set_variable = { money_reserves = 0 } #in billions #already converted to billion
 				set_variable = { national_debt = 0.01 }#billions #already converted to billion
@@ -3441,7 +3349,7 @@ on_actions = {
 			}
 
 			YAK = {
-				set_variable = { GDP = 0.094 } #in billions #already converted to billion
+				set_variable = { GDP = 0.104 } #in billions #already converted to billion
 				set_variable = { GDP_growth = 1.9 }
 				set_variable = { income_tax_rate = 0.20 }
 				set_variable = { business_tax_rate = 0.40 }
@@ -3462,11 +3370,11 @@ on_actions = {
 			}
 
 			VIL = {
-				set_variable = { GDP = 0.012 } #in billions #already converted to billion.
+				set_variable = { GDP = 0.013 } #in billions #already converted to billion.
 				set_variable = { GDP_growth = 1 }
 				set_variable = { income_tax_rate = 0.20 }
 				set_variable = { business_tax_rate = 0.30 }
-				set_variable = { poverty_rate = 100 }
+				set_variable = { poverty_rate = 95.3 }
 				set_variable = { base_inflation_rate = 1 }
 				### Credit Rating
 				set_temp_variable = { temp_credit_rating = 3 }
@@ -3479,7 +3387,7 @@ on_actions = {
 
 			KAZ = {
 				set_variable = { GDP = 6.173 } #in billions #already converted to billion.
-				set_variable = { GDP_growth = 5.65 }
+				set_variable = { GDP_growth = 3.4 }
 				set_variable = { income_tax_rate = 0.35 }
 				set_variable = { business_tax_rate = 0.55 }
 				set_variable = { poverty_rate = 83.3 }

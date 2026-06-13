@@ -5,5 +5,5 @@ dependencies={
 tags={
 	"Alternative History"
 }
-supported_version = "1.16.*"
+supported_version = "1.15.*"
 path="mod/gfl-new-frontline/"

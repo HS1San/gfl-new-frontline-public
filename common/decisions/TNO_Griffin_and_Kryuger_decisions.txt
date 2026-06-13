@@ -111,15 +111,15 @@ GAK_debug_decisions = {
 			base = 0
 		}
 	}
-	GAK_debug_load_lyons_super_regional_tree = {
+	GAK_debug_load_kryuger_regional_tree = {
 		visible = {
-			NOT = { has_country_flag = GAK_lyons_super_regional_tree }
+			NOT = { has_country_flag = GAK_kryuger_regional_tree }
 		}
 
 		complete_effect = {
-			log = "[GetDateText]: [Root.GetName]: Decision GAK_debug_load_lyons_super_regional_tree"
+			log = "[GetDateText]: [Root.GetName]: Decision GAK_debug_load_kryuger_regional_tree"
 			GAK_clear_focus_tree = yes
-			set_country_flag = GAK_lyons_super_regional_tree
+			set_country_flag = GAK_kryuger_regional_tree
 			mark_focus_tree_layout_dirty = yes
 		}
 

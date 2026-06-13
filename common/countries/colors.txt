@@ -450,12 +450,12 @@ SPR = {
 	color_ui = rgb { 221 153 239 }
 }
 FSR = {
-	color = rgb { 149 95 83 }
-	color_ui = rgb { 149 95 83 }
+	color = rgb { 12 7 15 }
+	color_ui = rgb { 12 7 15 }
 }
 FZL = {
-	color = rgb { 166 96 66 }
-	color_ui = rgb { 166 96 66 }
+	color = rgb { 107 90 127 }
+	color_ui = rgb { 107 90 127 }
 }
 FML = {
 	color = rgb { 211 234 234 }
@@ -690,12 +690,12 @@ THA = {
 }
 
 SHO = {
-	color = rgb { 145 89 102 }
-	color_ui = rgb { 145 89 102 }
+	color = rgb { 150 89 104 }
+	color_ui = rgb { 150 89 104 }
 }
 MLY = {
-	color = rgb { 210 31 48 }
-	color_ui = rgb { 210 31 48 }
+	color = rgb { 190 28 46 }
+	color_ui = rgb { 190 28 46 }
 }
 JHR = {
 	color = rgb { 141 114 181 }
@@ -1328,8 +1328,8 @@ GZO = {
 	color_ui = rgb { 84 112 105 }
 }
 GZS = {
-	color = rgb { 78 132 82 }
-	color_ui = rgb { 78 132 82 }
+	color = rgb { 84 112 105 }
+	color_ui = rgb { 84 112 105 }
 }
 RMB = {
 	color = rgb { 127 0 0 }
@@ -1604,10 +1604,6 @@ CHF = {
 	color = rgb { 153 0 0 }
 	color_ui = rgb { 153 0 0 }
 }
-CPV = {
-	color = rgb { 1 56 147 }
-	color_ui = rgb { 1 56 147 }
-}
 
 ### MENA ###
 
@@ -1773,8 +1769,8 @@ KLT = {
 ## North Africa ##
 
 MOR = {
-	color = rgb { 172 139 108 }
-	color_ui = rgb { 172 139 108 }
+	color = rgb { 127 79 63 }
+	color_ui = rgb { 127 79 63 }
 }
 RIF = {
 	color = rgb { 168 129 112 }
@@ -1888,10 +1884,6 @@ ARG = {
 	color = rgb { 140 167 170 }
 	color_ui = rgb { 140 167 170 }
 }
-ARS = {
-	color = rgb { 148 175 178 }
-	color_ui = rgb { 148 175 178 }
-}
 BOL = {
 	color = rgb { 151 122 103 }
 	color_ui = rgb { 151 122 103 }
@@ -1899,14 +1891,6 @@ BOL = {
 BRA = {
 	color = rgb { 134 157 55 }
 	color_ui = rgb { 134 157 55 }
-}
-BRR = {
-	color = rgb { 137 45 56 }
-	color_ui = rgb { 137 45 56 }
-}
-CAS = {
-	color = rgb { 178 65 96 }
-	color_ui = rgb { 178 65 96 }
 }
 CHL = {
 	color = rgb { 175 98 51 }
@@ -1944,10 +1928,6 @@ GUC = {
 	color = rgb { 117 135 54 }
 	color_ui = rgb { 117 135 54 }
 }
-GUN = {
-	color = rgb { 0 0 0 }
-	color_ui = rgb { 0 0 0 }
-}
 SUR = {
 	color = rgb { 203 138 74 }
 	color_ui = rgb { 203 138 74 }
@@ -1981,8 +1961,8 @@ BRP = {
 	color_ui = rgb { 134 157 55 }
 }
 URP = {
-	color = rgb { 20 35 141 }
-	color_ui = rgb { 20 35 141 }
+	color = rgb { 15 126 144 }
+	color_ui = rgb { 15 126 144 }
 }
 STC = {
 	color = rgb { 0 122 82 }

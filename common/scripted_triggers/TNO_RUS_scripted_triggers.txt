@@ -72,7 +72,7 @@ is_central_siberian_nation = {
 		original_tag = KRS
 		original_tag = KAL
 		original_tag = TAN
-		#original_tag = NRL # prevents wars with NRL + other weird debug issues
+		original_tag = NRL
 
 		# TNO-GFL
 		original_tag = GAK
@@ -189,38 +189,6 @@ is_moskowien_splits = {
 	}
 }
 
-is_after_midnight_nation = {
-	OR = {
-		tag = TMA
-		tag = TMB
-		tag = TMC
-		tag = TMD
-		tag = TME
-		tag = TMF
-		tag = TMG
-		tag = TMH
-		tag = TMI
-		tag = TMJ
-		tag = TMK
-		tag = TML
-		tag = TMM
-		tag = TMN
-		tag = TMO
-		tag = TMP
-		tag = TMQ
-		tag = TMR
-		tag = TMS
-		tag = TMT
-		tag = TMU
-		tag = TMV
-		tag = TMW
-		tag = TMX
-		tag = TMY
-		tag = VIL
-		tag = KOM
-	}
-}
-
 can_form_southern_urals = {
 	AND = {
 		owns_state = 582
@@ -331,7 +299,7 @@ can_form_central_siberia = {
 		owns_state = 568
 		owns_state = 569
 		owns_state = 570
-		#owns_state = 576
+		owns_state = 576
 		owns_state = 577
 		owns_state = 578
 		owns_state = 654
@@ -574,7 +542,7 @@ WSR_WSB_is_compatible = {
 				OR = {
 					WSB = {
 						original_tag = SVR
-						has_government = despotism
+						has_government = paternalism
 					}
 					WSB = {
 						original_tag = TYM
@@ -591,7 +559,7 @@ WSR_WSB_is_compatible = {
 				OR = {
 					WSB = {
 						original_tag = SVR
-						has_government = despotism
+						has_government = paternalism
 					}
 					WSB = {
 						original_tag = TYM
@@ -622,7 +590,7 @@ WSR_WSB_is_compatible = {
 					WSB = {
 						AND = {
 							original_tag = SVR
-							has_government = despotism
+							has_government = paternalism
 						}
 					}
 				}
@@ -647,13 +615,7 @@ CSB_FST_is_compatible = {
 				}
 				FST = {
 					original_tag = MAG
-					OR = {
-						has_government = paternalism
-						has_country_leader = {
-							character = MAG_Mitchell_Werbell
-							ruling_only = yes
-						}
-					}
+					has_government = paternalism
 				}
 			}
 			AND = {
@@ -753,9 +715,9 @@ RWS_SIB_is_compatible = {
 				OR = {
 					SIB = {
 						original_tag = MAG
-						has_country_leader = {
-							character = MAG_Mikhail_Matkovsky
-							ruling_only = yes
+						OR = {
+							has_government = fascism
+							has_government = despotism
 						}
 					}
 					SIB = {
@@ -827,9 +789,9 @@ RWS_SIB_is_compatible = {
 					SIB = {
 						original_tag = MAG
 						NOT = {
-							has_country_leader = {
-								character = MAG_Mikhail_Matkovsky
-								ruling_only = yes
+							OR = {
+								has_government = fascism
+								has_government = despotism
 							}
 						}
 					}
@@ -861,9 +823,9 @@ RWS_SIB_is_compatible = {
 					SIB = {
 						original_tag = MAG
 						NOT = {
-							has_country_leader = {
-								character = MAG_Mikhail_Matkovsky
-								ruling_only = yes
+							OR = {
+								has_government = fascism
+								has_government = despotism
 							}
 						}
 					}
@@ -887,9 +849,9 @@ RWS_SIB_is_compatible = {
 					SIB = {
 						original_tag = MAG
 						NOT = {
-							has_country_leader = {
-								character = MAG_Mikhail_Matkovsky
-								ruling_only = yes
+							OR = {
+								has_government = fascism
+								has_government = despotism
 							}
 						}
 					}
@@ -936,9 +898,9 @@ RWS_SIB_is_compatible = {
 					SIB = {
 						original_tag = MAG
 						NOT = {
-							has_country_leader = {
-								character = MAG_Mikhail_Matkovsky
-								ruling_only = yes
+							OR = {
+								has_government = fascism
+								has_government = despotism
 							}
 						}
 					}
@@ -954,7 +916,7 @@ RWS_SIB_is_compatible = {
 			AND = {
 				RWS = {
 					original_tag = SVR
-					has_government = despotism
+					has_government = paternalism
 				}
 				OR = {
 					SIB = {
@@ -976,9 +938,9 @@ RWS_SIB_is_compatible = {
 					SIB = {
 						original_tag = MAG
 						NOT = {
-							has_country_leader = {
-								character = MAG_Mikhail_Matkovsky
-								ruling_only = yes
+							OR = {
+								has_government = fascism
+								has_government = despotism
 							}
 						}
 					}
@@ -1012,9 +974,9 @@ RWS_SIB_is_compatible = {
 					SIB = {
 						original_tag = MAG
 						NOT = {
-							has_country_leader = {
-								character = MAG_Mikhail_Matkovsky
-								ruling_only = yes
+							OR = {
+								has_government = fascism
+								has_government = despotism
 							}
 						}
 					}
@@ -1077,6 +1039,7 @@ RWS_SIB_is_compatible = {
 
 is_russian_state = {
 	OR = {
+		state = 213
 		state = 214
 		state = 215
 		state = 249
@@ -1147,6 +1110,7 @@ is_russian_state = {
 		state = 567
 		state = 758
 		#state = 329
+		state = 814
 		state = 566
 		state = 565
 		state = 564
@@ -1394,7 +1358,7 @@ RUS_consider_communist_regime = {
 		}
 		AND = {
 			original_tag = SVR
-			has_government = despotism
+			has_government = paternalism
 		}
 	}
 }

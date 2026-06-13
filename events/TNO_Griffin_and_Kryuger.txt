@@ -1,5 +1,7 @@
 ﻿add_namespace = griffin_and_kryuger_pre_regional
 add_namespace = griffin_and_kryuger_smuta
+add_namespace = griffin_and_kryuger_regional
+
 # Strange New World
 country_event = {
 	id = griffin_and_kryuger_pre_regional.1
@@ -646,6 +648,48 @@ country_event = {
 }
 
 country_event = {
+	id = griffin_and_kryuger_pre_regional.45
+	immediate = { log = "[GetDateText]: [Root.GetName]: event griffin_and_kryuger_pre_regional.45" }
+	title = griffin_and_kryuger_pre_regional.45.t
+	desc = griffin_and_kryuger_pre_regional.45.desc
+	#picture = 
+
+	is_triggered_only = yes
+
+	option = {
+		name = griffin_and_kryuger_pre_regional.45.a
+	}
+}
+
+country_event = {
+	id = griffin_and_kryuger_pre_regional.46
+	immediate = { log = "[GetDateText]: [Root.GetName]: event griffin_and_kryuger_pre_regional.46" }
+	title = griffin_and_kryuger_pre_regional.46.t
+	desc = griffin_and_kryuger_pre_regional.46.desc
+	#picture = 
+
+	is_triggered_only = yes
+
+	option = {
+		name = griffin_and_kryuger_pre_regional.46.a
+	}
+}
+
+country_event = {
+	id = griffin_and_kryuger_pre_regional.47
+	immediate = { log = "[GetDateText]: [Root.GetName]: event griffin_and_kryuger_pre_regional.47" }
+	title = griffin_and_kryuger_pre_regional.47.t
+	desc = griffin_and_kryuger_pre_regional.47.desc
+	#picture = 
+
+	is_triggered_only = yes
+
+	option = {
+		name = griffin_and_kryuger_pre_regional.47.a
+	}
+}
+
+country_event = {
 	id = griffin_and_kryuger_smuta.1 #option A
 	immediate = { log = "[GetDateText]: [Root.GetName]: event griffin_and_kryuger_smuta.1" }
 	title = griffin_and_kryuger_smuta.1.t
@@ -711,5 +755,50 @@ country_event = {
 			popularity = 0.1
 		}
 		TNO_Country_Closing_Screen_Show = yes
+	}
+}
+
+country_event = {
+	id = griffin_and_kryuger_smuta.5
+	immediate = { log = "[GetDateText]: [Root.GetName]: event griffin_and_kryuger_smuta.5" }
+	title = griffin_and_kryuger_smuta.5.t
+	desc = griffin_and_kryuger_smuta.5.desc
+	#picture = 
+
+	is_triggered_only = yes
+
+	option = {
+		name = griffin_and_kryuger_smuta.5.a
+	}
+}
+
+# New Technologies
+# https://www.pixiv.net/en/artworks/73932724
+country_event = {
+	id = griffin_and_kryuger_regional.1
+	immediate = { log = "[GetDateText]: [Root.GetName]: event griffin_and_kryuger_regional.1" }
+	title = griffin_and_kryuger_regional.1.t
+	desc = griffin_and_kryuger_regional.1.desc
+	picture = GFX_report_event_ak12
+
+	is_triggered_only = yes
+
+	option = {
+		name = griffin_and_kryuger_regional.1.a
+	}
+}
+
+# One, Indivisible
+country_event = {
+	id = griffin_and_kryuger_regional.2
+	immediate = { log = "[GetDateText]: [Root.GetName]: event griffin_and_kryuger_regional.2" }
+	title = griffin_and_kryuger_regional.2.t
+	desc = griffin_and_kryuger_regional.2.desc
+	picture = GFX_report_event_lyons_frown
+
+	is_triggered_only = yes
+
+	option = {
+		name = griffin_and_kryuger_regional.2.a
 	}
 }

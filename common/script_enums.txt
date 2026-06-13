@@ -454,7 +454,7 @@ script_enum_equipment_bonus_type = {
 	light_cruiser
 	# battleship
 
-	##
+	## jesus hell
 	anti_air_equipment_4
 	anti_air_shoulder_equipment_0
 	anti_air_shoulder_equipment_1

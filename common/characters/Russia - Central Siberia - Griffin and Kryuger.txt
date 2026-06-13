@@ -1,4 +1,45 @@
 characters = {
+	GAK_no_leader = {
+		name = GAK_no_leader
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/Generics/leader_unknown.dds"
+			}
+		}
+		country_leader = {
+			ideology = communist_subtype
+		}
+		country_leader = {
+			ideology = socialist_subtype
+		}
+		country_leader = {
+			ideology = progressivism_subtype
+		}
+		country_leader = {
+			ideology = liberalism_subtype
+		}
+		country_leader = {
+			ideology = liberal_conservatism_subtype
+		}
+		country_leader = {
+			ideology = conservatism_subtype
+		}
+		country_leader = {
+			ideology = paternalism_subtype
+		}
+		country_leader = {
+			ideology = despotism_subtype
+		}
+		country_leader = {
+			ideology = ultranationalism_subtype
+		}
+		country_leader = {
+			ideology = fascism_subtype
+		}
+		country_leader = {
+			ideology = national_socialism_subtype
+		}
+	}
 	GAK_berezovich_kryuger = {
 		name = GAK_berezovich_kryuger
 		portraits = {
@@ -26,6 +67,14 @@ characters = {
 			civilian = {
 				large = "gfx/leaders/GAK/Portrait_GAK_Griffin_Lyons.png"
 			}
+		}
+		country_leader = {
+			desc = GAK_griffin_lyons_desc
+			ideology = despotism_rossartrism_subtype
+		}
+		country_leader = {
+			desc = GAK_griffin_lyons_desc
+			ideology = paternalism_rossartrism_subtype
 		}
 		country_leader = {
 			desc = GAK_griffin_lyons_desc
@@ -215,7 +264,7 @@ characters = {
 		portraits = {
 			civilian = {
 				small = "GFX_idea_Generic_Position_Vacant"
-				large = "gfx/leaders/ZZZ/Portrait_ZZZ_Anarchy.png"
+				large = "gfx/leaders/ZZZ/Portrait_ZZZ_Anarchy.dds"
 			}
 		}
 		advisor = {

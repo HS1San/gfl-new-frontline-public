@@ -6,7 +6,7 @@ GAK_clear_focus_tree = {
 	clr_country_flag = GAK_lyons_smuta_tree
 	clr_country_flag = GAK_kryuger_smuta_tree
 	clr_country_flag = GAK_lyons_regional_tree
-	clr_country_flag = GAK_lyons_super_regional_tree
+	clr_country_flag = GAK_kryuger_regional_tree
 }
 
 GAK_war_for_the_company_initial = {

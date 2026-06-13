@@ -12,8 +12,43 @@ spriteTypes = {
 	}
 
 	SpriteType = {
+		name = "GFX_GAK_21st_Ideas_20th_Means"
+		texturefile = "gfx/interface/goals/GAK_21st_Ideas_20th_Means.png"
+	}
+
+	SpriteType = {
+		name = "GFX_GAK_Across_the_Kind_Earth"
+		texturefile = "gfx/interface/goals/GAK_Across_the_Kind_Earth.png"
+	}
+
+	SpriteType = {
 		name = "GFX_GAK_Aeronautical_Supply_and_Demand"
 		texturefile = "gfx/interface/goals/GAK_Aeronautical_Supply_and_Demand.png"
+	}
+
+	SpriteType = {
+		name = "GFX_GAK_Agenda_Item_A_National_Reorganization"
+		texturefile = "gfx/interface/goals/GAK_Agenda_Item_A_National_Reorganization.png"
+	}
+
+	SpriteType = {
+		name = "GFX_GAK_Agenda_Item_B1_The_Technological_Foundations"
+		texturefile = "gfx/interface/goals/GAK_Agenda_Item_B1_The_Technological_Foundations.png"
+	}
+
+	SpriteType = {
+		name = "GFX_GAK_Agenda_Item_B2_On_Achieving_Practical_Rossartrist_Economics"
+		texturefile = "gfx/interface/goals/GAK_Agenda_Item_B2_On_Achieving_Practical_Rossartrist_Economics.png"
+	}
+
+	SpriteType = {
+		name = "GFX_GAK_Agenda_Item_B_Economic_Restructuring"
+		texturefile = "gfx/interface/goals/GAK_Agenda_Item_B_Economic_Restructuring.png"
+	}
+
+	SpriteType = {
+		name = "GFX_GAK_Agenda_Item_C_National_Defense"
+		texturefile = "gfx/interface/goals/GAK_Agenda_Item_C_National_Defense.png"
 	}
 
 	SpriteType = {
@@ -32,6 +67,16 @@ spriteTypes = {
 	}
 
 	SpriteType = {
+		name = "GFX_GAK_An_Efficient_Society"
+		texturefile = "gfx/interface/goals/GAK_An_Efficient_Society.png"
+	}
+
+	SpriteType = {
+		name = "GFX_GAK_An_Equal_Society"
+		texturefile = "gfx/interface/goals/GAK_An_Equal_Society.png"
+	}
+
+	SpriteType = {
 		name = "GFX_GAK_An_Industrial_Base"
 		texturefile = "gfx/interface/goals/GAK_An_Industrial_Base.png"
 	}
@@ -47,6 +92,16 @@ spriteTypes = {
 	}
 
 	SpriteType = {
+		name = "GFX_GAK_Assemble_A_General_Staff"
+		texturefile = "gfx/interface/goals/GAK_Assemble_A_General_Staff.png"
+	}
+
+	SpriteType = {
+		name = "GFX_GAK_Assemble_the_Council"
+		texturefile = "gfx/interface/goals/GAK_Assemble_the_Council.png"
+	}
+
+	SpriteType = {
 		name = "GFX_GAK_Assemble_The_General_Staff"
 		texturefile = "gfx/interface/goals/GAK_Assemble_The_General_Staff.png"
 	}
@@ -54,6 +109,11 @@ spriteTypes = {
 	SpriteType = {
 		name = "GFX_GAK_Assembling_The_Case"
 		texturefile = "gfx/interface/goals/GAK_Assembling_The_Case.png"
+	}
+
+	SpriteType = {
+		name = "GFX_GAK_A_Backwater_Reborn"
+		texturefile = "gfx/interface/goals/GAK_A_Backwater_Reborn.png"
 	}
 
 	SpriteType = {
@@ -77,13 +137,28 @@ spriteTypes = {
 	}
 
 	SpriteType = {
+		name = "GFX_GAK_A_Common_Economy"
+		texturefile = "gfx/interface/goals/GAK_A_Common_Economy.png"
+	}
+
+	SpriteType = {
 		name = "GFX_GAK_A_Common_Future"
 		texturefile = "gfx/interface/goals/GAK_A_Common_Future.png"
 	}
 
 	SpriteType = {
+		name = "GFX_GAK_A_Deal_With_Traitors"
+		texturefile = "gfx/interface/goals/GAK_A_Deal_With_Traitors.png"
+	}
+
+	SpriteType = {
 		name = "GFX_GAK_A_Dolls_Place_In_Siberia"
 		texturefile = "gfx/interface/goals/GAK_A_Dolls_Place_In_Siberia.png"
+	}
+
+	SpriteType = {
+		name = "GFX_GAK_A_Fair_Parliament"
+		texturefile = "gfx/interface/goals/GAK_A_Fair_Parliament.png"
 	}
 
 	SpriteType = {
@@ -112,8 +187,23 @@ spriteTypes = {
 	}
 
 	SpriteType = {
+		name = "GFX_GAK_A_Military_Concern"
+		texturefile = "gfx/interface/goals/GAK_A_Military_Concern.png"
+	}
+
+	SpriteType = {
 		name = "GFX_GAK_A_Moment_To_Breathe"
 		texturefile = "gfx/interface/goals/GAK_A_Moment_To_Breathe.png"
+	}
+
+	SpriteType = {
+		name = "GFX_GAK_A_New_Look"
+		texturefile = "gfx/interface/goals/GAK_A_New_Look.png"
+	}
+
+	SpriteType = {
+		name = "GFX_GAK_A_Northern_Beacon"
+		texturefile = "gfx/interface/goals/GAK_A_Northern_Beacon.png"
 	}
 
 	SpriteType = {
@@ -127,8 +217,33 @@ spriteTypes = {
 	}
 
 	SpriteType = {
+		name = "GFX_GAK_A_Rossartrist_Society"
+		texturefile = "gfx/interface/goals/GAK_A_Rossartrist_Society.png"
+	}
+
+	SpriteType = {
+		name = "GFX_GAK_A_Safe_Society"
+		texturefile = "gfx/interface/goals/GAK_A_Safe_Society.png"
+	}
+
+	SpriteType = {
+		name = "GFX_GAK_A_Second_Siberian_Lifeline"
+		texturefile = "gfx/interface/goals/GAK_A_Second_Siberian_Lifeline.png"
+	}
+
+	SpriteType = {
+		name = "GFX_GAK_A_Stern_Rebuke"
+		texturefile = "gfx/interface/goals/GAK_A_Stern_Rebuke.png"
+	}
+
+	SpriteType = {
 		name = "GFX_GAK_A_Team_Again"
 		texturefile = "gfx/interface/goals/GAK_A_Team_Again.png"
+	}
+
+	SpriteType = {
+		name = "GFX_GAK_A_Training_Standard"
+		texturefile = "gfx/interface/goals/GAK_A_Training_Standard.png"
 	}
 
 	SpriteType = {
@@ -142,13 +257,28 @@ spriteTypes = {
 	}
 
 	SpriteType = {
+		name = "GFX_GAK_Balancing_Worker_Interests"
+		texturefile = "gfx/interface/goals/GAK_Balancing_Worker_Interests.png"
+	}
+
+	SpriteType = {
 		name = "GFX_GAK_Because_He_Isnt"
 		texturefile = "gfx/interface/goals/GAK_Because_He_Isnt.png"
 	}
 
 	SpriteType = {
+		name = "GFX_GAK_Building_From_the_Soviets"
+		texturefile = "gfx/interface/goals/GAK_Building_From_the_Soviets.png"
+	}
+
+	SpriteType = {
 		name = "GFX_GAK_Building_Lyons_MO"
 		texturefile = "gfx/interface/goals/GAK_Building_Lyons_MO.png"
+	}
+
+	SpriteType = {
+		name = "GFX_GAK_Burning_Down_the_House"
+		texturefile = "gfx/interface/goals/GAK_Burning_Down_the_House.png"
 	}
 
 	SpriteType = {
@@ -169,6 +299,11 @@ spriteTypes = {
 	SpriteType = {
 		name = "GFX_GAK_Changing_The_Game"
 		texturefile = "gfx/interface/goals/GAK_Changing_The_Game.png"
+	}
+
+	SpriteType = {
+		name = "GFX_GAK_Cheap_Tireless_Replaceable"
+		texturefile = "gfx/interface/goals/GAK_Cheap_Tireless_Replaceable.png"
 	}
 
 	SpriteType = {
@@ -202,8 +337,23 @@ spriteTypes = {
 	}
 
 	SpriteType = {
+		name = "GFX_GAK_Clouds_of_Aluminium"
+		texturefile = "gfx/interface/goals/GAK_Clouds_of_Aluminium.png"
+	}
+
+	SpriteType = {
+		name = "GFX_GAK_Collecting_the_Figures"
+		texturefile = "gfx/interface/goals/GAK_Collecting_the_Figures.png"
+	}
+
+	SpriteType = {
 		name = "GFX_GAK_Collecting_The_Staff"
 		texturefile = "gfx/interface/goals/GAK_Collecting_The_Staff.png"
+	}
+
+	SpriteType = {
+		name = "GFX_GAK_Combined_Arms_Perfected"
+		texturefile = "gfx/interface/goals/GAK_Combined_Arms_Perfected.png"
 	}
 
 	SpriteType = {
@@ -232,6 +382,16 @@ spriteTypes = {
 	}
 
 	SpriteType = {
+		name = "GFX_GAK_Directorate_For_A_Doll_Development"
+		texturefile = "gfx/interface/goals/GAK_Directorate_For_A_Doll_Development.png"
+	}
+
+	SpriteType = {
+		name = "GFX_GAK_Directorate_for_Industrial_Development_and_Coordination"
+		texturefile = "gfx/interface/goals/GAK_Directorate_for_Industrial_Development_and_Coordination.png"
+	}
+
+	SpriteType = {
 		name = "GFX_GAK_Dolls_In_Premium"
 		texturefile = "gfx/interface/goals/GAK_Dolls_In_Premium.png"
 	}
@@ -257,13 +417,43 @@ spriteTypes = {
 	}
 
 	SpriteType = {
+		name = "GFX_GAK_Earning_Your_Wings"
+		texturefile = "gfx/interface/goals/GAK_Earning_Your_Wings.png"
+	}
+
+	SpriteType = {
+		name = "GFX_GAK_Educational_Interests"
+		texturefile = "gfx/interface/goals/GAK_Educational_Interests.png"
+	}
+
+	SpriteType = {
 		name = "GFX_GAK_Empty_Hands"
 		texturefile = "gfx/interface/goals/GAK_Empty_Hands.png"
 	}
 
 	SpriteType = {
+		name = "GFX_GAK_Empty_Promises"
+		texturefile = "gfx/interface/goals/GAK_Empty_Promises.png"
+	}
+
+	SpriteType = {
+		name = "GFX_GAK_Encourage_Business"
+		texturefile = "gfx/interface/goals/GAK_Encourage_Business.png"
+	}
+
+	SpriteType = {
 		name = "GFX_GAK_Enlist_With_Griffin_Today"
 		texturefile = "gfx/interface/goals/GAK_Enlist_With_Griffin_Today.png"
+	}
+
+	SpriteType = {
+		name = "GFX_GAK_Ensuring_Business_Security"
+		texturefile = "gfx/interface/goals/GAK_Ensuring_Business_Security.png"
+	}
+
+	SpriteType = {
+		name = "GFX_GAK_Ensuring_Military_Scrutiny"
+		texturefile = "gfx/interface/goals/GAK_Ensuring_Military_Scrutiny.png"
 	}
 
 	SpriteType = {
@@ -287,6 +477,16 @@ spriteTypes = {
 	}
 
 	SpriteType = {
+		name = "GFX_GAK_Eyes_Turned_Northwards"
+		texturefile = "gfx/interface/goals/GAK_Eyes_Turned_Northwards.png"
+	}
+
+	SpriteType = {
+		name = "GFX_GAK_Faceless_Torchbearers"
+		texturefile = "gfx/interface/goals/GAK_Faceless_Torchbearers.png"
+	}
+
+	SpriteType = {
 		name = "GFX_GAK_Fill_The_Arsenals"
 		texturefile = "gfx/interface/goals/GAK_Fill_The_Arsenals.png"
 	}
@@ -302,6 +502,11 @@ spriteTypes = {
 	}
 
 	SpriteType = {
+		name = "GFX_GAK_For_Mother_Russia"
+		texturefile = "gfx/interface/goals/GAK_For_Mother_Russia.png"
+	}
+
+	SpriteType = {
 		name = "GFX_GAK_Friend_Now_Traitor"
 		texturefile = "gfx/interface/goals/GAK_Friend_Now_Traitor.png"
 	}
@@ -312,6 +517,16 @@ spriteTypes = {
 	}
 
 	SpriteType = {
+		name = "GFX_GAK_From_the_Fair_Blue_Sky"
+		texturefile = "gfx/interface/goals/GAK_From_the_Fair_Blue_Sky.png"
+	}
+
+	SpriteType = {
+		name = "GFX_GAK_Funding_Future_Wars"
+		texturefile = "gfx/interface/goals/GAK_Funding_Future_Wars.png"
+	}
+
+	SpriteType = {
 		name = "GFX_GAK_Goods_From_The_West"
 		texturefile = "gfx/interface/goals/GAK_Goods_From_The_West.png"
 	}
@@ -319,6 +534,11 @@ spriteTypes = {
 	SpriteType = {
 		name = "GFX_GAK_Good_Enough"
 		texturefile = "gfx/interface/goals/GAK_Good_Enough.png"
+	}
+
+	SpriteType = {
+		name = "GFX_GAK_Grasping_Our_Potential"
+		texturefile = "gfx/interface/goals/GAK_Grasping_Our_Potential.png"
 	}
 
 	SpriteType = {
@@ -342,8 +562,13 @@ spriteTypes = {
 	}
 
 	SpriteType = {
-		name = "GFX_GAK_Humans_Are_Cheaper"
-		texturefile = "gfx/interface/goals/GAK_Humans_Are_Cheaper.png"
+		name = "GFX_GAK_Humanity_And_T_Dolls"
+		texturefile = "gfx/interface/goals/GAK_Humanity_And_T_Dolls.png"
+	}
+
+	SpriteType = {
+		name = "GFX_GAK_Humans_are_cheaper"
+		texturefile = "gfx/interface/goals/GAK_Humans_are_cheaper.png"
 	}
 
 	SpriteType = {
@@ -352,13 +577,33 @@ spriteTypes = {
 	}
 
 	SpriteType = {
+		name = "GFX_GAK_Industry_And_Guns"
+		texturefile = "gfx/interface/goals/GAK_Industry_And_Guns.png"
+	}
+
+	SpriteType = {
 		name = "GFX_GAK_Integrate_The_Crown_Unions"
 		texturefile = "gfx/interface/goals/GAK_Integrate_The_Crown_Unions.png"
 	}
 
 	SpriteType = {
+		name = "GFX_GAK_In_The_Universities_of_Tomsk"
+		texturefile = "gfx/interface/goals/GAK_In_The_Universities_of_Tomsk.png"
+	}
+
+	SpriteType = {
 		name = "GFX_GAK_IoP_Quality_Promised"
 		texturefile = "gfx/interface/goals/GAK_IoP_Quality_Promised.png"
+	}
+
+	SpriteType = {
+		name = "GFX_GAK_IOP_Special_Interests"
+		texturefile = "gfx/interface/goals/GAK_IOP_Special_Interests.png"
+	}
+
+	SpriteType = {
+		name = "GFX_GAK_IOP_Sponsored_Schools"
+		texturefile = "gfx/interface/goals/GAK_IOP_Sponsored_Schools.png"
 	}
 
 	SpriteType = {
@@ -432,6 +677,11 @@ spriteTypes = {
 	}
 
 	SpriteType = {
+		name = "GFX_GAK_Matters_of_Land_and_Sky"
+		texturefile = "gfx/interface/goals/GAK_Matters_of_Land_and_Sky.png"
+	}
+
+	SpriteType = {
 		name = "GFX_GAK_Meeting_Baser_Needs"
 		texturefile = "gfx/interface/goals/GAK_Meeting_Baser_Needs.png"
 	}
@@ -447,6 +697,11 @@ spriteTypes = {
 	}
 
 	SpriteType = {
+		name = "GFX_GAK_Modern_Military_Theory"
+		texturefile = "gfx/interface/goals/GAK_Modern_Military_Theory.png"
+	}
+
+	SpriteType = {
 		name = "GFX_GAK_More_Coffee_Please"
 		texturefile = "gfx/interface/goals/GAK_More_Coffee_Please.png"
 	}
@@ -457,13 +712,43 @@ spriteTypes = {
 	}
 
 	SpriteType = {
+		name = "GFX_GAK_Moths_to_Our_Flame"
+		texturefile = "gfx/interface/goals/GAK_Moths_to_Our_Flame.png"
+	}
+
+	SpriteType = {
+		name = "GFX_GAK_Never_Another_Surprise"
+		texturefile = "gfx/interface/goals/GAK_Never_Another_Surprise.png"
+	}
+
+	SpriteType = {
+		name = "GFX_GAK_New_Age_Medicine"
+		texturefile = "gfx/interface/goals/GAK_New_Age_Medicine.png"
+	}
+
+	SpriteType = {
 		name = "GFX_GAK_New_Our_Neighbours"
 		texturefile = "gfx/interface/goals/GAK_New_Our_Neighbours.png"
 	}
 
 	SpriteType = {
+		name = "GFX_GAK_NGHP"
+		texturefile = "gfx/interface/goals/GAK_NGHP.png"
+	}
+
+	SpriteType = {
+		name = "GFX_GAK_NGVP"
+		texturefile = "gfx/interface/goals/GAK_NGVP.png"
+	}
+
+	SpriteType = {
 		name = "GFX_GAK_Nobodys_Perfect"
 		texturefile = "gfx/interface/goals/GAK_Nobodys_Perfect.png"
+	}
+
+	SpriteType = {
+		name = "GFX_GAK_Nothing_But_Us"
+		texturefile = "gfx/interface/goals/GAK_Nothing_But_Us.png"
 	}
 
 	SpriteType = {
@@ -482,6 +767,16 @@ spriteTypes = {
 	}
 
 	SpriteType = {
+		name = "GFX_GAK_No_You_Cant_Purge_Each_Other"
+		texturefile = "gfx/interface/goals/GAK_No_You_Cant_Purge_Each_Other.png"
+	}
+
+	SpriteType = {
+		name = "GFX_GAK_Office_of_Economic_Restructuring"
+		texturefile = "gfx/interface/goals/GAK_Office_of_Economic_Restructuring.png"
+	}
+
+	SpriteType = {
 		name = "GFX_GAK_Office_Politics"
 		texturefile = "gfx/interface/goals/GAK_Office_Politics.png"
 	}
@@ -492,8 +787,18 @@ spriteTypes = {
 	}
 
 	SpriteType = {
+		name = "GFX_GAK_Omnidirectional_Assault"
+		texturefile = "gfx/interface/goals/GAK_Omnidirectional_Assault.png"
+	}
+
+	SpriteType = {
 		name = "GFX_GAK_One_Final_Chance"
 		texturefile = "gfx/interface/goals/GAK_One_Final_Chance.png"
+	}
+
+	SpriteType = {
+		name = "GFX_GAK_One_Two_Three"
+		texturefile = "gfx/interface/goals/GAK_One_Two_Three.png"
 	}
 
 	SpriteType = {
@@ -542,6 +847,11 @@ spriteTypes = {
 	}
 
 	SpriteType = {
+		name = "GFX_GAK_Out_Of_Your_League"
+		texturefile = "gfx/interface/goals/GAK_Out_Of_Your_League.png"
+	}
+
+	SpriteType = {
 		name = "GFX_GAK_Preparing_The_Tinder"
 		texturefile = "gfx/interface/goals/GAK_Preparing_The_Tinder.png"
 	}
@@ -562,8 +872,18 @@ spriteTypes = {
 	}
 
 	SpriteType = {
+		name = "GFX_GAK_Rags_to_Uniforms"
+		texturefile = "gfx/interface/goals/GAK_Rags_to_Uniforms.png"
+	}
+
+	SpriteType = {
 		name = "GFX_GAK_Raid_Local_Militias"
 		texturefile = "gfx/interface/goals/GAK_Raid_Local_Militias.png"
+	}
+
+	SpriteType = {
+		name = "GFX_GAK_Rebuilding_Infrastructure"
+		texturefile = "gfx/interface/goals/GAK_Rebuilding_Infrastructure.png"
 	}
 
 	SpriteType = {
@@ -584,6 +904,11 @@ spriteTypes = {
 	SpriteType = {
 		name = "GFX_GAK_Reopen_The_Factories"
 		texturefile = "gfx/interface/goals/GAK_Reopen_The_Factories.png"
+	}
+
+	SpriteType = {
+		name = "GFX_GAK_Repurposing_the_Old_for_the_Many"
+		texturefile = "gfx/interface/goals/GAK_Repurposing_the_Old_for_the_Many.png"
 	}
 
 	SpriteType = {
@@ -612,8 +937,33 @@ spriteTypes = {
 	}
 
 	SpriteType = {
+		name = "GFX_GAK_Roads_Homes_and_Everything_Else"
+		texturefile = "gfx/interface/goals/GAK_Roads_Homes_and_Everything_Else.png"
+	}
+
+	SpriteType = {
 		name = "GFX_GAK_Rossartres_Vision"
 		texturefile = "gfx/interface/goals/GAK_Rossartres_Vision.png"
+	}
+
+	SpriteType = {
+		name = "GFX_GAK_Russian_Railways"
+		texturefile = "gfx/interface/goals/GAK_Russian_Railways.png"
+	}
+
+	SpriteType = {
+		name = "GFX_GAK_Russias_Second_Life"
+		texturefile = "gfx/interface/goals/GAK_Russias_Second_Life.png"
+	}
+
+	SpriteType = {
+		name = "GFX_GAK_Secretariat_for_Economic_Affairs"
+		texturefile = "gfx/interface/goals/GAK_Secretariat_for_Economic_Affairs.png"
+	}
+
+	SpriteType = {
+		name = "GFX_GAK_Secretariat_of_National_Defense"
+		texturefile = "gfx/interface/goals/GAK_Secretariat_of_National_Defense.png"
 	}
 
 	SpriteType = {
@@ -632,6 +982,16 @@ spriteTypes = {
 	}
 
 	SpriteType = {
+		name = "GFX_GAK_Standards_Standards_Standards"
+		texturefile = "gfx/interface/goals/GAK_Standards_Standards_Standards.png"
+	}
+
+	SpriteType = {
+		name = "GFX_GAK_STEM_Development"
+		texturefile = "gfx/interface/goals/GAK_STEM_Development.png"
+	}
+
+	SpriteType = {
 		name = "GFX_GAK_Strange_New_World"
 		texturefile = "gfx/interface/goals/GAK_Strange_New_World.png"
 	}
@@ -639,6 +999,16 @@ spriteTypes = {
 	SpriteType = {
 		name = "GFX_GAK_Strike_Down_The_Old"
 		texturefile = "gfx/interface/goals/GAK_Strike_Down_The_Old.png"
+	}
+
+	SpriteType = {
+		name = "GFX_GAK_Supporting_the_Private_Sector"
+		texturefile = "gfx/interface/goals/GAK_Supporting_the_Private_Sector.png"
+	}
+
+	SpriteType = {
+		name = "GFX_GAK_Taking_Flight"
+		texturefile = "gfx/interface/goals/GAK_Taking_Flight.png"
 	}
 
 	SpriteType = {
@@ -662,8 +1032,23 @@ spriteTypes = {
 	}
 
 	SpriteType = {
+		name = "GFX_GAK_Thats_Not_How_Gears_Work"
+		texturefile = "gfx/interface/goals/GAK_Thats_Not_How_Gears_Work.png"
+	}
+
+	SpriteType = {
+		name = "GFX_GAK_There_Has_Got_To_Be_A_Way"
+		texturefile = "gfx/interface/goals/GAK_There_Has_Got_To_Be_A_Way.png"
+	}
+
+	SpriteType = {
 		name = "GFX_GAK_They_Are_Russians_Too"
 		texturefile = "gfx/interface/goals/GAK_They_Are_Russians_Too.png"
+	}
+
+	SpriteType = {
+		name = "GFX_GAK_The_Affairs_of_the_Council"
+		texturefile = "gfx/interface/goals/GAK_The_Affairs_of_the_Council.png"
 	}
 
 	SpriteType = {
@@ -672,8 +1057,33 @@ spriteTypes = {
 	}
 
 	SpriteType = {
+		name = "GFX_GAK_The_Automated_Economy"
+		texturefile = "gfx/interface/goals/GAK_The_Automated_Economy.png"
+	}
+
+	SpriteType = {
+		name = "GFX_GAK_The_Best_Brightest_and_Most_Fanatical"
+		texturefile = "gfx/interface/goals/GAK_The_Best_Brightest_and_Most_Fanatical.png"
+	}
+
+	SpriteType = {
+		name = "GFX_GAK_The_Biggest_Tent_in_the_World"
+		texturefile = "gfx/interface/goals/GAK_The_Biggest_Tent_in_the_World.png"
+	}
+
+	SpriteType = {
+		name = "GFX_GAK_The_Bloodied_Sun"
+		texturefile = "gfx/interface/goals/GAK_The_Bloodied_Sun.png"
+	}
+
+	SpriteType = {
 		name = "GFX_GAK_The_Day_After"
 		texturefile = "gfx/interface/goals/GAK_The_Day_After.png"
+	}
+
+	SpriteType = {
+		name = "GFX_GAK_The_Design_Bureaus_Scheme"
+		texturefile = "gfx/interface/goals/GAK_The_Design_Bureaus_Scheme.png"
 	}
 
 	SpriteType = {
@@ -692,6 +1102,16 @@ spriteTypes = {
 	}
 
 	SpriteType = {
+		name = "GFX_GAK_The_End_of_Dreams"
+		texturefile = "gfx/interface/goals/GAK_The_End_of_Dreams.png"
+	}
+
+	SpriteType = {
+		name = "GFX_GAK_The_Failed_Experiment"
+		texturefile = "gfx/interface/goals/GAK_The_Failed_Experiment.png"
+	}
+
+	SpriteType = {
 		name = "GFX_GAK_The_First_Promethean"
 		texturefile = "gfx/interface/goals/GAK_The_First_Promethean.png"
 	}
@@ -702,13 +1122,53 @@ spriteTypes = {
 	}
 
 	SpriteType = {
+		name = "GFX_GAK_The_Illusion_of_Participation"
+		texturefile = "gfx/interface/goals/GAK_The_Illusion_of_Participation.png"
+	}
+
+	SpriteType = {
+		name = "GFX_GAK_The_Invisible_Restrained_Hand_of_the_Market"
+		texturefile = "gfx/interface/goals/GAK_The_Invisible_Restrained_Hand_of_the_Market.png"
+	}
+
+	SpriteType = {
 		name = "GFX_GAK_The_Long_Haul"
 		texturefile = "gfx/interface/goals/GAK_The_Long_Haul.png"
 	}
 
 	SpriteType = {
+		name = "GFX_GAK_The_Matters_Of_Military"
+		texturefile = "gfx/interface/goals/GAK_The_Matters_Of_Military.png"
+	}
+
+	SpriteType = {
+		name = "GFX_GAK_The_Military_Industrial_Sector"
+		texturefile = "gfx/interface/goals/GAK_The_Military_Industrial_Sector.png"
+	}
+
+	SpriteType = {
+		name = "GFX_GAK_The_Military_Interests_Party"
+		texturefile = "gfx/interface/goals/GAK_The_Military_Interests_Party.png"
+	}
+
+	SpriteType = {
+		name = "GFX_GAK_The_Oversight_Commission"
+		texturefile = "gfx/interface/goals/GAK_The_Oversight_Commission.png"
+	}
+
+	SpriteType = {
+		name = "GFX_GAK_The_Peoples_Front"
+		texturefile = "gfx/interface/goals/GAK_The_Peoples_Front.png"
+	}
+
+	SpriteType = {
 		name = "GFX_GAK_The_Power_To_Act"
 		texturefile = "gfx/interface/goals/GAK_The_Power_To_Act.png"
+	}
+
+	SpriteType = {
+		name = "GFX_GAK_The_Principles_of_Practical_Rossartist_Economics"
+		texturefile = "gfx/interface/goals/GAK_The_Principles_of_Practical_Rossartist_Economics.png"
 	}
 
 	SpriteType = {
@@ -722,6 +1182,16 @@ spriteTypes = {
 	}
 
 	SpriteType = {
+		name = "GFX_GAK_The_Rotten_Reich"
+		texturefile = "gfx/interface/goals/GAK_The_Rotten_Reich.png"
+	}
+
+	SpriteType = {
+		name = "GFX_GAK_The_Seat_of_Power"
+		texturefile = "gfx/interface/goals/GAK_The_Seat_of_Power.png"
+	}
+
+	SpriteType = {
 		name = "GFX_GAK_The_Special_Advisory_Council"
 		texturefile = "gfx/interface/goals/GAK_The_Special_Advisory_Council.png"
 	}
@@ -732,13 +1202,48 @@ spriteTypes = {
 	}
 
 	SpriteType = {
+		name = "GFX_GAK_The_Three_Obstacles"
+		texturefile = "gfx/interface/goals/GAK_The_Three_Obstacles.png"
+	}
+
+	SpriteType = {
+		name = "GFX_GAK_The_Tomsk_Clique"
+		texturefile = "gfx/interface/goals/GAK_The_Tomsk_Clique.png"
+	}
+
+	SpriteType = {
+		name = "GFX_GAK_The_Witkin_University_of_the_Exceptional"
+		texturefile = "gfx/interface/goals/GAK_The_Witkin_University_of_the_Exceptional.png"
+	}
+
+	SpriteType = {
 		name = "GFX_GAK_Those_Lost_In_Between"
 		texturefile = "gfx/interface/goals/GAK_Those_Lost_In_Between.png"
 	}
 
 	SpriteType = {
+		name = "GFX_GAK_Those_Red_Sons_And_Daughters"
+		texturefile = "gfx/interface/goals/GAK_Those_Red_Sons_And_Daughters.png"
+	}
+
+	SpriteType = {
+		name = "GFX_GAK_Though_Decades_In_Days"
+		texturefile = "gfx/interface/goals/GAK_Though_Decades_In_Days.png"
+	}
+
+	SpriteType = {
+		name = "GFX_GAK_To_Uplift_The_Mind"
+		texturefile = "gfx/interface/goals/GAK_To_Uplift_The_Mind.png"
+	}
+
+	SpriteType = {
 		name = "GFX_GAK_Tractors_Cars_And_Tanks"
 		texturefile = "gfx/interface/goals/GAK_Tractors_Cars_And_Tanks.png"
+	}
+
+	SpriteType = {
+		name = "GFX_GAK_Train_How_You_Fight"
+		texturefile = "gfx/interface/goals/GAK_Train_How_You_Fight.png"
 	}
 
 	SpriteType = {
@@ -752,6 +1257,21 @@ spriteTypes = {
 	}
 
 	SpriteType = {
+		name = "GFX_GAK_Unapologetic_Automation"
+		texturefile = "gfx/interface/goals/GAK_Unapologetic_Automation.png"
+	}
+
+	SpriteType = {
+		name = "GFX_GAK_Under_His_Watch"
+		texturefile = "gfx/interface/goals/GAK_Under_His_Watch.png"
+	}
+
+	SpriteType = {
+		name = "GFX_GAK_Unifying_Our_Visions"
+		texturefile = "gfx/interface/goals/GAK_Unifying_Our_Visions.png"
+	}
+
+	SpriteType = {
 		name = "GFX_GAK_Upgrade_The_Dorms"
 		texturefile = "gfx/interface/goals/GAK_Upgrade_The_Dorms.png"
 	}
@@ -762,8 +1282,23 @@ spriteTypes = {
 	}
 
 	SpriteType = {
+		name = "GFX_GAK_Vertical_Integration"
+		texturefile = "gfx/interface/goals/GAK_Vertical_Integration.png"
+	}
+
+	SpriteType = {
 		name = "GFX_GAK_Vetted_Loyalty"
 		texturefile = "gfx/interface/goals/GAK_Vetted_Loyalty.png"
+	}
+
+	SpriteType = {
+		name = "GFX_GAK_Were_Still_Standing"
+		texturefile = "gfx/interface/goals/GAK_Were_Still_Standing.png"
+	}
+
+	SpriteType = {
+		name = "GFX_GAK_Where_Do_They_Fit"
+		texturefile = "gfx/interface/goals/GAK_Where_Do_They_Fit.png"
 	}
 
 	SpriteType = {
@@ -804,6 +1339,11 @@ spriteTypes = {
 	SpriteType = {
 		name = "GFX_GAK_Worth_Every_Ruble"
 		texturefile = "gfx/interface/goals/GAK_Worth_Every_Ruble.png"
+	}
+
+	SpriteType = {
+		name = "GFX_GAK_You_Matter"
+		texturefile = "gfx/interface/goals/GAK_You_Matter.png"
 	}
 
 	SpriteType = {

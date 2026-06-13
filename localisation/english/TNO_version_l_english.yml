@@ -1,8 +1,8 @@
 ﻿l_english:
  # Format - TNO-GFL vMajorVersion.ContentUpdate.PatchNumber - Content Update Name
- tno_current_version:0 "TNO-GFL v1.0.15 - Prelude to Change"
+ tno_current_version:0 "TNO-GFL v1.0.12 - Prelude to Change"
  # Format - Date of most recent update - Hotfix Or Patch Contents
- tno_current_version_date:0 "§YJune 1st, 2025 - Prelude to Change§!"
+ tno_current_version_date:0 "§YDecember 29th, 2024 - Prelude to Change§!"
 
  # Patch History logged below
  # TNO-GFL v1.0.0 - Released on February 5th, 2023 - Prelude to Change
@@ -18,6 +18,3 @@
  # TNO-GFL v1.0.10 - Released on August 14th, 2024 - Prelude to Change Bugfix Patch J
  # TNO-GFL v1.0.11 - Released on November 18th, 2024 - Prelude to Change Bugfix Patch K
  # TNO-GFL v1.0.12 - Released on December 29th, 2024 - Prelude to Change Bugfix Patch L
- # TNO-GFL v1.0.13 - Released on January 5th, 2025 - Prelude to Change Bugfix Patch M
- # TNO-GFL v1.0.14 - Released on April 1st, 2025 - Prelude to Change Bugfix Patch N
- # TNO-GFL v1.0.15 - Released on June 1st, 2025 - Prelude to Change Bugfix Patch O

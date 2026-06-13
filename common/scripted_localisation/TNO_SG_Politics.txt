@@ -466,6 +466,13 @@ defined_text = {
 		trigger = { has_country_leader_ideology = paternalism_herrerism_subtype }
 		localization_key = paternalism_herrerism_subtype
 	}
+
+	# TNO-GFL
+	text = {
+		trigger = { has_country_leader_ideology = paternalism_rossartrism_subtype }
+		localization_key = paternalism_rossartrism_subtype
+	}
+
 	text = {
 		trigger = { has_country_leader_ideology = paternalism_antarctic_administration_subtype }
 		localization_key = paternalism_antarctic_administration_subtype
@@ -553,10 +560,13 @@ defined_text = {
 		trigger = { has_country_leader_ideology = despotism_aristocratic_republicanism_subtype }
 		localization_key = despotism_aristocratic_republicanism_subtype
 	}
+
+	# TNO-GFL
 	text = {
-		trigger = { has_country_leader_ideology = despotism_military_socialism_subtype }
-		localization_key = despotism_military_socialism_subtype
+		trigger = { has_country_leader_ideology = despotism_rossartrism_subtype }
+		localization_key = despotism_rossartrism_subtype
 	}
+
 	text = {
 		trigger = { has_country_leader_ideology = despotism_islamic_nationalism_subtype }
 		localization_key = despotism_islamic_nationalism_subtype
@@ -631,6 +641,10 @@ defined_text = {
 		localization_key = fascism_statist_corporatocracy_subtype
 	}
 	text = {
+		trigger = { has_country_leader_ideology = fascism_national_syndicalism_subtype }
+		localization_key = fascism_national_syndicalism_subtype
+	}
+	text = {
 		trigger = { has_country_leader_ideology = fascism_fascist_populism_subtype }
 		localization_key = fascism_fascist_populism_subtype
 	}
@@ -667,8 +681,20 @@ defined_text = {
 		localization_key = fascism_ordosocialism_subtype
 	}
 	text = {
-		trigger = { has_country_leader_ideology = fascism_aristocratic_fascism_subtype }
-		localization_key = fascism_aristocratic_fascism_subtype
+		trigger = { has_country_leader_ideology = fascism_british_fascism_1_subtype }
+		localization_key = fascism_british_fascism_1_subtype
+	}
+	text = {
+		trigger = { has_country_leader_ideology = fascism_british_fascism_2_subtype }
+		localization_key = fascism_british_fascism_2_subtype
+	}
+	text = {
+		trigger = { has_country_leader_ideology = fascism_british_fascism_hamm_subtype }
+		localization_key = fascism_british_fascism_hamm_subtype
+	}
+	text = {
+		trigger = { has_country_leader_ideology = fascism_british_fascism_bean_subtype }
+		localization_key = fascism_british_fascism_bean_subtype
 	}
 	text = {
 		trigger = { has_country_leader_ideology = fascism_social_credit_subtype }

@@ -21,6 +21,8 @@ recruit_character = GAK_franklin
 recruit_character = GAK_shi_jun
 recruit_character = GAK_kawasaki
 
+recruit_character = GAK_no_leader
+
 set_country_flag = GAK_helianthus_army_recruited
 
 set_country_flag = GAK_pre_regional_tree_1
@@ -53,7 +55,7 @@ add_ideas = {
 	tno_slavery_pow_only
 	tno_public_meetings_allowed
 	tno_press_rights_propaganda_press
-	tno_vote_franchise_elite_voting
+	tno_vote_franchise_registered_voting
 
 	### Military ###
 	tno_conscription_limited_conscription

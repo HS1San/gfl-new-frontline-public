@@ -17,7 +17,7 @@ characters = {
 		portraits = {
 			civilian = {
 				small = "GFX_idea_Generic_Position_Vacant"
-				large = "gfx/leaders/ZZZ/Portrait_ZZZ_Anarchy.png"
+				large = "gfx/leaders/ZZZ/Portrait_ZZZ_Anarchy.dds"
 			}
 		}
 		country_leader = {

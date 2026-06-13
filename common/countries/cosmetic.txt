@@ -446,18 +446,18 @@ CHI_JAP = {
 }
 
 CHI_ONE = {
-	color = rgb { 140 48 103 }
-	color_ui = rgb { 140 48 103 }
-}
-
-CHI_TWO = {
 	color = rgb { 118 47 118 }
 	color_ui = rgb { 118 47 118 }
 }
 
+CHI_TWO = {
+	color = rgb { 89 46 140 }
+	color_ui = rgb { 89 46 140 }
+}
+
 CHI_THREE = {
-	color = rgb { 81 46 145 }
-	color_ui = rgb { 81 46 145 }
+	color = rgb { 59 44 161 }
+	color_ui = rgb { 59 44 161 }
 }
 
 CHI_FOUR = {
@@ -506,31 +506,11 @@ MAN_1644 = {
 }
 
 MAN_manshukoku = {
-	color = rgb { 131 33 40 }
-	color_ui = rgb { 131 33 40 }
+	color = rgb { 141 43 68 }
+	color_ui = rgb { 141 43 68 }
 }
 
 YUN_NPA_Long_Yun = {
-	color = rgb { 0 0 80 }
-	color_ui = rgb { 0 0 80 }
-}
-XIK_NPA = {
-	color = rgb { 0 0 80 }
-	color_ui = rgb { 0 0 80 }
-}
-GUX_NPA = {
-	color = rgb { 0 0 80 }
-	color_ui = rgb { 0 0 80 }
-}
-SHX_NPA = {
-	color = rgb { 0 0 80 }
-	color_ui = rgb { 0 0 80 }
-}
-QIN_NPA = {
-	color = rgb { 0 0 80 }
-	color_ui = rgb { 0 0 80 }
-}
-XIN_NPA = {
 	color = rgb { 0 0 80 }
 	color_ui = rgb { 0 0 80 }
 }
@@ -566,16 +546,6 @@ CTL_GNS_district = {
 POR_GOVERNATE = {
 	color = rgb { 106 132 106 }
 	color_ui = rgb { 106 132 106 }
-}
-
-POR_kingdom = {
-	color = rgb { 0 95 114 }
-	color_ui = rgb { 0 95 114 }
-}
-
-PRT_GOVERNATE = {
-	color = rgb { 93 115 157 }
-	color_ui = rgb { 93 115 157 }
 }
 
 RPP_GOVERNATE = {
@@ -1124,6 +1094,134 @@ ostland_occupation_authority = {
 	color = rgb { 95 95 95 }
 	color_ui = rgb { 95 95 95 }
 }
+KOM_sec_warlord = {
+	color = rgb { 84 114 99 }
+	color_ui = rgb { 84 114 99 }
+}
+VYT_sec_warlord = {
+	color = rgb { 74 104 59 }
+	color_ui = rgb { 84 114 69 }
+}
+TAR_sec_warlord = {
+	color = rgb { 87 119 68 }
+	color_ui = rgb { 84 114 69 }
+}
+SAM_sec_warlord = {
+	color = rgb { 69 114 61 }
+	color_ui = rgb { 84 114 69 }
+}
+PRM_sec_warlord = {
+	color = rgb { 104 124 69 }
+	color_ui = rgb { 84 114 69 }
+}
+MAR_sec_warlord = {
+	color = rgb { 94 118 69 }
+	color_ui = rgb { 84 114 69 }
+}
+ORE_sec_warlord = {
+	color = rgb { 81 111 64 }
+	color_ui = rgb { 84 114 69 }
+}
+GOR_sec_warlord = {
+	color = rgb { 81 131 75 }
+	color_ui = rgb { 84 114 69 }
+}
+VOR_sec_warlord = {
+	color = rgb { 144 169 159 }
+	color_ui = rgb { 84 114 69 }
+}
+FAV_sec_warlord = {
+	color = rgb { 119 134 129 }
+	color_ui = rgb { 84 114 69 }
+}
+YGR_sec_warlord = {
+	color = rgb { 88 119 69 }
+	color_ui = rgb { 84 114 69 }
+}
+ZLT_sec_warlord = {
+	color = rgb { 87 123 71 }
+	color_ui = rgb { 84 114 69 }
+}
+SVR_sec_warlord = {
+	color = rgb { 69 101 63 }
+	color_ui = rgb { 84 114 69 }
+}
+TYM_sec_warlord = {
+	color = rgb { 84 114 69 }
+	color_ui = rgb { 84 114 69 }
+}
+MGN_sec_warlord = {
+	color = rgb { 74 91 72 }
+	color_ui = rgb { 84 114 69 }
+}
+OMS_sec_warlord = {
+	color = rgb { 78 134 64 }
+	color_ui = rgb { 84 114 69 }
+}
+NOV_sec_warlord = {
+	color = rgb { 84 124 69 }
+	color_ui = rgb { 84 114 69 }
+}
+TOM_sec_warlord = {
+	color = rgb { 74 114 69 }
+	color_ui = rgb { 84 114 69 }
+}
+ALT_sec_warlord = {
+	color = rgb { 84 114 49 }
+	color_ui = rgb { 84 114 69 }
+}
+KEM_sec_warlord = {
+	color = rgb { 74 104 89 }
+	color_ui = rgb { 84 114 69 }
+}
+BKR_sec_warlord = {
+	color = rgb { 89 119 61 }
+	color_ui = rgb { 84 114 69 }
+}
+KRS_sec_warlord = {
+	color = rgb { 69 114 86 }
+	color_ui = rgb { 84 114 69 }
+}
+PRC_sec_warlord = {
+	color = rgb { 84 112 99 }
+	color_ui = rgb { 84 114 69 }
+}
+IRK_sec_warlord = {
+	color = rgb { 94 114 62 }
+	color_ui = rgb { 84 114 69 }
+}
+KMC_sec_warlord = {
+	color = rgb { 201 209 198 }
+	color_ui = rgb { 84 114 69 }
+}
+VIL_sec_warlord = {
+	color = rgb { 174 188 179 }
+	color_ui = rgb { 174 188 179 }
+}
+OMO_sec_warlord = {
+	color = rgb { 194 208 199 }
+	color_ui = rgb { 84 114 69 }
+}
+BRY_sec_warlord = {
+	color = rgb { 102 114 79 }
+	color_ui = rgb { 84 114 69 }
+}
+CHT_sec_warlord = {
+	color = rgb { 84 102 69 }
+	color_ui = rgb { 84 114 69 }
+}
+YAK_sec_warlord = {
+	color = rgb { 87 107 87 }
+	color_ui = rgb { 84 114 69 }
+}
+MAG_sec_warlord = {
+	color = rgb { 89 124 61 }
+	color_ui = rgb { 84 114 69 }
+}
+AMR_sec_warlord = {
+	color = rgb { 83 94 61 }
+	color_ui = rgb { 84 114 69 }
+}
 
 ### Omsk Insurgency Collapse ###
 FAV_OMSK_COLLAPSE = {
@@ -1221,6 +1319,16 @@ NOV_SBA_Collapse_Unifier = {
 WAL_FWA = {
 	color = rgb { 79 82 91 }
 	color_ui = rgb { 79 82 91 }
+}
+
+MCW_BOR = {
+	color = rgb { 118 124 94 }
+	color_ui = rgb { 118 124 94 }
+}
+
+MCW_BOR2 = {
+	color = rgb { 118 124 94 }
+	color_ui = rgb { 118 124 94 }
 }
 
 ULS_ABV = {
@@ -1333,7 +1441,7 @@ ENG_free_england_and_wales = {
 	color_ui = rgb { 150 0 0 }
 }
 
-ENG_joyce = {
+ENG_national_republic = {
 	color = rgb { 95 60 72 }
 	color_ui = rgb { 95 60 72 }
 }
@@ -1620,12 +1728,12 @@ SNS_ITA = {
 }
 
 MLY_UMAJF = {
-	color = rgb { 210 31 48 }
-	color_ui = rgb { 210 31 48 }
+	color = rgb { 190 28 46 }
+	color_ui = rgb { 190 28 46 }
 }
 MLY_TempGov = {
-	color = rgb { 210 31 48 }
-	color_ui = rgb { 210 31 48 }
+	color = rgb { 190 28 46 }
+	color_ui = rgb { 190 28 46 }
 }
 MLY_PKM = {
 	color = rgb { 191 9 0 }
@@ -1677,21 +1785,10 @@ BRA_fash = {
 	color_ui = rgb { 94 109 39 }
 }
 
-BRA_imp_lacerda = {
-	color = rgb { 87 114 77 }
-	color_ui = rgb { 87 114 77 }
+MCW_helldorff_takeover = {
+	color = rgb { 90 60 60 }
+	color_ui = rgb { 90 60 60 }
 }
-
-BRA_amazonist = {
-	color = rgb { 137 45 56 }
-	color_ui = rgb { 137 45 56 }
-}
-
-BOL_lechin = {
-	color = rgb { 170 115 103 }
-	color_ui = rgb { 190 107 103 }
-}
-
 DFK_natsoc = {
 	color = rgb { 90 60 60 }
 	color_ui = rgb { 90 60 60 }
@@ -1805,8 +1902,8 @@ SWB_unified = {
 	color_ui = rgb { 53 107 67 }
 }
 CPP_unified = {
-	color = rgb { 53 107 67 }
-	color_ui = rgb { 53 107 67 }
+	color = rgb { 242 73 73 }
+	color_ui = rgb { 242 73 73 }
 }
 KAY_unified = {
 	color = rgb { 175 159 170 }
@@ -1893,10 +1990,6 @@ UTL_TURAN = {
 	color = rgb { 213 253 255 }
 	color_ui = rgb { 213 253 255 }
 }
-STC_puppet = {
-	color = rgb { 10 50 130 }
-	color_ui = rgb { 10 50 130 }
-}
 STC_camba = {
 	color = rgb { 92 142 78 }
 	color_ui = rgb { 92 142 78 }
@@ -1912,10 +2005,6 @@ STC_banzer_war = {
 STC_banzer_peace = {
 	color = rgb { 145 84 40 }
 	color_ui = rgb { 145 84 40 }
-}
-STC_revolution = {
-	color = rgb { 165 75 55 }
-	color_ui = rgb { 165 75 55 }
 }
 ##
 FRA_FFR = {
@@ -1968,29 +2057,24 @@ CLL_CCW3 = {
 	color_ui = rgb { 119 139 165 }
 }
 
-CLC_unification_fascist = {
-	color = rgb { 100 120 140 }
-	color_ui = rgb { 100 120 140 }
-}
-
-CLC_unification_andi = {
-	color = rgb { 150 170 130 }
-	color_ui = rgb { 150 170 130 }
+CLC_unification = {
+	color = rgb { 173 165 119 }
+	color_ui = rgb { 145 138 100 }
 }
 
 CLC_unification_despotist = {
-	color = rgb { 60 80 130 }
-	color_ui = rgb { 60 80 130 }
+	color = rgb { 173 165 119 }
+	color_ui = rgb { 145 138 100 }
 }
 
-CLC_unification_despotist_worse = {
-	color = rgb { 40 60 130 }
-	color_ui = rgb { 40 60 130 }
+CLC_unification_catholic = {
+	color = rgb { 255 254 0 }
+	color_ui = rgb { 255 254 0 }
 }
 
-CLC_unification_cath = {
-	color = rgb { 150 150 130 }
-	color_ui = rgb { 150 150 130 }
+CLC_unification_national_socialism = {
+	color = rgb { 173 165 119 }
+	color_ui = rgb { 145 138 100 }
 }
 
 CLC_CCW2 = {
@@ -2018,10 +2102,6 @@ CLD_CCW3 = {
 MCW_Dissapearance = {
 	color = rgb { 0 0 0 }
 	color_ui = rgb { 0 0 0 }
-}
-MCW_oktan = {
-	color = rgb { 94 88 82 }
-	color_ui = rgb { 94 88 82 }
 }
 
 INS_FRI = {
@@ -2086,41 +2166,14 @@ MEN_CHI = {
 ##255:0.6054
 ##Please Don't Delete This
 
-#China Cosmetic Tags for the End-Game color switch
-GUX_CHI_2 = {
-	color = rgb { 129 61 120 }
-	color_ui = rgb { 129 61 120 }
-}
-SHX_CHI_2 = {
-	color = rgb { 129 61 120 }
-	color_ui = rgb { 129 61 120 }
-}
-XIK_CHI_2 = {
-	color = rgb { 106 48 126 }
-	color_ui = rgb { 106 48 126 }
-}
-GAN_CHI_2 = {
-	color = rgb { 125 52 104 }
-	color_ui = rgb { 125 52 104 }
-}
-MEN_CHI_2 = {
-	color = rgb { 137 56 100 }
-	color_ui = rgb { 137 56 100 }
-}
-
-YUN_southwest_united_reconstruction = {
-	color = rgb { 140 48 103 }
-	color_ui = rgb { 140 48 103 }
-}
-#
 XIN_IJA = {
 	color = rgb { 166 100 116 }
 	color_ui = rgb { 166 100 116 }
 }
 
 CAM_kmt = {
-	color = rgb { 118 47 118 }
-	color_ui = rgb { 118 47 118 }
+	color = rgb { 153 43 95 }
+	color_ui = rgb { 153 43 95 }
 }
 
 CAM_DRK = {
@@ -2249,62 +2302,8 @@ NZL_Republic = {
 	color_ui = rgb { 115 102 162 }
 }
 
-GNB_portuguese_military = {
-	color = rgb { 33 110 0 }
-	color_ui = rgb { 33 110 0 }
-}
-
-GUC_OAS = {
-	color = rgb { 23 41 117 }
-	color_ui = rgb { 23 41 117 }
-}
-
-GUC_INDP = {
-	color = rgb { 129 145 132 }
-	color_ui = rgb { 129 145 132 }
-}
-
-MOR_Ind = {
-	color = rgb { 153 113 87 }
-	color_ui = rgb { 153 11 387 }
-}
-
-MOR_Rogue = {
-	color = rgb { 127 79 63 }
-	color_ui = rgb { 127 79 63 }
-}
-
-MOR_Wars = {
-	color = rgb { 133 87 69 }
-	color_ui = rgb { 133 87 69 }
-}
-
-URG_Brazil = {
-	color = rgb { 94 147 85 }
-	color_ui = rgb { 94 147 85 }
-}
-
-URG_Argentina = {
-	color = rgb { 88 133 138 }
-	color_ui = rgb { 88 133 138 }
-}
-
-GUN_Revolution = {
-	color = rgb { 92 97 92 } 
-	color_ui = rgb { 107 114 107 }
-}
-
-BRP_civil_war = {
-	color = rgb { 80 80 80 } 
-	color_ui = rgb { 80 80 80 }
-}
-
-MCW_Schorner = {
-	color = rgb { 52 50 46 }
-	color_ui = rgb { 52 50 46 }
-}
-
 ####
+
 # TNO-GFL
 GAK_lyons_regional = {
 	color = rgb { 0 33 71 }

@@ -1,5 +1,9 @@
 spriteTypes = {
 	spriteType = {
+		name = "GFX_report_event_ak12"
+		texturefile = "gfx/event_pictures/report_event_ak12.png"
+	}
+	spriteType = {
 		name = "GFX_report_event_captured_batov"
 		texturefile = "gfx/event_pictures/report_event_captured_batov.png"
 	}
@@ -26,6 +30,10 @@ spriteTypes = {
 	spriteType = {
 		name = "GFX_report_event_kryuger_solemn"
 		texturefile = "gfx/event_pictures/report_event_kryuger_solemn.png"
+	}
+	spriteType = {
+		name = "GFX_report_event_lyons_frown"
+		texturefile = "gfx/event_pictures/report_event_lyons_frown.png"
 	}
 	spriteType = {
 		name = "GFX_report_event_mp40"
