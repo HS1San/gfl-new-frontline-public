@@ -1,0 +1,715 @@
+﻿add_namespace = griffin_and_kryuger_pre_regional
+add_namespace = griffin_and_kryuger_smuta
+# Strange New World
+country_event = {
+	id = griffin_and_kryuger_pre_regional.1
+	immediate = { log = "[GetDateText]: [Root.GetName]: event griffin_and_kryuger_pre_regional.1" }
+	title = griffin_and_kryuger_pre_regional.1.t
+	desc = griffin_and_kryuger_pre_regional.1.desc
+	#picture = 
+
+	is_triggered_only = yes
+
+	option = {
+		name = griffin_and_kryuger_pre_regional.1.a
+	}
+}
+
+# Name Pending
+country_event = {
+	id = griffin_and_kryuger_pre_regional.2
+	immediate = { log = "[GetDateText]: [Root.GetName]: event griffin_and_kryuger_pre_regional.2" }
+	title = griffin_and_kryuger_pre_regional.2.t
+	desc = griffin_and_kryuger_pre_regional.2.desc
+	#picture = 
+
+	is_triggered_only = yes
+
+	option = {
+		name = griffin_and_kryuger_pre_regional.2.a
+	}
+}
+
+# A Meeting
+country_event = {
+	id = griffin_and_kryuger_pre_regional.3
+	immediate = { log = "[GetDateText]: [Root.GetName]: event griffin_and_kryuger_pre_regional.3" }
+	title = griffin_and_kryuger_pre_regional.3.t
+	desc = griffin_and_kryuger_pre_regional.3.desc
+	#picture = 
+
+	is_triggered_only = yes
+
+	option = {
+		name = griffin_and_kryuger_pre_regional.3.a
+	}
+}
+
+# General Confusion
+country_event = {
+	id = griffin_and_kryuger_pre_regional.4
+	immediate = { log = "[GetDateText]: [Root.GetName]: event griffin_and_kryuger_pre_regional.4" }
+	title = griffin_and_kryuger_pre_regional.4.t
+	desc = griffin_and_kryuger_pre_regional.4.desc
+	picture = GFX_report_event_griffin_and_kryuger_logo
+
+	is_triggered_only = yes
+
+	option = {
+		name = griffin_and_kryuger_pre_regional.4.a
+	}
+}
+
+# Griffin and Kryuger
+country_event = {
+	id = griffin_and_kryuger_pre_regional.5
+	immediate = { log = "[GetDateText]: [Root.GetName]: event griffin_and_kryuger_pre_regional.5" }
+	title = griffin_and_kryuger_pre_regional.5.t
+	desc = griffin_and_kryuger_pre_regional.5.desc
+	picture = GFX_report_event_griffin_and_kryuger
+
+	is_triggered_only = yes
+
+	option = {
+		name = griffin_and_kryuger_pre_regional.5.a
+		add_popularity = { ideology = communist popularity = 0.10 }
+		hidden_effect = {
+			country_event = { id = griffin_and_kryuger_pre_regional.6 hours = 24 }
+		}
+	}
+}
+
+# Diary Entry One
+country_event = {
+	id = griffin_and_kryuger_pre_regional.6
+	immediate = { log = "[GetDateText]: [Root.GetName]: event griffin_and_kryuger_pre_regional.6" }
+	title = griffin_and_kryuger_pre_regional.6.t
+	desc = griffin_and_kryuger_pre_regional.6.desc
+	picture = GFX_report_event_griffin
+
+	is_triggered_only = yes
+
+	option = {
+		name = griffin_and_kryuger_pre_regional.6.a
+	}
+}
+
+# Name Pending
+country_event = {
+	id = griffin_and_kryuger_pre_regional.7
+	immediate = { log = "[GetDateText]: [Root.GetName]: event griffin_and_kryuger_pre_regional.7" }
+	title = griffin_and_kryuger_pre_regional.7.t
+	desc = griffin_and_kryuger_pre_regional.7.desc
+	#picture = 
+
+	is_triggered_only = yes
+
+	option = {
+		name = griffin_and_kryuger_pre_regional.7.a
+	}
+}
+
+# Name Pending
+country_event = {
+	id = griffin_and_kryuger_pre_regional.8
+	immediate = { log = "[GetDateText]: [Root.GetName]: event griffin_and_kryuger_pre_regional.8" }
+	title = griffin_and_kryuger_pre_regional.8.t
+	desc = griffin_and_kryuger_pre_regional.8.desc
+	#picture = 
+
+	is_triggered_only = yes
+
+	option = {
+		name = griffin_and_kryuger_pre_regional.8.a
+	}
+}
+
+# Name Pending
+country_event = {
+	id = griffin_and_kryuger_pre_regional.9
+	immediate = { log = "[GetDateText]: [Root.GetName]: event griffin_and_kryuger_pre_regional.9" }
+	title = griffin_and_kryuger_pre_regional.9.t
+	desc = griffin_and_kryuger_pre_regional.9.desc
+	#picture = 
+
+	is_triggered_only = yes
+
+	option = {
+		name = griffin_and_kryuger_pre_regional.9.a
+	}
+}
+
+# Strange Activity
+# https://www.pixiv.net/en/artworks/71629113
+country_event = {
+	id = griffin_and_kryuger_pre_regional.10
+	immediate = { log = "[GetDateText]: [Root.GetName]: event griffin_and_kryuger_pre_regional.10" }
+	title = griffin_and_kryuger_pre_regional.10.t
+	desc = griffin_and_kryuger_pre_regional.10.desc
+	picture = GFX_report_event_mp40
+
+	is_triggered_only = yes
+
+	option = {
+		name = griffin_and_kryuger_pre_regional.10.a
+	}
+}
+
+# No More Time
+# https://www.pixiv.net/en/artworks/92627657
+country_event = {
+	id = griffin_and_kryuger_pre_regional.11
+	immediate = { log = "[GetDateText]: [Root.GetName]: event griffin_and_kryuger_pre_regional.11" }
+	title = griffin_and_kryuger_pre_regional.11.t
+	desc = griffin_and_kryuger_pre_regional.11.desc
+	picture = GFX_report_event_kryuger_solemn
+
+	is_triggered_only = yes
+
+	option = {
+		name = griffin_and_kryuger_pre_regional.11.a
+		add_popularity = { ideology = communist popularity = 0.10 }
+		set_country_flag = GAK_war_for_the_company_kryuger_selected
+		GAK_war_for_the_company_initial = yes
+	}
+	option = {
+		name = griffin_and_kryuger_pre_regional.11.b
+		add_popularity = { ideology = communist popularity = 0.10 }
+		set_country_flag = GAK_war_for_the_company_lyons_selected
+		GAK_war_for_the_company_initial = yes
+	}
+}
+
+country_event = {
+	id = griffin_and_kryuger_pre_regional.12
+	immediate = { log = "[GetDateText]: [Root.GetName]: event griffin_and_kryuger_pre_regional.12" }
+	title = griffin_and_kryuger_pre_regional.12.t
+	desc = griffin_and_kryuger_pre_regional.12.desc
+	#picture = GFX_report_event_kryuger_solemn
+
+	is_triggered_only = yes
+
+	option = {
+		name = griffin_and_kryuger_pre_regional.12.a
+	}
+}
+
+country_event = {
+	id = griffin_and_kryuger_pre_regional.13
+	immediate = { log = "[GetDateText]: [Root.GetName]: event griffin_and_kryuger_pre_regional.13" }
+	title = griffin_and_kryuger_pre_regional.13.t
+	desc = griffin_and_kryuger_pre_regional.13.desc
+	#picture = GFX_report_event_kryuger_solemn
+
+	is_triggered_only = yes
+
+	option = {
+		name = griffin_and_kryuger_pre_regional.13.a
+	}
+}
+
+country_event = {
+	id = griffin_and_kryuger_pre_regional.14
+	immediate = { log = "[GetDateText]: [Root.GetName]: event griffin_and_kryuger_pre_regional.14" }
+	title = griffin_and_kryuger_pre_regional.14.t
+	desc = griffin_and_kryuger_pre_regional.14.desc
+	#picture = GFX_report_event_kryuger_solemn
+
+	is_triggered_only = yes
+
+	option = {
+		name = griffin_and_kryuger_pre_regional.14.a
+	}
+}
+
+country_event = {
+	id = griffin_and_kryuger_pre_regional.15
+	immediate = { log = "[GetDateText]: [Root.GetName]: event griffin_and_kryuger_pre_regional.15" }
+	title = griffin_and_kryuger_pre_regional.15.t
+	desc = griffin_and_kryuger_pre_regional.15.desc
+	#picture = GFX_report_event_kryuger_solemn
+
+	is_triggered_only = yes
+
+	option = {
+		name = griffin_and_kryuger_pre_regional.15.a
+	}
+}
+
+country_event = {
+	id = griffin_and_kryuger_pre_regional.16
+	immediate = { log = "[GetDateText]: [Root.GetName]: event griffin_and_kryuger_pre_regional.16" }
+	title = griffin_and_kryuger_pre_regional.16.t
+	desc = griffin_and_kryuger_pre_regional.16.desc
+	#picture = GFX_report_event_kryuger_solemn
+
+	is_triggered_only = yes
+
+	option = {
+		name = griffin_and_kryuger_pre_regional.16.a
+	}
+}
+
+country_event = {
+	id = griffin_and_kryuger_pre_regional.17
+	immediate = { log = "[GetDateText]: [Root.GetName]: event griffin_and_kryuger_pre_regional.17" }
+	title = griffin_and_kryuger_pre_regional.17.t
+	desc = griffin_and_kryuger_pre_regional.17.desc
+	#picture = GFX_report_event_kryuger_solemn
+
+	is_triggered_only = yes
+
+	option = {
+		name = griffin_and_kryuger_pre_regional.17.a
+	}
+}
+
+country_event = {
+	id = griffin_and_kryuger_pre_regional.18
+	immediate = { log = "[GetDateText]: [Root.GetName]: event griffin_and_kryuger_pre_regional.18" }
+	title = griffin_and_kryuger_pre_regional.18.t
+	desc = griffin_and_kryuger_pre_regional.18.desc
+	#picture = GFX_report_event_kryuger_solemn
+
+	is_triggered_only = yes
+
+	option = {
+		name = griffin_and_kryuger_pre_regional.18.a
+	}
+}
+
+country_event = {
+	id = griffin_and_kryuger_pre_regional.19
+	immediate = { log = "[GetDateText]: [Root.GetName]: event griffin_and_kryuger_pre_regional.19" }
+	title = griffin_and_kryuger_pre_regional.19.t
+	desc = griffin_and_kryuger_pre_regional.19.desc
+	#picture = GFX_report_event_kryuger_solemn
+
+	is_triggered_only = yes
+
+	option = {
+		name = griffin_and_kryuger_pre_regional.19.a
+	}
+}
+
+country_event = {
+	id = griffin_and_kryuger_pre_regional.20
+	immediate = { log = "[GetDateText]: [Root.GetName]: event griffin_and_kryuger_pre_regional.20" }
+	title = griffin_and_kryuger_pre_regional.20.t
+	desc = griffin_and_kryuger_pre_regional.20.desc
+	#picture = GFX_report_event_kryuger_solemn
+
+	is_triggered_only = yes
+
+	option = {
+		name = griffin_and_kryuger_pre_regional.20.a
+	}
+}
+country_event = {
+	id = griffin_and_kryuger_pre_regional.21
+	immediate = { log = "[GetDateText]: [Root.GetName]: event griffin_and_kryuger_pre_regional.21" }
+	title = griffin_and_kryuger_pre_regional.21.t
+	desc = griffin_and_kryuger_pre_regional.21.desc
+	#picture = GFX_report_event_kryuger_solemn
+
+	is_triggered_only = yes
+
+	option = {
+		name = griffin_and_kryuger_pre_regional.21.a
+	}
+}
+
+country_event = {
+	id = griffin_and_kryuger_pre_regional.22
+	immediate = { log = "[GetDateText]: [Root.GetName]: event griffin_and_kryuger_pre_regional.22" }
+	title = griffin_and_kryuger_pre_regional.22.t
+	desc = griffin_and_kryuger_pre_regional.22.desc
+	#picture = GFX_report_event_kryuger_solemn
+
+	is_triggered_only = yes
+
+	option = {
+		name = griffin_and_kryuger_pre_regional.22.a
+	}
+}
+
+country_event = {
+	id = griffin_and_kryuger_pre_regional.23
+	immediate = { log = "[GetDateText]: [Root.GetName]: event griffin_and_kryuger_pre_regional.23" }
+	title = griffin_and_kryuger_pre_regional.23.t
+	desc = griffin_and_kryuger_pre_regional.23.desc
+	#picture = GFX_report_event_kryuger_solemn
+
+	is_triggered_only = yes
+
+	option = {
+		name = griffin_and_kryuger_pre_regional.23.a
+	}
+}
+
+country_event = {
+	id = griffin_and_kryuger_pre_regional.24
+	immediate = { log = "[GetDateText]: [Root.GetName]: event griffin_and_kryuger_pre_regional.24" }
+	title = griffin_and_kryuger_pre_regional.24.t
+	desc = griffin_and_kryuger_pre_regional.24.desc
+	#picture = GFX_report_event_kryuger_solemn
+
+	is_triggered_only = yes
+
+	option = {
+		name = griffin_and_kryuger_pre_regional.24.a
+	}
+}
+
+country_event = {
+	id = griffin_and_kryuger_pre_regional.25
+	immediate = { log = "[GetDateText]: [Root.GetName]: event griffin_and_kryuger_pre_regional.25" }
+	title = griffin_and_kryuger_pre_regional.25.t
+	desc = griffin_and_kryuger_pre_regional.25.desc
+	#picture = GFX_report_event_kryuger_solemn
+
+	is_triggered_only = yes
+
+	option = {
+		name = griffin_and_kryuger_pre_regional.25.a
+	}
+}
+
+country_event = {
+	id = griffin_and_kryuger_pre_regional.26
+	immediate = { log = "[GetDateText]: [Root.GetName]: event griffin_and_kryuger_pre_regional.26" }
+	title = griffin_and_kryuger_pre_regional.26.t
+	desc = griffin_and_kryuger_pre_regional.26.desc
+	#picture = GFX_report_event_kryuger_solemn
+
+	is_triggered_only = yes
+
+	option = {
+		name = griffin_and_kryuger_pre_regional.26.a
+	}
+}
+
+country_event = {
+	id = griffin_and_kryuger_pre_regional.27
+	immediate = { log = "[GetDateText]: [Root.GetName]: event griffin_and_kryuger_pre_regional.27" }
+	title = griffin_and_kryuger_pre_regional.27.t
+	desc = griffin_and_kryuger_pre_regional.27.desc
+	#picture = GFX_report_event_kryuger_solemn
+
+	is_triggered_only = yes
+
+	option = {
+		name = griffin_and_kryuger_pre_regional.27.a
+	}
+}
+
+country_event = {
+	id = griffin_and_kryuger_pre_regional.28
+	immediate = { log = "[GetDateText]: [Root.GetName]: event griffin_and_kryuger_pre_regional.28" }
+	title = griffin_and_kryuger_pre_regional.28.t
+	desc = griffin_and_kryuger_pre_regional.28.desc
+	#picture = GFX_report_event_kryuger_solemn
+
+	is_triggered_only = yes
+
+	option = {
+		name = griffin_and_kryuger_pre_regional.28.a
+	}
+}
+
+country_event = {
+	id = griffin_and_kryuger_pre_regional.29
+	immediate = { log = "[GetDateText]: [Root.GetName]: event griffin_and_kryuger_pre_regional.29" }
+	title = griffin_and_kryuger_pre_regional.29.t
+	desc = griffin_and_kryuger_pre_regional.29.desc
+	#picture = GFX_report_event_kryuger_solemn
+
+	is_triggered_only = yes
+
+	option = {
+		name = griffin_and_kryuger_pre_regional.29.a
+	}
+}
+
+country_event = {
+	id = griffin_and_kryuger_pre_regional.30
+	immediate = { log = "[GetDateText]: [Root.GetName]: event griffin_and_kryuger_pre_regional.30" }
+	title = griffin_and_kryuger_pre_regional.30.t
+	desc = griffin_and_kryuger_pre_regional.30.desc
+	#picture = GFX_report_event_kryuger_solemn
+
+	is_triggered_only = yes
+
+	option = {
+		name = griffin_and_kryuger_pre_regional.30.a
+	}
+}
+
+country_event = {
+	id = griffin_and_kryuger_pre_regional.31
+	immediate = { log = "[GetDateText]: [Root.GetName]: event griffin_and_kryuger_pre_regional.31" }
+	title = griffin_and_kryuger_pre_regional.31.t
+	desc = griffin_and_kryuger_pre_regional.31.desc
+	#picture = GFX_report_event_kryuger_solemn
+
+	is_triggered_only = yes
+
+	option = {
+		name = griffin_and_kryuger_pre_regional.31.a
+	}
+}
+
+country_event = {
+	id = griffin_and_kryuger_pre_regional.32
+	immediate = { log = "[GetDateText]: [Root.GetName]: event griffin_and_kryuger_pre_regional.32" }
+	title = griffin_and_kryuger_pre_regional.32.t
+	desc = griffin_and_kryuger_pre_regional.32.desc
+	#picture = GFX_report_event_kryuger_solemn
+
+	is_triggered_only = yes
+
+	option = {
+		name = griffin_and_kryuger_pre_regional.32.a
+	}
+}
+
+country_event = {
+	id = griffin_and_kryuger_pre_regional.33
+	immediate = { log = "[GetDateText]: [Root.GetName]: event griffin_and_kryuger_pre_regional.33" }
+	title = griffin_and_kryuger_pre_regional.33.t
+	desc = griffin_and_kryuger_pre_regional.33.desc
+	#picture = GFX_report_event_kryuger_solemn
+
+	is_triggered_only = yes
+
+	option = {
+		name = griffin_and_kryuger_pre_regional.33.a
+		hidden_effect = {
+			country_event = { id = griffin_and_kryuger_pre_regional.34 hours = 4 }
+		}
+	}
+}
+
+country_event = {
+	id = griffin_and_kryuger_pre_regional.34
+	immediate = { log = "[GetDateText]: [Root.GetName]: event griffin_and_kryuger_pre_regional.34" }
+	title = griffin_and_kryuger_pre_regional.34.t
+	desc = griffin_and_kryuger_pre_regional.34.desc
+	#picture = GFX_report_event_kryuger_solemn
+
+	is_triggered_only = yes
+
+	option = {
+		name = griffin_and_kryuger_pre_regional.34.a
+		retire_character = GAK_berezovich_kryuger
+	}
+}
+
+country_event = {
+	id = griffin_and_kryuger_pre_regional.35
+	immediate = { log = "[GetDateText]: [Root.GetName]: event griffin_and_kryuger_pre_regional.35" }
+	title = griffin_and_kryuger_pre_regional.35.t
+	desc = griffin_and_kryuger_pre_regional.35.desc
+	#picture = GFX_report_event_kryuger_solemn
+
+	is_triggered_only = yes
+
+	option = {
+		name = griffin_and_kryuger_pre_regional.35.a
+	}
+}
+
+country_event = {
+	id = griffin_and_kryuger_pre_regional.36
+	immediate = { log = "[GetDateText]: [Root.GetName]: event griffin_and_kryuger_pre_regional.36" }
+	title = griffin_and_kryuger_pre_regional.36.t
+	desc = griffin_and_kryuger_pre_regional.36.desc
+	#picture = GFX_report_event_kryuger_solemn
+
+	is_triggered_only = yes
+
+	option = {
+		name = griffin_and_kryuger_pre_regional.36.a
+	}
+}
+
+country_event = {
+	id = griffin_and_kryuger_pre_regional.37
+	immediate = { log = "[GetDateText]: [Root.GetName]: event griffin_and_kryuger_pre_regional.37" }
+	title = griffin_and_kryuger_pre_regional.37.t
+	desc = griffin_and_kryuger_pre_regional.37.desc
+	#picture = GFX_report_event_kryuger_solemn
+
+	is_triggered_only = yes
+
+	option = {
+		name = griffin_and_kryuger_pre_regional.37.a
+	}
+}
+
+country_event = {
+	id = griffin_and_kryuger_pre_regional.38
+	immediate = { log = "[GetDateText]: [Root.GetName]: event griffin_and_kryuger_pre_regional.38" }
+	title = griffin_and_kryuger_pre_regional.38.t
+	desc = griffin_and_kryuger_pre_regional.38.desc
+	#picture = GFX_report_event_kryuger_solemn
+
+	is_triggered_only = yes
+
+	option = {
+		name = griffin_and_kryuger_pre_regional.38.a
+	}
+}
+
+country_event = {
+	id = griffin_and_kryuger_pre_regional.39
+	immediate = { log = "[GetDateText]: [Root.GetName]: event griffin_and_kryuger_pre_regional.39" }
+	title = griffin_and_kryuger_pre_regional.39.t
+	desc = griffin_and_kryuger_pre_regional.39.desc
+	#picture = GFX_report_event_kryuger_solemn
+
+	is_triggered_only = yes
+
+	option = {
+		name = griffin_and_kryuger_pre_regional.39.a
+	}
+}
+
+country_event = {
+	id = griffin_and_kryuger_pre_regional.40
+	immediate = { log = "[GetDateText]: [Root.GetName]: event griffin_and_kryuger_pre_regional.40" }
+	title = griffin_and_kryuger_pre_regional.40.t
+	desc = griffin_and_kryuger_pre_regional.40.desc
+	#picture = GFX_report_event_kryuger_solemn
+
+	is_triggered_only = yes
+
+	option = {
+		name = griffin_and_kryuger_pre_regional.40.a
+	}
+}
+
+country_event = {
+	id = griffin_and_kryuger_pre_regional.41
+	immediate = { log = "[GetDateText]: [Root.GetName]: event griffin_and_kryuger_pre_regional.41" }
+	title = griffin_and_kryuger_pre_regional.41.t
+	desc = griffin_and_kryuger_pre_regional.41.desc
+	#picture = GFX_report_event_kryuger_solemn
+
+	is_triggered_only = yes
+
+	option = {
+		name = griffin_and_kryuger_pre_regional.41.a
+	}
+}
+
+country_event = {
+	id = griffin_and_kryuger_pre_regional.42
+	immediate = { log = "[GetDateText]: [Root.GetName]: event griffin_and_kryuger_pre_regional.42" }
+	title = griffin_and_kryuger_pre_regional.42.t
+	desc = griffin_and_kryuger_pre_regional.42.desc
+	#picture = GFX_report_event_kryuger_solemn
+
+	is_triggered_only = yes
+
+	option = {
+		name = griffin_and_kryuger_pre_regional.42.a
+	}
+}
+
+country_event = {
+	id = griffin_and_kryuger_pre_regional.43
+	immediate = { log = "[GetDateText]: [Root.GetName]: event griffin_and_kryuger_pre_regional.43" }
+	title = griffin_and_kryuger_pre_regional.43.t
+	desc = griffin_and_kryuger_pre_regional.43.desc
+	#picture = 
+
+	is_triggered_only = yes
+
+	option = {
+		name = griffin_and_kryuger_pre_regional.43.a
+	}
+}
+
+country_event = {
+	id = griffin_and_kryuger_pre_regional.44
+	immediate = { log = "[GetDateText]: [Root.GetName]: event griffin_and_kryuger_pre_regional.44" }
+	title = griffin_and_kryuger_pre_regional.44.t
+	desc = griffin_and_kryuger_pre_regional.44.desc
+	#picture = 
+
+	is_triggered_only = yes
+
+	option = {
+		name = griffin_and_kryuger_pre_regional.44.a
+	}
+}
+
+country_event = {
+	id = griffin_and_kryuger_smuta.1 #option A
+	immediate = { log = "[GetDateText]: [Root.GetName]: event griffin_and_kryuger_smuta.1" }
+	title = griffin_and_kryuger_smuta.1.t
+	desc = griffin_and_kryuger_smuta.1.desc
+	#picture = 
+
+	is_triggered_only = yes
+
+	option = {
+		name = griffin_and_kryuger_smuta.1.a
+		add_popularity = { ideology = communist popularity = 0.05 }
+		set_temp_variable = { Y = -10 }
+		RUS_Smuta_Chaos_Add_Y = yes
+		add_stability = 0.025
+	}
+}
+
+country_event = {
+	id = griffin_and_kryuger_smuta.2 #option B
+	immediate = { log = "[GetDateText]: [Root.GetName]: event griffin_and_kryuger_smuta.2" }
+	title = griffin_and_kryuger_smuta.2.t
+	desc = griffin_and_kryuger_smuta.2.desc
+	#picture = 
+
+	is_triggered_only = yes
+
+	option = {
+		name = griffin_and_kryuger_smuta.2.a
+		add_political_power = 10
+	}
+}
+
+country_event = {
+	id = griffin_and_kryuger_smuta.3 #option C
+	immediate = { log = "[GetDateText]: [Root.GetName]: event griffin_and_kryuger_smuta.3" }
+	title = griffin_and_kryuger_smuta.3.t
+	desc = griffin_and_kryuger_smuta.3.desc
+	#picture = 
+
+	is_triggered_only = yes
+
+	option = {
+		name = griffin_and_kryuger_smuta.3.a
+		set_temp_variable = { Y = 30 }
+		RUS_Smuta_Chaos_Add_Y = yes
+	}
+}
+
+# Lyons Final Event
+country_event = {
+	id = griffin_and_kryuger_smuta.4
+	immediate = { log = "[GetDateText]: [Root.GetName]: event griffin_and_kryuger_smuta.4" }
+	title = griffin_and_kryuger_smuta.4.t
+	desc = griffin_and_kryuger_smuta.4.desc
+	picture = GFX_report_event_griffin_lyons_mirror_stage
+
+	is_triggered_only = yes
+
+	option = {
+		name = griffin_and_kryuger_smuta.4.a
+		add_popularity = {
+			ideology = communist
+			popularity = 0.1
+		}
+		TNO_Country_Closing_Screen_Show = yes
+	}
+}

@@ -1,0 +1,23 @@
+﻿PRD_NYT_01 = {
+	name = "Nyto Division"
+
+	for_countries = { PRD }
+
+	can_use = { always = yes }
+
+	division_types = { "infantry" }
+
+	fallback_name = "%d. Nyto Division"
+}
+
+PRD_STR_01 = {
+	name = "Strelet Division"
+
+	for_countries = { PRD }
+
+	can_use = { always = yes }
+
+	division_types = { "infantry" }
+
+	fallback_name = "%d. Strelet Division"
+}

@@ -1,0 +1,8 @@
+opinion_modifiers = {
+	JFT_condemned_the_pakt = {
+		value = -25
+	}
+	GAK_border_clashes = {
+		value = -15
+	}
+}

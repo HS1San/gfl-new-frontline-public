@@ -1,0 +1,134 @@
+spriteTypes = {
+	# Equipment
+	spriteType = {
+		name = "GFX_PRD_nyto_equipment_1_medium"
+		texturefile = "gfx/interface/scripted_guis/PRD/tech_strelet.png"
+	}
+	spriteType = {
+		name = "GFX_PRD_strelet_equipment_1_medium"
+		texturefile = "gfx/interface/scripted_guis/PRD/tech_strelet.png"
+	}
+	spriteType = {
+		name = "GFX_GAK_tactical_doll_equipment_1_medium"
+		texturefile = "gfx/interface/scripted_guis/GAK/tech_first_gen_frame.png"
+	}
+	spriteType = {
+		name = "GFX_GAK_tactical_doll_equipment_2_medium"
+		texturefile = "gfx/interface/scripted_guis/GAK/tech_second_gen_frame.png"
+	}
+	spriteType = {
+		name = "GFX_GAK_tactical_doll_equipment_3_medium"
+		texturefile = "gfx/interface/scripted_guis/GAK/tech_third_gen_frame.png"
+	}
+	spriteType = {
+		name = "GFX_GAK_heavy_ordnance_corps_equipment_1_medium"
+		texturefile = "gfx/interface/scripted_guis/PRD/tech_heavy_ordnance_corps.png"
+	}
+
+	# Units
+	spriteType = {
+		name = "GFX_unit_nyto_icon_medium"
+		textureFile = "gfx/interface/counters/divisions_large/unit_infantry_icon.dds"
+		noOfFrames = 2
+	}
+	spriteType = {
+		name = "GFX_unit_nyto_icon_medium_white"
+		textureFile = "gfx/interface/counters/divisions_small/onmap_unit_infantry_icon.dds"
+		noOfFrames = 2
+	}
+	spriteType = {
+		name = "GFX_nato_unit_nyto_icon_small"
+		texturefile = "gfx/texticons/nato_unit_infantry_icon_small.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_unit_nyto_icon_small"
+		texturefile = "gfx/texticons/unit_infantry_icon_small.dds"
+		legacy_lazy_load = no
+		noOfFrames = 2
+	}
+	spriteType = {
+		name = "GFX_unit_strelet_icon_medium"
+		textureFile = "gfx/interface/counters/divisions_large/unit_infantry_icon.dds"
+		noOfFrames = 2
+	}
+	spriteType = {
+		name = "GFX_unit_strelet_icon_medium_white"
+		textureFile = "gfx/interface/counters/divisions_small/onmap_unit_infantry_icon.dds"
+		noOfFrames = 2
+	}
+	spriteType = {
+		name = "GFX_nato_unit_strelet_icon_small"
+		texturefile = "gfx/texticons/nato_unit_infantry_icon_small.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_unit_strelet_icon_small"
+		texturefile = "gfx/texticons/unit_infantry_icon_small.dds"
+		legacy_lazy_load = no
+		noOfFrames = 2
+	}
+	spriteType = {
+		name = "GFX_unit_tactical_doll_icon_medium"
+		textureFile = "gfx/interface/counters/divisions_large/unit_tactical_doll_icon.dds"
+		noOfFrames = 2
+	}
+	spriteType = {
+		name = "GFX_unit_tactical_doll_icon_medium_white"
+		textureFile = "gfx/interface/counters/divisions_small/onmap_unit_tactical_doll_icon.dds"
+		noOfFrames = 2
+	}
+	spriteType = {
+		name = "GFX_nato_unit_tactical_doll_icon_small"
+		texturefile = "gfx/texticons/nato_unit_tactical_doll_icon_small.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_unit_tactical_doll_icon_small"
+		texturefile = "gfx/texticons/unit_tactical_doll_icon_small.dds"
+		legacy_lazy_load = no
+		noOfFrames = 2
+	}
+	spriteType = {
+		name = "GFX_unit_heavy_ordnance_corps_support_icon_medium"
+		textureFile = "gfx/interface/counters/divisions_large/unit_heavy_ordnance_corps_support_icon.dds"
+		noOfFrames = 2
+	}
+	spriteType = {
+		name = "GFX_unit_heavy_ordnance_corps_support_icon_medium_white"
+		textureFile = "gfx/interface/counters/divisions_small/onmap_unit_heavy_ordnance_corps_icon.dds"
+		noOfFrames = 2
+	}
+	spriteType = {
+		name = "GFX_nato_unit_heavy_ordnance_corps_support_icon_small"
+		texturefile = "gfx/texticons/nato_unit_heavy_ordnance_corps_support_icon_small.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_unit_heavy_ordnance_corps_support_icon_small"
+		texturefile = "gfx/texticons/unit_heavy_ordnance_corps_support_icon_small.dds"
+		legacy_lazy_load = no
+		noOfFrames = 2
+	}
+	spriteType = {
+		name = "GFX_unit_heavy_ordnance_corps_icon_medium"
+		textureFile = "gfx/interface/counters/divisions_large/unit_heavy_ordnance_corps_icon.dds"
+		noOfFrames = 2
+	}
+	spriteType = {
+		name = "GFX_unit_heavy_ordnance_corps_icon_medium_white"
+		textureFile = "gfx/interface/counters/divisions_small/onmap_unit_heavy_ordnance_corps_icon.dds"
+		noOfFrames = 2
+	}
+	spriteType = {
+		name = "GFX_nato_unit_heavy_ordnance_corps_icon_small"
+		texturefile = "gfx/texticons/nato_unit_heavy_ordnance_corps_icon_small.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_unit_heavy_ordnance_corps_icon_small"
+		texturefile = "gfx/texticons/unit_heavy_ordnance_corps_icon_small.dds"
+		legacy_lazy_load = no
+		noOfFrames = 2
+	}
+}

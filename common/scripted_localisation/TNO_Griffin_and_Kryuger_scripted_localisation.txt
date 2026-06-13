@@ -1,0 +1,291 @@
+defined_text = {
+	name = GetGAKWarForTheCompanyStatus
+	text = {
+		trigger = {
+			OR = {
+				check_variable = { GAK_war_for_the_company_lyons_influence = 70 }
+				check_variable = { GAK_war_for_the_company_lyons_influence > 70 }
+			}
+		}
+		localization_key = GAK_war_for_the_company_status_lyons
+	}
+	text = {
+		trigger = {
+			OR = {
+				check_variable = { GAK_war_for_the_company_kryuger_influence = 70 }
+				check_variable = { GAK_war_for_the_company_kryuger_influence > 70 }
+			}
+		}
+		localization_key = GAK_war_for_the_company_status_kryuger
+	}
+	text = {
+		localization_key = GAK_war_for_the_company_status_neutral
+	}
+}
+
+defined_text = {
+	name = GetGAKWarForTheCompanyDesc
+	text = {
+		trigger = { has_country_flag = GAK_war_for_the_company_lyons_selected }
+		localization_key = GAK_war_for_the_company_description_lyons
+	}
+	text = {
+		trigger = { has_country_flag = GAK_war_for_the_company_kryuger_selected }
+		localization_key = GAK_war_for_the_company_description_kryuger
+	}
+}
+
+defined_text = {
+	name = GetGAKIOPManufacturingTechSelectTooltip
+	text = {
+		trigger = {
+			set_temp_variable = { GAK_iop_manufacturing_tech_id = GAK_iop_manufacturing_tech_selected }
+			check_variable = { GAK_iop_manufacturing_tech_id > 0 }
+		}
+		localization_key = GAK_iop_manufacturing_tech_select_tt
+	}
+	text = {
+		localization_key = GAK_iop_manufacturing_tech_select_none_tt
+	}
+}
+
+defined_text = {
+	name = GetGAKIOPManufacturingTechSelectTooltipDelayed
+	text = {
+		trigger = {
+			set_temp_variable = { GAK_iop_manufacturing_tech_id = GAK_iop_manufacturing_tech_selected }
+			check_variable = { GAK_iop_manufacturing_tech_id > 0 }
+		}
+		localization_key = GAK_iop_manufacturing_tech_select_tt_delayed
+	}
+}
+
+defined_text = {
+	name = GetGAKIOPManufacturingTechSelectTitle
+	text = {
+		trigger = {
+			set_temp_variable = { GAK_iop_manufacturing_tech_id = GAK_iop_manufacturing_tech_selected }
+			check_variable = { GAK_iop_manufacturing_tech_id > 0 }
+		}
+		localization_key = "[GetGAKIOPManufacturingTechName]"
+	}
+	text = {
+		localization_key = GAK_iop_manufacturing_tech_select_title
+	}
+}
+
+defined_text = {
+	name = GetGAKIOPManufacturingTechResearchBackground
+	text = {
+		trigger = {
+			check_variable = { v:GAK_iop_manufacturing_tech_status = 1 }
+		}
+		localization_key = "GFX_technology_unavailable_item_bg"
+	}
+	text = {
+		trigger = {
+			check_variable = { v:GAK_iop_manufacturing_tech_status = 2 }
+		}
+		localization_key = "GFX_technology_available_item_bg"
+	}
+	text = {
+		trigger = {
+			check_variable = { v:GAK_iop_manufacturing_tech_status = 3 }
+		}
+		localization_key = "GFX_technology_researched_item_bg"
+	}
+}
+
+defined_text = {
+	name = GetGAKIOPManufacturingTechNameContext1
+	text = {
+		trigger = {
+			set_temp_variable = { GAK_iop_manufacturing_tech_id = GAK_iop_manufacturing_tech_selected }
+		}
+		localization_key = "[GetGAKIOPManufacturingTechName]"
+	}
+}
+
+defined_text = {
+	name = GetGAKIOPManufacturingTechNameContext2
+	text = {
+		trigger = {
+			set_temp_variable = { GAK_iop_manufacturing_tech_id = GAK_iop_manufacturing_research_completed_tech }
+		}
+		localization_key = "[GetGAKIOPManufacturingTechName]"
+	}
+}
+
+defined_text = {
+	name = GetGAKIOPManufacturingTechNameContext3
+	text = {
+		trigger = {
+			set_temp_variable = { GAK_iop_manufacturing_tech_id = v }
+		}
+		localization_key = "[GetGAKIOPManufacturingTechName]"
+	}
+}
+
+defined_text = {
+	name = GetGAKIOPManufacturingTechName
+	text = {
+		trigger = {
+			check_variable = { GAK_iop_manufacturing_tech_id > 0 }
+		}
+		localization_key = "GAK_iop_manufacturing_tech_[?GAK_iop_manufacturing_tech_id]_name"
+	}
+}
+
+defined_text = {
+	name = GetGAKIOPManufacturingTechDescContext1
+	text = {
+		trigger = {
+			set_temp_variable = { GAK_iop_manufacturing_tech_id = GAK_iop_manufacturing_tech_selected }
+		}
+		localization_key = "[GetGAKIOPManufacturingTechDesc]"
+	}
+}
+
+defined_text = {
+	name = GetGAKIOPManufacturingTechDescContext2
+	text = {
+		trigger = {
+			set_temp_variable = { GAK_iop_manufacturing_tech_id = v }
+		}
+		localization_key = "[GetGAKIOPManufacturingTechDesc]"
+	}
+}
+
+defined_text = {
+	name = GetGAKIOPManufacturingTechDesc
+	text = {
+		trigger = {
+			check_variable = { GAK_iop_manufacturing_tech_id > 0 }
+		}
+		localization_key = "GAK_iop_manufacturing_tech_[?GAK_iop_manufacturing_tech_id]_desc"
+	}
+}
+
+defined_text = {
+	name = GetGAKIOPManufacturingTechEffectContext1
+	text = {
+		trigger = {
+			set_temp_variable = { GAK_iop_manufacturing_tech_id = GAK_iop_manufacturing_tech_selected }
+		}
+		localization_key = "[GetGAKIOPManufacturingTechEffect]"
+	}
+}
+
+defined_text = {
+	name = GetGAKIOPManufacturingTechEffectContext2
+	text = {
+		trigger = {
+			set_temp_variable = { GAK_iop_manufacturing_tech_id = v }
+		}
+		localization_key = "[GetGAKIOPManufacturingTechEffect]"
+	}
+}
+
+defined_text = {
+	name = GetGAKIOPManufacturingTechEffect
+	text = {
+		trigger = {
+			check_variable = { GAK_iop_manufacturing_tech_id > 0 }
+		}
+		localization_key = "GAK_iop_manufacturing_tech_[?GAK_iop_manufacturing_tech_id]_effect"
+	}
+}
+
+defined_text = {
+	name = GetGAKIOPManufacturingTechLockedContext1
+	text = {
+		trigger = {
+			set_temp_variable = { GAK_iop_manufacturing_tech_id = v }
+		}
+		localization_key = "[GetGAKIOPManufacturingTechLocked]"
+	}
+}
+
+defined_text = {
+	name = GetGAKIOPManufacturingTechLocked
+	text = {
+		trigger = {
+			check_variable = { GAK_iop_manufacturing_tech_id > 0 }
+		}
+		localization_key = "GAK_iop_manufacturing_tech_[?GAK_iop_manufacturing_tech_id]_locked"
+	}
+}
+
+defined_text = {
+	name = GetGAKIOPManufacturingTechRequirementLocked
+	text = {
+		trigger = {
+			check_variable = { v:GAK_iop_manufacturing_tech_status = 1 }
+		}
+		localization_key = GAK_iop_manufacturing_tech_requirement_locked
+	}
+}
+
+defined_text = {
+	name = GetGAKIOPManufacturingTechResearchTime
+	text = {
+		trigger = {
+			check_variable = { v:GAK_iop_manufacturing_tech_status = 3 }
+		}
+		localization_key = GAK_iop_manufacturing_tech_research_time_none
+	}
+	text = {
+		localization_key = GAK_iop_manufacturing_tech_research_time
+	}
+}
+
+defined_text = {
+	name = GetGAKIOPManufacturingProductText
+	text = {
+		trigger = {
+			check_variable = { v > 0 }
+		}
+		localization_key = "GAK_iop_manufacturing_product_text_[?v]"
+	}
+}
+
+defined_text = {
+	name = GetGAKIOPManufacturingProductCountText
+	text = {
+		trigger = {
+			check_variable = { v:GAK_iop_manufacturing_tech_status = 3 }
+		}
+		localization_key = GAK_iop_manufacturing_production_product_text_enabled
+	}
+	text = {
+		localization_key = GAK_iop_manufacturing_production_product_text_disabled
+	}
+}
+
+defined_text = {
+	name = GetGAKIOPManufacturingProductCountTextTooltip
+	text = {
+		trigger = {
+			check_variable = { v:GAK_iop_manufacturing_tech_status = 3 }
+		}
+		localization_key = GAK_iop_manufacturing_production_product_text_enabled_tt
+	}
+	text = {
+		localization_key = GAK_iop_manufacturing_production_product_text_disabled_tt
+	}
+}
+
+defined_text = {
+	name = GetGAKLyonsSmutaFocusFinalDesc
+	text = {
+		trigger = {
+			has_completed_focus = GAK_a_war_economy_of_our_own
+			has_completed_focus = GAK_lyons_a_clean_slate
+			has_completed_focus = GAK_an_appeal_to_humanity
+		}
+		localization_key = GAK_the_first_promethean_desc_real
+	}
+	text = {
+		localization_key = GAK_the_first_promethean_desc_fake
+	}
+}

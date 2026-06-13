@@ -1,0 +1,20 @@
+PRD_jefuty_insurgency_dynamic_modifier = {
+	enable = { always = yes }
+
+	gdp_growth_modifier = PRD_jefuty_insurgency_modifier_array^0
+	local_resources_factor = PRD_jefuty_insurgency_modifier_array^1
+	military_costs_misc = PRD_jefuty_insurgency_modifier_array^2
+	resistance_damage_to_garrison = PRD_jefuty_insurgency_modifier_array^3
+	stability_factor = PRD_jefuty_insurgency_modifier_array^4
+}
+
+PRD_jefuty_insurgency_state_dynamic_modifier = {
+	icon = GFX_modifiers_batov_insurgency
+	enable = { always = yes }
+
+	disable_strategic_redeployment = PRD_jefuty_insurgency_state_modifier_array^0
+	local_factory_sabotage = PRD_jefuty_insurgency_state_modifier_array^1
+	local_supplies = PRD_jefuty_insurgency_state_modifier_array^2
+	recruitable_population_factor = PRD_jefuty_insurgency_state_modifier_array^3
+	state_production_speed_buildings_factor = PRD_jefuty_insurgency_state_modifier_array^4
+}

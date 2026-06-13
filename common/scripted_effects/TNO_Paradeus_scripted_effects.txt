@@ -1,0 +1,827 @@
+PRD_clear_focus_tree = {
+	clr_country_flag = PRD_pre_regional_tree
+	clr_country_flag = PRD_regional_tree
+	clr_country_flag = PRD_superregional_tree
+
+	clr_country_flag = JFT_regional_tree
+	clr_country_flag = JFT_superregional_tree
+}
+
+PRD_jefuty_coup = {
+	retire_character = PRD_william_von_oberstein
+
+	set_popularities = {
+		progressivism = 60
+		socialist = 40
+	}
+
+	set_politics = {
+		ruling_party = progressivism
+	}
+
+	custom_effect_tooltip = PRD_new_focus_tree_tt
+	hidden_effect = {
+		PRD_clear_focus_tree = yes
+		set_country_flag = JFT_regional_tree
+		mark_focus_tree_layout_dirty = yes
+
+		set_cosmetic_tag = PRD_Jefuty
+	}
+}
+
+PRD_jefuty_insurgency_initial = {
+	set_country_flag = PRD_jefuty_insurgency_active
+
+	set_popularities = {
+		progressivism = 5
+		socialist = 3
+		paternalism = 4
+		ultranationalism = 88
+	}
+
+	clear_array = PRD_jefuty_insurgency_map_array
+	add_to_array = { PRD_jefuty_insurgency_map_array = 754 }
+	add_to_array = { PRD_jefuty_insurgency_map_array = 653 }
+	add_to_array = { PRD_jefuty_insurgency_map_array = 573 }
+	add_to_array = { PRD_jefuty_insurgency_map_array = 572 }
+	add_to_array = { PRD_jefuty_insurgency_map_array = 580 }
+	add_to_array = { PRD_jefuty_insurgency_map_array = 403 }
+	add_to_array = { PRD_jefuty_insurgency_map_array = 571 }
+	add_to_array = { PRD_jefuty_insurgency_map_array = 871 }
+	add_to_array = { PRD_jefuty_insurgency_map_array = 863 }
+	add_to_array = { PRD_jefuty_insurgency_map_array = 756 }
+	add_to_array = { PRD_jefuty_insurgency_map_array = 844 }
+	add_to_array = { PRD_jefuty_insurgency_map_array = 579 }
+	add_to_array = { PRD_jefuty_insurgency_map_array = 845 }
+
+	754 = {
+		set_variable = { PRD_jefuty_insurgency_map_x = 76 }
+		set_variable = { PRD_jefuty_insurgency_map_y = 443 }
+		set_variable = { PRD_jefuty_insurgency_map_x3 = 73 }
+		set_variable = { PRD_jefuty_insurgency_map_y3 = 440 }
+
+		set_variable = { PRD_jefuty_insurgency_faction_base = 0 }
+
+		clear_array = PRD_jefuty_insurgency_faction_array
+		add_to_array = { PRD_jefuty_insurgency_faction_array = 1 }
+		add_to_array = { PRD_jefuty_insurgency_faction_array = 2 }
+		add_to_array = { PRD_jefuty_insurgency_faction_array = 3 }
+
+		1 = {
+			set_variable = { PRD_jefuty_insurgency_faction_strength@PREV = 0 }
+		}
+		2 = {
+			set_variable = { PRD_jefuty_insurgency_faction_strength@PREV = 5 }
+		}
+		3 = {
+			set_variable = { PRD_jefuty_insurgency_faction_strength@PREV = 95 }
+		}
+	}
+	653 = {
+		set_variable = { PRD_jefuty_insurgency_map_x = 89 }
+		set_variable = { PRD_jefuty_insurgency_map_y = 297 }
+		set_variable = { PRD_jefuty_insurgency_map_x3 = 85 }
+		set_variable = { PRD_jefuty_insurgency_map_y3 = 293 }
+
+		set_variable = { PRD_jefuty_insurgency_faction_base = 3 }
+
+		clear_array = PRD_jefuty_insurgency_faction_array
+		add_to_array = { PRD_jefuty_insurgency_faction_array = 1 }
+		add_to_array = { PRD_jefuty_insurgency_faction_array = 2 }
+		add_to_array = { PRD_jefuty_insurgency_faction_array = 3 }
+
+		1 = {
+			set_variable = { PRD_jefuty_insurgency_faction_strength@PREV = 0 }
+		}
+		2 = {
+			set_variable = { PRD_jefuty_insurgency_faction_strength@PREV = 5 }
+		}
+		3 = {
+			set_variable = { PRD_jefuty_insurgency_faction_strength@PREV = 95 }
+		}
+	}
+	573 = {
+		set_variable = { PRD_jefuty_insurgency_map_x = 44 }
+		set_variable = { PRD_jefuty_insurgency_map_y = 350 }
+		set_variable = { PRD_jefuty_insurgency_map_x3 = 41 }
+		set_variable = { PRD_jefuty_insurgency_map_y3 = 347 }
+
+		set_variable = { PRD_jefuty_insurgency_faction_base = 2 }
+
+		clear_array = PRD_jefuty_insurgency_faction_array
+		add_to_array = { PRD_jefuty_insurgency_faction_array = 1 }
+		add_to_array = { PRD_jefuty_insurgency_faction_array = 2 }
+		add_to_array = { PRD_jefuty_insurgency_faction_array = 3 }
+
+		1 = {
+			set_variable = { PRD_jefuty_insurgency_faction_strength@PREV = 0 }
+		}
+		2 = {
+			set_variable = { PRD_jefuty_insurgency_faction_strength@PREV = 95 }
+		}
+		3 = {
+			set_variable = { PRD_jefuty_insurgency_faction_strength@PREV = 5 }
+		}
+	}
+	572 = {
+		set_variable = { PRD_jefuty_insurgency_map_x = 101 }
+		set_variable = { PRD_jefuty_insurgency_map_y = 385 }
+		set_variable = { PRD_jefuty_insurgency_map_x3 = 98 }
+		set_variable = { PRD_jefuty_insurgency_map_y3 = 383 }
+
+		set_variable = { PRD_jefuty_insurgency_faction_base = 1 }
+
+		clear_array = PRD_jefuty_insurgency_faction_array
+		add_to_array = { PRD_jefuty_insurgency_faction_array = 1 }
+		add_to_array = { PRD_jefuty_insurgency_faction_array = 2 }
+		add_to_array = { PRD_jefuty_insurgency_faction_array = 3 }
+
+		1 = {
+			set_variable = { PRD_jefuty_insurgency_faction_strength@PREV = 95 }
+		}
+		2 = {
+			set_variable = { PRD_jefuty_insurgency_faction_strength@PREV = 5 }
+		}
+		3 = {
+			set_variable = { PRD_jefuty_insurgency_faction_strength@PREV = 0 }
+		}
+	}
+	580 = {
+		set_variable = { PRD_jefuty_insurgency_map_x = 160 }
+		set_variable = { PRD_jefuty_insurgency_map_y = 204 }
+		set_variable = { PRD_jefuty_insurgency_map_x3 = 157 }
+		set_variable = { PRD_jefuty_insurgency_map_y3 = 200 }
+
+		set_variable = { PRD_jefuty_insurgency_faction_base = 0 }
+
+		clear_array = PRD_jefuty_insurgency_faction_array
+		add_to_array = { PRD_jefuty_insurgency_faction_array = 1 }
+		add_to_array = { PRD_jefuty_insurgency_faction_array = 2 }
+		add_to_array = { PRD_jefuty_insurgency_faction_array = 3 }
+
+		1 = {
+			set_variable = { PRD_jefuty_insurgency_faction_strength@PREV = 0 }
+		}
+		2 = {
+			set_variable = { PRD_jefuty_insurgency_faction_strength@PREV = 95 }
+		}
+		3 = {
+			set_variable = { PRD_jefuty_insurgency_faction_strength@PREV = 5 }
+		}
+	}
+	403 = {
+		set_variable = { PRD_jefuty_insurgency_map_x = 193 }
+		set_variable = { PRD_jefuty_insurgency_map_y = 284 }
+		set_variable = { PRD_jefuty_insurgency_map_x3 = 190 }
+		set_variable = { PRD_jefuty_insurgency_map_y3 = 281 }
+
+		set_variable = { PRD_jefuty_insurgency_faction_base = 0 }
+
+		clear_array = PRD_jefuty_insurgency_faction_array
+		add_to_array = { PRD_jefuty_insurgency_faction_array = 1 }
+		add_to_array = { PRD_jefuty_insurgency_faction_array = 2 }
+		add_to_array = { PRD_jefuty_insurgency_faction_array = 3 }
+
+		1 = {
+			set_variable = { PRD_jefuty_insurgency_faction_strength@PREV = 0 }
+		}
+		2 = {
+			set_variable = { PRD_jefuty_insurgency_faction_strength@PREV = 5 }
+		}
+		3 = {
+			set_variable = { PRD_jefuty_insurgency_faction_strength@PREV = 95 }
+		}
+	}
+	571 = {
+		set_variable = { PRD_jefuty_insurgency_map_x = 295 }
+		set_variable = { PRD_jefuty_insurgency_map_y = 333 }
+		set_variable = { PRD_jefuty_insurgency_map_x3 = 292 }
+		set_variable = { PRD_jefuty_insurgency_map_y3 = 331 }
+
+		set_variable = { PRD_jefuty_insurgency_faction_base = 0 }
+
+		clear_array = PRD_jefuty_insurgency_faction_array
+		add_to_array = { PRD_jefuty_insurgency_faction_array = 1 }
+		add_to_array = { PRD_jefuty_insurgency_faction_array = 2 }
+		add_to_array = { PRD_jefuty_insurgency_faction_array = 3 }
+
+		1 = {
+			set_variable = { PRD_jefuty_insurgency_faction_strength@PREV = 95 }
+		}
+		2 = {
+			set_variable = { PRD_jefuty_insurgency_faction_strength@PREV = 5 }
+		}
+		3 = {
+			set_variable = { PRD_jefuty_insurgency_faction_strength@PREV = 0 }
+		}
+	}
+	871 = {
+		set_variable = { PRD_jefuty_insurgency_map_x = 43 }
+		set_variable = { PRD_jefuty_insurgency_map_y = 216 }
+		set_variable = { PRD_jefuty_insurgency_map_x3 = 40 }
+		set_variable = { PRD_jefuty_insurgency_map_y3 = 211 }
+
+		set_variable = { PRD_jefuty_insurgency_faction_base = 0 }
+
+		clear_array = PRD_jefuty_insurgency_faction_array
+		add_to_array = { PRD_jefuty_insurgency_faction_array = 1 }
+		add_to_array = { PRD_jefuty_insurgency_faction_array = 2 }
+		add_to_array = { PRD_jefuty_insurgency_faction_array = 3 }
+
+		1 = {
+			set_variable = { PRD_jefuty_insurgency_faction_strength@PREV = 0 }
+		}
+		2 = {
+			set_variable = { PRD_jefuty_insurgency_faction_strength@PREV = 95 }
+		}
+		3 = {
+			set_variable = { PRD_jefuty_insurgency_faction_strength@PREV = 5 }
+		}
+	}
+	863 = {
+		set_variable = { PRD_jefuty_insurgency_map_x = 3 }
+		set_variable = { PRD_jefuty_insurgency_map_y = 3 }
+		set_variable = { PRD_jefuty_insurgency_map_x3 = 0 }
+		set_variable = { PRD_jefuty_insurgency_map_y3 = 1 }
+
+		set_variable = { PRD_jefuty_insurgency_faction_base = 3 }
+
+		clear_array = PRD_jefuty_insurgency_faction_array
+		add_to_array = { PRD_jefuty_insurgency_faction_array = 1 }
+		add_to_array = { PRD_jefuty_insurgency_faction_array = 2 }
+		add_to_array = { PRD_jefuty_insurgency_faction_array = 3 }
+
+		1 = {
+			set_variable = { PRD_jefuty_insurgency_faction_strength@PREV = 0 }
+		}
+		2 = {
+			set_variable = { PRD_jefuty_insurgency_faction_strength@PREV = 5 }
+		}
+		3 = {
+			set_variable = { PRD_jefuty_insurgency_faction_strength@PREV = 95 }
+		}
+	}
+	756 = {
+		set_variable = { PRD_jefuty_insurgency_map_x = 75 }
+		set_variable = { PRD_jefuty_insurgency_map_y = 47 }
+		set_variable = { PRD_jefuty_insurgency_map_x3 = 71 }
+		set_variable = { PRD_jefuty_insurgency_map_y3 = 44 }
+
+		set_variable = { PRD_jefuty_insurgency_faction_base = 1 }
+
+		clear_array = PRD_jefuty_insurgency_faction_array
+		add_to_array = { PRD_jefuty_insurgency_faction_array = 1 }
+		add_to_array = { PRD_jefuty_insurgency_faction_array = 2 }
+		add_to_array = { PRD_jefuty_insurgency_faction_array = 3 }
+
+		1 = {
+			set_variable = { PRD_jefuty_insurgency_faction_strength@PREV = 95 }
+		}
+		2 = {
+			set_variable = { PRD_jefuty_insurgency_faction_strength@PREV = 5 }
+		}
+		3 = {
+			set_variable = { PRD_jefuty_insurgency_faction_strength@PREV = 0 }
+		}
+	}
+	844 = {
+		set_variable = { PRD_jefuty_insurgency_map_x = 191 }
+		set_variable = { PRD_jefuty_insurgency_map_y = 35 }
+		set_variable = { PRD_jefuty_insurgency_map_x3 = 187 }
+		set_variable = { PRD_jefuty_insurgency_map_y3 = 33 }
+
+		set_variable = { PRD_jefuty_insurgency_faction_base = 1 }
+
+		clear_array = PRD_jefuty_insurgency_faction_array
+		add_to_array = { PRD_jefuty_insurgency_faction_array = 1 }
+		add_to_array = { PRD_jefuty_insurgency_faction_array = 2 }
+		add_to_array = { PRD_jefuty_insurgency_faction_array = 3 }
+
+		1 = {
+			set_variable = { PRD_jefuty_insurgency_faction_strength@PREV = 95 }
+		}
+		2 = {
+			set_variable = { PRD_jefuty_insurgency_faction_strength@PREV = 5 }
+		}
+		3 = {
+			set_variable = { PRD_jefuty_insurgency_faction_strength@PREV = 0 }
+		}
+	}
+	579 = {
+		set_variable = { PRD_jefuty_insurgency_map_x = 215 }
+		set_variable = { PRD_jefuty_insurgency_map_y = 36 }
+		set_variable = { PRD_jefuty_insurgency_map_x3 = 212 }
+		set_variable = { PRD_jefuty_insurgency_map_y3 = 34 }
+
+		set_variable = { PRD_jefuty_insurgency_faction_base = 2 }
+
+		clear_array = PRD_jefuty_insurgency_faction_array
+		add_to_array = { PRD_jefuty_insurgency_faction_array = 1 }
+		add_to_array = { PRD_jefuty_insurgency_faction_array = 2 }
+		add_to_array = { PRD_jefuty_insurgency_faction_array = 3 }
+
+		1 = {
+			set_variable = { PRD_jefuty_insurgency_faction_strength@PREV = 0 }
+		}
+		2 = {
+			set_variable = { PRD_jefuty_insurgency_faction_strength@PREV = 95 }
+		}
+		3 = {
+			set_variable = { PRD_jefuty_insurgency_faction_strength@PREV = 5 }
+		}
+	}
+	845 = {
+		set_variable = { PRD_jefuty_insurgency_map_x = 83 }
+		set_variable = { PRD_jefuty_insurgency_map_y = 194 }
+		set_variable = { PRD_jefuty_insurgency_map_x3 = 80 }
+		set_variable = { PRD_jefuty_insurgency_map_y3 = 192 }
+
+		set_variable = { PRD_jefuty_insurgency_faction_base = 0 }
+
+		clear_array = PRD_jefuty_insurgency_faction_array
+		add_to_array = { PRD_jefuty_insurgency_faction_array = 1 }
+		add_to_array = { PRD_jefuty_insurgency_faction_array = 2 }
+		add_to_array = { PRD_jefuty_insurgency_faction_array = 3 }
+
+		1 = {
+			set_variable = { PRD_jefuty_insurgency_faction_strength@PREV = 95 }
+		}
+		2 = {
+			set_variable = { PRD_jefuty_insurgency_faction_strength@PREV = 5 }
+		}
+		3 = {
+			set_variable = { PRD_jefuty_insurgency_faction_strength@PREV = 0 }
+		}
+	}
+
+	1 = {
+		set_variable = { PRD_jefuty_insurgency_strength_weekly = 5 }
+		set_variable = { PRD_jefuty_insurgency_base = 5 }
+		set_variable = { PRD_jefuty_insurgency_base_max = 8 }
+		set_variable = { PRD_jefuty_insurgency_base_max_remaining = 3 }
+		set_variable = { PRD_jefuty_insurgency_base_available = 3 }
+	}
+	2 = {
+		set_variable = { PRD_jefuty_insurgency_strength_weekly = 2.5 }
+		set_variable = { PRD_jefuty_insurgency_base = 2 }
+		set_variable = { PRD_jefuty_insurgency_base_available = 0 }
+	}
+	3 = {
+		set_variable = { PRD_jefuty_insurgency_strength_weekly = 2.5 }
+		set_variable = { PRD_jefuty_insurgency_base = 2 }
+		set_variable = { PRD_jefuty_insurgency_base_available = 0 }
+	}
+
+	for_each_loop = {
+		array = PRD_jefuty_insurgency_map_array
+	
+		set_variable = { v:PRD_jefuty_insurgency_map_y2 = v:PRD_jefuty_insurgency_map_y }
+		add_to_variable = { v:PRD_jefuty_insurgency_map_y2 = 1 }
+
+		set_variable = { v:ai_faction = v:PRD_jefuty_insurgency_faction_array^0 }
+	}
+
+	add_dynamic_modifier = { modifier = PRD_jefuty_insurgency_dynamic_modifier }
+
+	for_each_scope_loop = {
+		array = PRD_jefuty_insurgency_map_array
+
+		add_dynamic_modifier = { modifier = PRD_jefuty_insurgency_state_dynamic_modifier }
+	}
+
+	set_variable = { PRD_jefuty_insurgency_selected_state = 844 }
+
+	activate_mission = PRD_jefuty_insurgency_increase_in_paradeus_strength
+	activate_mission = PRD_jefuty_insurgency_increase_in_jefuty_strength
+	activate_mission = PRD_jefuty_insurgency_increase_in_batov_strength
+	activate_mission = PRD_jefuty_insurgency_put_down_the_insurgency
+
+	PRD_jefuty_insurgency_reload = yes
+}
+
+PRD_jefuty_insurgency_reload = {
+	clear_variable = 2.PRD_jefuty_insurgency_total_strength
+	clear_variable = 3.PRD_jefuty_insurgency_total_strength
+
+	for_each_loop = {
+		array = PRD_jefuty_insurgency_map_array
+		value = v1
+
+		set_temp_variable = { temp_state = v1 }
+		set_temp_variable = { temp_array_sort = 1 }
+		set_temp_variable = { temp_value_sort = 1 }
+		GFL_scoped_quicksort = yes
+
+		set_temp_variable = { temp_highest_faction = v1:PRD_jefuty_insurgency_faction_array^0 }
+		if = {
+			limit = {
+				check_variable = { temp_highest_faction:PRD_jefuty_insurgency_faction_strength@var:v1 > 49 }
+				check_variable = { temp_highest_faction:PRD_jefuty_insurgency_faction_strength@var:v1 < 52 }
+			}
+			set_variable = { v1:PRD_jefuty_insurgency_map_frame = 49 }
+		}
+		else_if = {
+			limit = {
+				check_variable = { temp_highest_faction:PRD_jefuty_insurgency_faction_strength@var:v1 > 99 }
+			}
+			set_variable = { v1:PRD_jefuty_insurgency_map_frame = 99 }
+		}
+		else = {
+			set_variable = { v1:PRD_jefuty_insurgency_map_frame = temp_highest_faction:PRD_jefuty_insurgency_faction_strength@var:v1 }
+		}
+		round_variable = v1:PRD_jefuty_insurgency_map_frame
+		multiply_variable = { v1:PRD_jefuty_insurgency_map_frame = 10 }
+		add_to_variable = { v1:PRD_jefuty_insurgency_map_frame = temp_highest_faction }
+
+		add_to_variable = { 2.PRD_jefuty_insurgency_total_strength = 2.PRD_jefuty_insurgency_faction_strength@var:v1 }
+		add_to_variable = { 3.PRD_jefuty_insurgency_total_strength = 3.PRD_jefuty_insurgency_faction_strength@var:v1 }
+	}
+
+	divide_variable = { 2.PRD_jefuty_insurgency_total_strength = PRD_jefuty_insurgency_map_array^num }
+	divide_variable = { 3.PRD_jefuty_insurgency_total_strength = PRD_jefuty_insurgency_map_array^num }
+
+	set_variable = { 2.PRD_jefuty_insurgency_total_strength_frame = 2.PRD_jefuty_insurgency_total_strength }
+	set_variable = { 3.PRD_jefuty_insurgency_total_strength_frame = 3.PRD_jefuty_insurgency_total_strength }
+	add_to_variable = { 3.PRD_jefuty_insurgency_total_strength_frame = 2.PRD_jefuty_insurgency_total_strength }
+
+	clear_array = PRD_jefuty_insurgency_modifier_array
+
+	add_to_array = { PRD_jefuty_insurgency_modifier_array = -2.5 }
+	add_to_array = { PRD_jefuty_insurgency_modifier_array = -0.20 }
+	add_to_array = { PRD_jefuty_insurgency_modifier_array = 0.20 }
+	add_to_array = { PRD_jefuty_insurgency_modifier_array = 0.20 }
+	add_to_array = { PRD_jefuty_insurgency_modifier_array = -0.30 }
+
+	for_each_loop = {
+		array = PRD_jefuty_insurgency_modifier_array
+
+		if = {
+			limit = {
+				OR = {
+					check_variable = { i = 2 }
+					check_variable = { i = 3 }
+				}
+			}
+			multiply_variable = { v = 3.PRD_jefuty_insurgency_total_strength }
+			divide_variable = { v = 100 }
+		}
+		else = {
+			multiply_variable = { v = 2.PRD_jefuty_insurgency_total_strength }
+			divide_variable = { v = 100 }
+		}
+	}
+
+	for_each_loop = {
+		array = PRD_jefuty_insurgency_map_array
+
+		clear_array = v:PRD_jefuty_insurgency_state_modifier_array
+
+		add_to_array = { v:PRD_jefuty_insurgency_state_modifier_array = 0 }
+		add_to_array = { v:PRD_jefuty_insurgency_state_modifier_array = -0.30 }
+		add_to_array = { v:PRD_jefuty_insurgency_state_modifier_array = -0.40 }
+		add_to_array = { v:PRD_jefuty_insurgency_state_modifier_array = -0.30 }
+		add_to_array = { v:PRD_jefuty_insurgency_state_modifier_array = -0.40 }
+
+		for_each_loop = {
+			array = PRD_jefuty_insurgency_state_modifier_array
+			index = i1
+			value = v1
+
+			if = {
+				limit = {
+					OR = {
+						check_variable = { i1 = 2 }
+						check_variable = { i1 = 3 }
+					}
+				}
+				multiply_variable = { v1 = 2.PRD_jefuty_insurgency_faction_strength@var:v }
+				divide_variable = { v1 = 100 }
+			}
+			else = {
+				multiply_variable = { v1 = 3.PRD_jefuty_insurgency_faction_strength@var:v }
+				divide_variable = { v1 = 100 }
+			}
+		}
+
+		if = {
+			limit = {
+				check_variable = { 3.PRD_jefuty_insurgency_faction_strength@var:v > 25 }
+			}
+			set_variable = { v:PRD_jefuty_insurgency_state_modifier_array^0 = 1 }
+		}
+	}
+
+	force_update_dynamic_modifier = yes
+
+	add_to_variable = { show_PRD_jefuty_insurgency = 1 }
+}
+
+PRD_jefuty_insurgency_faction_base_add = {
+	custom_effect_tooltip = PRD_jefuty_insurgency_faction_base_add_tt
+
+	set_variable = { temp_state:PRD_jefuty_insurgency_faction_base = temp_faction }
+}
+
+PRD_jefuty_insurgency_faction_base_remove = {
+	set_temp_variable = { temp_faction = temp_state:PRD_jefuty_insurgency_faction_base }
+
+	custom_effect_tooltip = PRD_jefuty_insurgency_faction_base_remove_tt
+
+	set_variable = { temp_state:PRD_jefuty_insurgency_faction_base = 0 }
+}
+
+PRD_jefuty_insurgency_base_available_change = {
+	set_temp_variable = { temp_before = temp_faction:PRD_jefuty_insurgency_base_available }
+	set_temp_variable = { temp_after = temp_faction:PRD_jefuty_insurgency_base_available }
+	add_to_temp_variable = { temp_after = temp_value }
+
+	custom_effect_tooltip = PRD_jefuty_insurgency_base_available_change_tt
+
+	add_to_variable = { temp_faction:PRD_jefuty_insurgency_base_available = temp_value }
+}
+
+PRD_jefuty_insurgency_base_change = {
+	set_temp_variable = { temp_before = temp_faction:PRD_jefuty_insurgency_base }
+	set_temp_variable = { temp_after = temp_faction:PRD_jefuty_insurgency_base }
+	add_to_temp_variable = { temp_after = temp_value }
+
+	custom_effect_tooltip = PRD_jefuty_insurgency_base_change_tt
+
+	add_to_variable = { temp_faction:PRD_jefuty_insurgency_base = temp_value }
+	subtract_from_variable = { temp_faction:PRD_jefuty_insurgency_base_max_remaining = temp_value }
+}
+
+PRD_jefuty_insurgency_base_max_change = {
+	set_temp_variable = { temp_before = temp_faction:PRD_jefuty_insurgency_base_max }
+	set_temp_variable = { temp_after = temp_faction:PRD_jefuty_insurgency_base_max }
+	add_to_temp_variable = { temp_after = temp_value }
+
+	custom_effect_tooltip = PRD_jefuty_insurgency_base_max_change_tt
+
+	add_to_variable = { temp_faction:PRD_jefuty_insurgency_base_max = temp_value }
+}
+
+PRD_jefuty_insurgency_strength_weekly_change = {
+	set_temp_variable = { temp_before = temp_faction:PRD_jefuty_insurgency_strength_weekly }
+	set_temp_variable = { temp_after = temp_faction:PRD_jefuty_insurgency_strength_weekly }
+	add_to_temp_variable = { temp_after = temp_value }
+
+	if = {
+		limit = {
+			check_variable = { temp_faction = 1 }
+		}
+		custom_effect_tooltip = PRD_jefuty_insurgency_strength_weekly_change_good_tt
+	}
+	else = {
+		custom_effect_tooltip = PRD_jefuty_insurgency_strength_weekly_change_bad_tt
+	}
+
+	add_to_variable = { temp_faction:PRD_jefuty_insurgency_strength_weekly = temp_value }
+}
+
+PRD_jefuty_insurgency_faction_strength_transfer_change = {
+	if = {
+		limit = {
+			is_in_array = { PRD_jefuty_insurgency_map_array = temp_state }
+			is_in_array = { temp_state:PRD_jefuty_insurgency_faction_array = temp_faction_1 }
+			is_in_array = { temp_state:PRD_jefuty_insurgency_faction_array = temp_faction_2 }
+		}
+		set_temp_variable = { temp_total = temp_faction_1:PRD_jefuty_insurgency_faction_strength@var:temp_state }
+		set_temp_variable = { temp_before = temp_total }
+		set_temp_variable = { temp_after = temp_total }
+		subtract_from_temp_variable = { temp_total = temp_value }
+
+		if = {
+			limit = {
+				check_variable = { temp_total > 100 }
+			}
+			subtract_from_temp_variable = { temp_total = 100 }
+			subtract_from_temp_variable = { temp_value = temp_total }
+		}
+		else_if = {
+			limit = {
+				check_variable = { temp_total < 0 }
+			}
+			subtract_from_temp_variable = { temp_value = temp_total }
+		}
+
+		add_to_temp_variable = { temp_after = temp_value }
+
+		if = {
+			limit = {
+				check_variable = { temp_faction_1 = 1 }
+			}
+			custom_effect_tooltip = PRD_jefuty_insurgency_faction_strength_transfer_change_good_tt
+		}
+		else = {
+			custom_effect_tooltip = PRD_jefuty_insurgency_faction_strength_transfer_change_bad_tt
+		}
+
+		if = {
+			limit = {
+				NOT = {
+					check_variable = { temp_value = 0 }
+				}
+			}
+			add_to_variable = { temp_faction_2:PRD_jefuty_insurgency_faction_strength@var:temp_state = temp_value }
+			subtract_from_variable = { temp_faction_1:PRD_jefuty_insurgency_faction_strength@var:temp_state = temp_value }
+
+			PRD_jefuty_insurgency_reload = yes
+		}
+	}
+}
+
+PRD_jefuty_insurgency_faction_strength_change = {
+	if = {
+		limit = {
+			is_in_array = { PRD_jefuty_insurgency_map_array = temp_state }
+			is_in_array = { temp_state:PRD_jefuty_insurgency_faction_array = temp_faction }
+		}
+		set_temp_variable = { temp_total = temp_faction:PRD_jefuty_insurgency_faction_strength@var:temp_state }
+		set_temp_variable = { temp_before = temp_total }
+		set_temp_variable = { temp_after = temp_total }
+		add_to_temp_variable = { temp_total = temp_value }
+
+		if = {
+			limit = {
+				check_variable = { temp_total > 100 }
+			}
+			subtract_from_temp_variable = { temp_total = 100 }
+			subtract_from_temp_variable = { temp_value = temp_total }
+		}
+		else_if = {
+			limit = {
+				check_variable = { temp_total < 0 }
+			}
+			subtract_from_temp_variable = { temp_value = temp_total }
+		}
+
+		add_to_temp_variable = { temp_after = temp_value }
+
+		if = {
+			limit = {
+				check_variable = { temp_faction = 1 }
+			}
+			custom_effect_tooltip = PRD_jefuty_insurgency_faction_strength_change_good_tt
+		}
+		else = {
+			custom_effect_tooltip = PRD_jefuty_insurgency_faction_strength_change_bad_tt
+		}
+
+		set_variable = { temp_faction:PRD_jefuty_insurgency_faction_strength@var:temp_state = temp_after }
+
+		if = {
+			limit = {
+				NOT = {
+					check_variable = { temp_value = 0 }
+				}
+			}
+			set_temp_variable = { temp_array_total = 0 }
+
+			for_each_loop = {
+				array = temp_state:PRD_jefuty_insurgency_faction_array
+
+				if = {
+					limit = {
+						NOT = {
+							check_variable = { v = temp_faction }
+						}
+						NOT = {
+							AND = {
+								check_variable = { temp_value > 0 }
+								check_variable = { v:PRD_jefuty_insurgency_faction_strength@var:temp_state = 0 }
+							}
+						}
+					}
+					add_to_temp_array = { temp_array = v }
+				}
+
+				add_to_temp_variable = { temp_array_total = v:PRD_jefuty_insurgency_faction_strength@var:temp_state }
+			}
+
+			while_loop_effect = {
+				limit = {
+					NOT = {
+						check_variable = { temp_array_total = 100 }
+					}
+				}
+
+				set_temp_variable = { temp_adjust = 100 }
+				subtract_from_temp_variable = { temp_adjust = temp_array_total }
+				divide_temp_variable = { temp_adjust = temp_array^num }
+				multiply_temp_variable = { temp_adjust = 10 }
+				round_temp_variable = temp_adjust
+				divide_temp_variable = { temp_adjust = 10 }
+
+				for_each_loop = {
+					array = temp_array
+
+					add_to_variable = { v:PRD_jefuty_insurgency_faction_strength@var:temp_state = temp_adjust }
+
+					if = {
+						limit = {
+							check_variable = { v:PRD_jefuty_insurgency_faction_strength@var:temp_state > 99 }
+							check_variable = { temp_value < 0 }
+						}
+						set_variable = { v:PRD_jefuty_insurgency_faction_strength@var:temp_state = 100 }
+						if = {
+							limit = {
+								is_in_array = { temp_array = v }
+							}
+							remove_from_temp_array = { temp_array = v }
+						}
+					}
+					else_if = {
+						limit = {
+							check_variable = { v:PRD_jefuty_insurgency_faction_strength@var:temp_state < 1 }
+							check_variable = { temp_value > 0 }
+						}
+						set_variable = { v:PRD_jefuty_insurgency_faction_strength@var:temp_state = 0 }
+						if = {
+							limit = {
+								is_in_array = { temp_array = v }
+							}
+							remove_from_temp_array = { temp_array = v }
+						}
+					}
+				}
+
+				set_temp_variable = { temp_array_total = 0 }
+
+				for_each_loop = {
+					array = temp_state:PRD_jefuty_insurgency_faction_array
+
+					add_to_temp_variable = { temp_array_total = v:PRD_jefuty_insurgency_faction_strength@var:temp_state }
+				}
+
+				if = {
+					limit = {
+						OR = {
+							AND = {
+								check_variable = { temp_array_total > 99 }
+								check_variable = { temp_array_total < 100 }
+							}
+							AND = {
+								check_variable = { temp_array_total < 101 }
+								check_variable = { temp_array_total > 100 }
+							}
+						}
+					}
+					set_temp_variable = { temp_adjust = 100 }
+					subtract_from_temp_variable = { temp_adjust = temp_array_total }
+
+					set_temp_variable = { temp_target = temp_array^0 }
+					add_to_variable = { temp_target:PRD_jefuty_insurgency_faction_strength@var:temp_state = temp_adjust }
+
+					set_temp_variable = { temp_array_total = 100 }
+				}
+			}
+
+			PRD_jefuty_insurgency_reload = yes
+		}
+	}
+}
+
+PRD_tech_development_research_initial = {
+	clear_array = PRD_tech_development_research_tech_array
+
+	add_to_array = { PRD_tech_development_research_tech_array = 1 }
+	add_to_array = { PRD_tech_development_research_tech_array = 2 }
+	add_to_array = { PRD_tech_development_research_tech_array = 3 }
+	add_to_array = { PRD_tech_development_research_tech_array = 4 }
+	add_to_array = { PRD_tech_development_research_tech_array = 5 }
+	add_to_array = { PRD_tech_development_research_tech_array = 6 }
+	add_to_array = { PRD_tech_development_research_tech_array = 7 }
+	add_to_array = { PRD_tech_development_research_tech_array = 8 }
+	add_to_array = { PRD_tech_development_research_tech_array = 9 }
+	add_to_array = { PRD_tech_development_research_tech_array = 10 }
+	add_to_array = { PRD_tech_development_research_tech_array = 11 }
+	add_to_array = { PRD_tech_development_research_tech_array = 12 }
+	add_to_array = { PRD_tech_development_research_tech_array = 13 }
+
+	for_each_loop = {
+		array = PRD_tech_development_research_tech_array
+
+		set_variable = { v:PRD_tech_development_research_tech_status = 1 }
+	}
+
+	add_to_variable = { show_PRD_tech_development_research = 1 } #reload gui
+}
+
+PRD_relic_component_change = {
+	set_temp_variable = { temp_before = PRD_relic_component }
+	set_temp_variable = { temp_after = PRD_relic_component }
+	add_to_temp_variable = { temp_after = temp_value }
+
+	if = {
+		limit = {
+			check_variable = { temp_after < 0 }
+		}
+		subtract_from_variable = { temp_value = temp_after }
+		set_temp_variable = { temp_after = 0 }
+	}
+
+	custom_effect_tooltip = PRD_relic_component_change_tt
+
+	add_to_variable = { PRD_relic_component = temp_value }
+}

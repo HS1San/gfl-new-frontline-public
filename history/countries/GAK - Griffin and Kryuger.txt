@@ -1,0 +1,292 @@
+﻿capital = 576
+
+set_country_flag = tno_playable_country
+set_country_flag = CountryInfo_HasCustomCloseButton
+
+oob = "GAK_1962"
+
+add_manpower = 10000
+
+recruit_character = GAK_berezovich_kryuger
+recruit_character = GAK_griffin_lyons
+
+recruit_character = GAK_helianthus
+recruit_character = GAK_kalina
+recruit_character = GAK_havier_witkin
+recruit_character = GAK_gentiane_camus
+recruit_character = GAK_the_advisory_council
+
+recruit_character = GAK_feodor_kamolovich_kamolov
+recruit_character = GAK_franklin
+recruit_character = GAK_shi_jun
+recruit_character = GAK_kawasaki
+
+set_country_flag = GAK_helianthus_army_recruited
+
+set_country_flag = GAK_pre_regional_tree_1
+
+set_variable = { GAK_war_for_the_company_lyons_influence = 40 }
+set_variable = { GAK_war_for_the_company_kryuger_influence = 60 }
+
+set_country_flag = is_russian_nation
+set_country_flag = cannot_raid
+set_country_flag = russia_is_raid_target
+add_to_array = { global.russian_warlords = GAK }
+
+add_ideas = {
+	### Starting Ideas ###
+	GAK_where_is_everyone
+	GAK_nothing_to_spare
+	GAK_where_is_IOP
+
+	### Ministers ###
+	GAK_Helianthus_hog
+	GAK_Kalina_eco
+	GAK_Havier_Witkin_for
+	GAK_Gentiane_Camus_sec
+
+	### Political ###
+	tno_political_parties_multiparty_system
+	tno_religious_rights_secularism
+	tno_trade_unions_state_controlled
+	tno_immigration_closed_borders
+	tno_slavery_pow_only
+	tno_public_meetings_allowed
+	tno_press_rights_propaganda_press
+	tno_vote_franchise_elite_voting
+
+	### Military ###
+	tno_conscription_limited_conscription
+	tno_military_supervision_no_supervision
+	tno_training_minimal_training
+	tno_draft_exemptions_none
+
+	### Economic ###
+	tno_trade_laws_limited_exports
+	tno_income_taxation_flat_taxes
+	tno_minimum_wage_acceptable_minimum
+	tno_max_workhours_14_hour_work_day
+	tno_pensions_no_pensions
+	tno_unemployment_no_subsidies
+
+	### Social ###
+	tno_health_care_support_for_emergencies
+	tno_education_public_education
+	tno_penal_system_military_justice
+	tno_gender_rights_gender_equality
+	tno_security_maintenance_of_order
+	tno_regulations_token_regulations
+
+	### Misc ###
+	tno_pollution_some_regulations
+	tno_safety_acceptable_regulations
+	tno_child_labor_illegal
+	tno_refugees_vetted_entry
+	tno_racial_integration_integrated_military
+	tno_women_total_equality
+	tno_lgbt_rights_lgbt_allowed
+	tno_minorities_equal_rights
+
+	### Societal Development ###
+	
+	tno_army_professionalism_cronyism
+	tno_industrial_expertise_innovative
+	tno_industrial_equipment_power_tools
+	tno_agriculture_basic_mechanized
+	tno_healthcare_developed
+	tno_research_facilities_outdated
+	tno_academic_base_basic_literacy
+}
+
+SIB_plan_setup = yes
+set_variable = { SIB_worker_tension = 0 }
+set_variable = { RUS_siberian_plan_construction_speed = 0 }
+set_variable = { RUS_siberian_plan_max_efficiency = 0 }
+set_variable = { RUS_siberian_plan_ic = 0 }
+set_variable = { RUS_siberian_plan_resources = 0 }
+set_variable = { RUS_siberian_plan_efficiency_gain = 0 }
+SIB_gui_pulse_effect = yes
+
+add_to_array = { CountryInfo_array_main = 101 }
+add_to_array = { CountryInfo_array_main = 1 }
+add_to_array = { CountryInfo_array_main = 2 }
+add_to_array = { CountryInfo_folder_country_101 = 1 }
+add_to_array = { CountryInfo_folder_country_101 = 2 }
+
+add_to_array = { CountryInfo_array_main = 102 }
+add_to_array = { CountryInfo_array_main = 3 }
+add_to_array = { CountryInfo_array_main = 4 }
+add_to_array = { CountryInfo_array_main = 5 }
+#add_to_array = { CountryInfo_array_main = 6 }
+add_to_array = { CountryInfo_folder_country_102 = 3 }
+add_to_array = { CountryInfo_folder_country_102 = 4 }
+add_to_array = { CountryInfo_folder_country_102 = 5 }
+#add_to_array = { CountryInfo_folder_country_102 = 6 }
+
+set_technology = {
+	basic_train = 1
+
+	##INFANTRY##
+	infantry_weapons_1 = 1
+	night_vision_1 = 1
+	
+	infantry_kit_1 = 1
+	infantry_weapons_2 = 1
+	night_vision_2 = 1
+	infantry_kit_2 = 1
+	infantry_weapons_improvements_mine_1 = 1
+	infantry_kit_3 = 1
+	infantry_weapons_improvements_ammo_1 = 1
+	basic_infantry_equipment = 1
+	support_weapons = 1
+	support_weapons_hmg_1 = 1
+	combat_support_equipment_1 = 1
+	
+	infantry_at = 1
+	infantry_at_upgrade_1 = 1
+	#
+	infantry_at2 = 1
+	motorized_infantry = 1
+	tech_mountaineers = 1
+	#
+	tech_special_forces = 1
+	paratroopers = 1
+	paratroopers2 = 2
+
+	##SUPPORT##
+	tech_support = 1
+	tech_engineers = 1
+	assault_weapons_1 = 1
+	tech_recon = 1
+	tech_logistics_company = 1
+	tech_scout_helicopter_company = 1
+	tech_transport_helicopter_company = 1
+	tech_attack_helicopter_company = 1
+
+	command_and_control1 = 1
+	command_and_control2 = 1
+
+	##ARMOR##
+	
+
+	##ARTY##
+	
+
+	##LAND DOCTRINE##
+
+	##NAVAL##
+
+	##NAVAL DOCTRINE##
+
+	##LIGHT AIR##
+	early_fighter = 1
+	interceptor_1945 = 1
+	fighter_1945 = 1
+	CAS_1945 = 1
+
+	##HEAVY AIR##
+	tac_bomber1 = 1
+	tac_air_1945 = 1
+	strategic_bomber1 = 1
+	heavy_air_1945 = 1
+	transport_air1 = 1
+	transport_air_1945 = 1
+	
+	##HELICOPTERS##
+	helicopter_engines = 1
+	very_early_helicopter = 1
+	early_helicopter = 1
+	transport_helicopter_1960 = 1
+	attack_helicopter_1960 = 1
+	scout_helicopter_1960 = 1
+
+	##ENGINEERING##
+	electronic_mechanical_engineering = 1
+	radio = 1
+	radio_detection = 1
+	decimetric_radar = 1
+	mechanical_computing = 1
+	computing_machine = 1
+	basic_encryption = 1
+	basic_decryption = 1
+	improved_computing_machine = 1
+	improved_encryption = 1
+	improved_decryption = 1
+	advanced_computing_machine = 1
+	advanced_encryption = 1
+	computing_machine_1950 = 1
+	computing_machine_1960 = 1
+
+	##INDUSTRY##
+	ww2_line_production = 1
+	building_construction_1 = 1
+	energy_technology_1 = 1
+	social_construction_1 = 1
+	resource_extraction_methods = 1
+	excavation0 = 1
+	military_construction_1 = 1
+	production_unit_gain_1 = 1
+	consumer_goods_reduction_1 = 1
+
+	### Special ###
+	tech_first_gen_frame = 1
+}
+
+if = {
+	limit = {
+		NOT = { has_dlc = "No Step Back" }
+	}
+	set_technology = {
+		advanced_light_tank = 1
+		advanced_medium_tank = 1
+		mechanised_infantry3 = 1
+
+		APC_1950 = 1
+
+		IFV_1950 = 1
+
+		MBT_1950 = 1
+
+		artillery4 = 1
+		antiair5 = 1
+	}
+}
+if = {
+	limit = {
+		has_dlc = "No Step Back"
+	}
+	set_technology = {
+		NSB_APC_1945 = 1
+		NSB_APC_1950 = 1
+
+		NSB_IFV_1945 = 1
+		NSB_IFV_1945_modules_1 = 1
+		NSB_IFV_1945_modules_2 = 1
+		NSB_IFV_1950 = 1
+
+		NSB_MBT_1945 = 1
+		NSB_MBT_1945_modules_1 = 1
+		NSB_MBT_1945_modules_2 = 1
+		NSB_MBT_1950 = 1
+
+		NSB_Armour_1 = 1
+		NSB_Engine_1 = 1
+
+		NSB_artillery_1945 = 1
+
+		NSB_antiair_1945 = 1
+	}
+}
+
+set_popularities = {
+	communist = 6
+	paternalism = 94
+}
+
+set_politics = {
+	ruling_party = paternalism
+}
+
+# Econ
+set_variable = { TNO_economy_type = token:Econ_Type_Planned }
+set_variable = { TNO_economy_subtype = token:Econ_Subtype_Military_Directed }

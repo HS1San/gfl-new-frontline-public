@@ -1,0 +1,301 @@
+ideas = {
+	country = {
+		GAK_where_is_everyone = {
+			on_add = { log = "[GetDateText]: [Root.GetName]: add idea GAK_where_is_everyone" }
+			name = GAK_where_is_everyone1
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			picture = GAK_where_is_everyone1
+			modifier = {
+				admin_efficiency_monthly_rate = -0.15
+				army_professionalism_monthly_rate = -0.15
+				planning_speed = -0.30
+			}
+		}
+		GAK_a_sputtering_engine = {
+			on_add = { log = "[GetDateText]: [Root.GetName]: add idea GAK_a_sputtering_engine" }
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			picture = GAK_where_is_everyone2
+			modifier = {
+				admin_efficiency_monthly_rate = -0.10
+				army_professionalism_monthly_rate = -0.10
+				planning_speed = -0.20
+			}
+		}
+		GAK_nearly_whole = {
+			on_add = { log = "[GetDateText]: [Root.GetName]: add idea GAK_nearly_whole" }
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			picture = GAK_where_is_everyone2
+			modifier = {
+				admin_efficiency_monthly_rate = -0.05
+				army_professionalism_monthly_rate = -0.05
+				planning_speed = -0.1
+			}
+		}
+		GAK_a_new_family = {
+			on_add = { log = "[GetDateText]: [Root.GetName]: add idea GAK_a_new_family" }
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			picture = GAK_where_is_everyone3
+			modifier = {
+				admin_efficiency_monthly_rate = 0.05
+				army_professionalism_monthly_rate = 0.05
+			}
+		}
+		GAK_nothing_to_spare = {
+			on_add = { log = "[GetDateText]: [Root.GetName]: add idea GAK_nothing_to_spare" }
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			picture = GAK_nothing_to_spare_T1
+			modifier = {
+				army_morale_factor = -0.15
+				consumer_goods_use_modifier = 0.20
+				out_of_supply_factor = 0.25
+			}
+		}
+		GAK_where_is_IOP = {
+			on_add = { log = "[GetDateText]: [Root.GetName]: add idea GAK_where_is_IOP" }
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			picture = GAK_where_is_IOP
+			modifier = {
+				research_facilities_monthly_rate = -0.15
+				research_speed_factor = -0.20
+			}
+		}
+		GAK_a_foggy_future = {
+			on_add = { log = "[GetDateText]: [Root.GetName]: add idea GAK_a_foggy_future" }
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			picture = GAK_a_foggy_future
+			modifier = {
+				political_power_gain = 0.15
+				stability_factor = -0.10
+			}
+		}
+		GAK_war_of_lighting = {
+			on_add = { log = "[GetDateText]: [Root.GetName]: add idea GAK_war_of_lighting" }
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			picture = FGB_volunteer_army
+			modifier = {
+				army_speed_factor = 0.10
+				org_loss_when_moving = -0.10
+				supply_consumption_factor = -0.2
+			}
+		}
+		GAK_just_enough = {
+			on_add = { log = "[GetDateText]: [Root.GetName]: add idea GAK_just_enough" }
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			picture = GAK_nothing_to_spare_T2
+			modifier = {
+				army_morale_factor = -0.05
+				consumer_goods_use_modifier = 0.10
+				out_of_supply_factor = 0.10
+			}
+		}
+		GAK_refurbished_logistics = {
+			on_add = { log = "[GetDateText]: [Root.GetName]: add idea GAK_refurbished_logistics" }
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			picture = GAK_nothing_to_spare_T3
+			modifier = {
+				army_morale_factor = 0.05
+				out_of_supply_factor = -0.10
+			}
+		}
+
+		GAK_IOP_reintegrated = {
+			on_add = { log = "[GetDateText]: [Root.GetName]: add idea GAK_IOP_reintegrated" }
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			picture = GAK_IOP_reintegrated
+			modifier = {
+				research_speed_factor = 0.05
+				gdp_growth_modifier = 0.5
+			}
+		}
+		GAK_IOP_reintegrated_2 = {
+			on_add = { log = "[GetDateText]: [Root.GetName]: add idea GAK_IOP_reintegrated_2" }
+			name = GAK_IOP_reintegrated
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			picture = GAK_IOP_reintegrated
+			modifier = {
+				research_speed_factor = 0.15
+				GAK_iop_research_speed_factor = 0.15
+				gdp_growth_modifier = 1
+			}
+		}
+		GAK_dope_and_beer = {
+			on_add = { log = "[GetDateText]: [Root.GetName]: add idea GAK_dope_and_beer" }
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			research_bonus = {
+				infantry_weapons = 0.1
+				support_tech = 0.1
+			}
+			picture = GAK_dope_and_beer
+			modifier = {
+				base_fuel_gain = 250
+				army_cost_modifier = -0.3
+			}
+		}
+		GAK_lyons_roar = {
+			on_add = { log = "[GetDateText]: [Root.GetName]: add idea GAK_lyons_roar" }
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			picture = GAK_where_is_everyone
+			modifier = {
+				political_power_gain = 0.25
+				stability_factor = 0.10
+			}
+		}
+		GAK_merc_with_a_state = {
+			on_add = { log = "[GetDateText]: [Root.GetName]: add idea GAK_merc_with_a_state" }
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			picture = GAK_where_is_everyone
+			modifier = {
+				political_power_gain = 0.25
+				stability_factor = 0.10
+			}
+		}
+		GAK_AR_Team_Sabotage = {
+			on_add = { log = "[GetDateText]: [Root.GetName]: add idea GAK_AR_Team_sabotage" }
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			picture = GAK_where_is_everyone
+			modifier = {
+				army_attack_factor = -0.25
+			}
+		}
+		GAK_404_Sabotage = {
+			on_add = { log = "[GetDateText]: [Root.GetName]: add idea GAK_404_Sabotage" }
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			picture = GAK_where_is_everyone
+			modifier = {
+				army_org_factor = -0.15
+				breakthrough_factor = -0.15
+			}
+		}
+		GAK_DEFY_Boost = {
+			on_add = { log = "[GetDateText]: [Root.GetName]: add idea GAK_DEFY_Boost" }
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			picture = GAK_where_is_everyone
+			modifier = {
+				army_attack_factor = 0.15
+				breakthrough_factor = 0.30
+			}
+		}
+		GAK_gifts_from_the_sky = {
+			on_add = { log = "[GetDateText]: [Root.GetName]: add idea GAK_gifts_from_the_sky" }
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			picture = GAK_gifts_from_the_sky
+			modifier = {
+				research_speed_factor = 0.20
+			}
+		}
+	}
+}

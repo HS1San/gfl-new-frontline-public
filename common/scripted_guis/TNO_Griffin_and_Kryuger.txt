@@ -1,0 +1,324 @@
+scripted_gui = {
+	GAK_war_for_the_company = {
+		context_type = decision_category
+		window_name = "GAK_war_for_the_company_container"
+		dirty = GAK_war_for_the_company_dirty
+
+		visible = {
+			always = yes
+		}
+
+		properties = {
+			GAK_war_for_the_company_bar = {
+				frame = GAK_war_for_the_company_lyons_influence
+			}
+			GAK_war_for_the_company_bar_tick = {
+				x = GAK_war_for_the_company_bar_x
+				y = 263
+			}
+		}
+	}
+
+	GAK_iop_manufacturing = {
+		context_type = decision_category
+		window_name = "GAK_iop_manufacturing_container"
+		dirty = GAK_iop_manufacturing_dirty
+
+		visible = {
+			always = yes
+		}
+
+		dynamic_lists = {
+			GAK_iop_manufacturing_production_product_grid = {
+				array = GAK_iop_manufacturing_production_product_array
+				index = GAK_iop_manufacturing_production_product_index
+				change_scope = no
+				entry_container = GAK_iop_manufacturing_production_product_entry
+			}
+		}
+
+		effects = {
+			GAK_iop_manufacturing_research_select_button_click = {
+				if = {
+					limit = {
+						check_variable = { GAK_iop_manufacturing_research_show > 0 }
+					}
+					clear_variable = GAK_iop_manufacturing_research_show
+				}
+				else = {
+					set_variable = { GAK_iop_manufacturing_research_show = 1 }
+				}
+				add_to_variable = { GAK_iop_manufacturing_research_dirty = 1 }
+			}
+			GAK_iop_manufacturing_production_product_button_click = {
+				if = {
+					limit = {
+						check_variable = { v:GAK_iop_manufacturing_production_product_frame = 1 }
+					}
+					clear_variable = GAK_iop_manufacturing_production_purchase_cost
+					clear_variable = GAK_iop_manufacturing_production_purchase_amount
+
+					for_each_loop = {
+						array = GAK_iop_manufacturing_production_product_array
+						value = v1
+
+						set_variable = { v1:GAK_iop_manufacturing_production_product_frame = 1 }
+					}
+
+					set_variable = { v:GAK_iop_manufacturing_production_product_frame = 2 }
+					set_variable = { GAK_iop_manufacturing_production_product_selected = v }
+
+					GAK_iop_manufacturing_reload = yes
+				}
+			}
+			GAK_iop_manufacturing_production_purchase_subtract_button_click = {
+				if = {
+					limit = {
+						check_variable = { GAK_iop_manufacturing_production_purchase_amount > 0 }
+					}
+					subtract_from_variable = { GAK_iop_manufacturing_production_purchase_amount = 10 }
+					clamp_variable = { var = GAK_iop_manufacturing_production_purchase_amount min = 0 }
+
+					set_variable = { GAK_iop_manufacturing_production_purchase_cost = GAK_iop_manufacturing_production_purchase_amount }
+
+					divide_variable = { GAK_iop_manufacturing_production_purchase_cost = 10 }
+					multiply_variable = { GAK_iop_manufacturing_production_purchase_cost = GAK_iop_manufacturing_production_product_selected:GAK_iop_manufacturing_production_product_purchase_cost_factor }
+
+					GAK_iop_manufacturing_reload = yes
+				}
+			}
+			GAK_iop_manufacturing_production_purchase_subtract_button_control_click = {
+				if = {
+					limit = {
+						check_variable = { GAK_iop_manufacturing_production_purchase_amount > 0 }
+					}
+					subtract_from_variable = { GAK_iop_manufacturing_production_purchase_amount = 50 }
+					clamp_variable = { var = GAK_iop_manufacturing_production_purchase_amount min = 0 }
+
+					set_variable = { GAK_iop_manufacturing_production_purchase_cost = GAK_iop_manufacturing_production_purchase_amount }
+
+					divide_variable = { GAK_iop_manufacturing_production_purchase_cost = 10 }
+					multiply_variable = { GAK_iop_manufacturing_production_purchase_cost = GAK_iop_manufacturing_production_product_selected:GAK_iop_manufacturing_production_product_purchase_cost_factor }
+
+					GAK_iop_manufacturing_reload = yes
+				}
+			}
+			GAK_iop_manufacturing_production_purchase_subtract_button_shift_click = {
+				if = {
+					limit = {
+						check_variable = { GAK_iop_manufacturing_production_purchase_amount > 0 }
+					}
+					subtract_from_variable = { GAK_iop_manufacturing_production_purchase_amount = 100 }
+					clamp_variable = { var = GAK_iop_manufacturing_production_purchase_amount min = 0 }
+
+					set_variable = { GAK_iop_manufacturing_production_purchase_cost = GAK_iop_manufacturing_production_purchase_amount }
+
+					divide_variable = { GAK_iop_manufacturing_production_purchase_cost = 10 }
+					multiply_variable = { GAK_iop_manufacturing_production_purchase_cost = GAK_iop_manufacturing_production_product_selected:GAK_iop_manufacturing_production_product_purchase_cost_factor }
+
+					GAK_iop_manufacturing_reload = yes
+				}
+			}
+			GAK_iop_manufacturing_production_purchase_add_button_click = {
+				if = {
+					limit = {
+						OR = {
+							check_variable = { GAK_iop_manufacturing_production_purchase_amount < GAK_iop_manufacturing_production_product_selected:GAK_iop_manufacturing_production_product_count }
+							check_variable = { GAK_iop_manufacturing_production_purchase_amount = GAK_iop_manufacturing_production_product_selected:GAK_iop_manufacturing_production_product_count }
+						}
+					}
+					add_to_variable = { GAK_iop_manufacturing_production_purchase_amount = 10 }
+					clamp_variable = { var = GAK_iop_manufacturing_production_purchase_amount max = GAK_iop_manufacturing_production_product_selected:GAK_iop_manufacturing_production_product_count }
+
+					set_variable = { GAK_iop_manufacturing_production_purchase_cost = GAK_iop_manufacturing_production_purchase_amount }
+
+					divide_variable = { GAK_iop_manufacturing_production_purchase_cost = 10 }
+					multiply_variable = { GAK_iop_manufacturing_production_purchase_cost = GAK_iop_manufacturing_production_product_selected:GAK_iop_manufacturing_production_product_purchase_cost_factor }
+
+					GAK_iop_manufacturing_reload = yes
+				}
+			}
+			GAK_iop_manufacturing_production_purchase_add_button_control_click = {
+				if = {
+					limit = {
+						OR = {
+							check_variable = { GAK_iop_manufacturing_production_purchase_amount < GAK_iop_manufacturing_production_product_selected:GAK_iop_manufacturing_production_product_count }
+							check_variable = { GAK_iop_manufacturing_production_purchase_amount = GAK_iop_manufacturing_production_product_selected:GAK_iop_manufacturing_production_product_count }
+						}
+					}
+					add_to_variable = { GAK_iop_manufacturing_production_purchase_amount = 50 }
+					clamp_variable = { var = GAK_iop_manufacturing_production_purchase_amount max = GAK_iop_manufacturing_production_product_selected:GAK_iop_manufacturing_production_product_count }
+
+					set_variable = { GAK_iop_manufacturing_production_purchase_cost = GAK_iop_manufacturing_production_purchase_amount }
+
+					divide_variable = { GAK_iop_manufacturing_production_purchase_cost = 10 }
+					multiply_variable = { GAK_iop_manufacturing_production_purchase_cost = GAK_iop_manufacturing_production_product_selected:GAK_iop_manufacturing_production_product_purchase_cost_factor }
+
+					GAK_iop_manufacturing_reload = yes
+				}
+			}
+			GAK_iop_manufacturing_production_purchase_add_button_shift_click = {
+				if = {
+					limit = {
+						OR = {
+							check_variable = { GAK_iop_manufacturing_production_purchase_amount < GAK_iop_manufacturing_production_product_selected:GAK_iop_manufacturing_production_product_count }
+							check_variable = { GAK_iop_manufacturing_production_purchase_amount = GAK_iop_manufacturing_production_product_selected:GAK_iop_manufacturing_production_product_count }
+						}
+					}
+					add_to_variable = { GAK_iop_manufacturing_production_purchase_amount = 100 }
+					clamp_variable = { var = GAK_iop_manufacturing_production_purchase_amount max = GAK_iop_manufacturing_production_product_selected:GAK_iop_manufacturing_production_product_count }
+
+					set_variable = { GAK_iop_manufacturing_production_purchase_cost = GAK_iop_manufacturing_production_purchase_amount }
+
+					divide_variable = { GAK_iop_manufacturing_production_purchase_cost = 10 }
+					multiply_variable = { GAK_iop_manufacturing_production_purchase_cost = GAK_iop_manufacturing_production_product_selected:GAK_iop_manufacturing_production_product_purchase_cost_factor }
+
+					GAK_iop_manufacturing_reload = yes
+				}
+			}
+			GAK_iop_manufacturing_production_purchase_button_click = {
+				if = {
+					limit = {
+						check_variable = { GAK_iop_manufacturing_production_purchase_amount > 0 }
+					}
+
+					if = {
+						limit = {
+							check_variable = { GAK_iop_manufacturing_production_product_selected = 1 }
+						}
+						set_temp_variable = { temp_econ_spending_amount = GAK_iop_manufacturing_production_purchase_cost }
+						econ_spend_money_once_effect_raw_money = yes
+						add_equipment_to_stockpile = { type = tactical_doll_equipment_1 amount = GAK_iop_manufacturing_production_purchase_amount }
+						subtract_from_variable = { 1.GAK_iop_manufacturing_production_product_count = GAK_iop_manufacturing_production_purchase_amount }
+					}
+					else_if = {
+						limit = {
+							check_variable = { GAK_iop_manufacturing_production_product_selected = 2 }
+						}
+						set_temp_variable = { temp_econ_spending_amount = GAK_iop_manufacturing_production_purchase_cost }
+						econ_spend_money_once_effect_raw_money = yes
+						add_equipment_to_stockpile = { type = tactical_doll_equipment_2 amount = GAK_iop_manufacturing_production_purchase_amount }
+						subtract_from_variable = { 2.GAK_iop_manufacturing_production_product_count = GAK_iop_manufacturing_production_purchase_amount }
+					}
+					else_if = {
+						limit = {
+							check_variable = { GAK_iop_manufacturing_production_product_selected = 3 }
+						}
+						set_temp_variable = { temp_econ_spending_amount = GAK_iop_manufacturing_production_purchase_cost }
+						econ_spend_money_once_effect_raw_money = yes
+						add_equipment_to_stockpile = { type = tactical_doll_equipment_3 amount = GAK_iop_manufacturing_production_purchase_amount }
+						subtract_from_variable = { 3.GAK_iop_manufacturing_production_product_count = GAK_iop_manufacturing_production_purchase_amount }
+					}
+					else_if = {
+						limit = {
+							check_variable = { GAK_iop_manufacturing_production_product_selected = 17 }
+						}
+						set_temp_variable = { temp_econ_spending_amount = GAK_iop_manufacturing_production_purchase_cost }
+						econ_spend_money_once_effect_raw_money = yes
+						add_equipment_to_stockpile = { type = heavy_ordnance_corps_equipment_1 amount = GAK_iop_manufacturing_production_purchase_amount }
+						subtract_from_variable = { 17.GAK_iop_manufacturing_production_product_count = GAK_iop_manufacturing_production_purchase_amount }
+					}
+
+					clear_variable = GAK_iop_manufacturing_production_purchase_cost
+					clear_variable = GAK_iop_manufacturing_production_purchase_amount
+
+					GAK_iop_manufacturing_reload = yes
+				}
+			}
+		}
+
+		triggers = {
+			GAK_iop_manufacturing_technology_visible = {
+				check_variable = { GAK_iop_manufacturing_tech_selected > 0 }
+			}
+			GAK_iop_manufacturing_technology_eta_visible = {
+				check_variable = { GAK_iop_manufacturing_tech_selected > 0 }
+			}
+			GAK_iop_manufacturing_research_progressbar_visible = {
+				check_variable = { GAK_iop_manufacturing_tech_selected > 0 }
+			}
+		}
+
+		properties = {
+			GAK_iop_manufacturing_technology = {
+				image = "GFX_GAK_iop_manufacturing_tech_[?GAK_iop_manufacturing_tech_selected]"
+			}
+			GAK_iop_manufacturing_research_progressbar = {
+				frame = GAK_iop_manufacturing_tech_selected:GAK_iop_manufacturing_tech_progress
+			}
+			GAK_iop_manufacturing_production_product_bg = {
+				frame = v:GAK_iop_manufacturing_production_product_frame
+			}
+			GAK_iop_manufacturing_production_product_button = {
+				image = "GFX_GAK_iop_manufacturing_production_product_logo_[?v]"
+			}
+		}
+	}
+
+	GAK_iop_manufacturing_research = {
+		window_name = "GAK_iop_manufacturing_research_container"
+		dirty = GAK_iop_manufacturing_research_dirty
+
+		visible = {
+			check_variable = { GAK_iop_manufacturing_research_show > 0 }
+		}
+
+		dynamic_lists = {
+			GAK_iop_manufacturing_tech_research_grid = {
+				array = GAK_iop_manufacturing_tech_research_array
+				index = GAK_iop_manufacturing_tech_research_index
+				change_scope = no
+				entry_container = GAK_iop_manufacturing_tech_research_entry
+			}
+		}
+
+		effects = {
+			GAK_iop_manufacturing_tech_research_button_click = {
+				if = {
+					limit = {
+						check_variable = { v:GAK_iop_manufacturing_tech_status = 2 }
+					}
+					set_temp_variable = { temp_tech = v }
+					GAK_iop_manufacturing_tech_research_select = yes
+					GAK_iop_manufacturing_reload = yes
+				}
+			}
+			GAK_iop_manufacturing_research_close_button_click = {
+				clear_variable = GAK_iop_manufacturing_research_show
+				GAK_iop_manufacturing_reload = yes
+			}
+		}
+
+		properties = {
+			GAK_iop_manufacturing_tech_research_bg = {
+				image = "[GetGAKIOPManufacturingTechResearchBackground]"
+			}
+			GAK_iop_manufacturing_tech_research_button = {
+				image = "GFX_GAK_iop_manufacturing_tech_[?v]"
+			}
+		}
+	}
+
+	GAK_iop_manufacturing_research_completed = {
+		context_type = player_context
+		parent_window_token = top_bar
+		window_name = "GAK_iop_manufacturing_research_completed_container"
+
+		visible = {
+			has_country_flag = GAK_iop_manufacturing_research_completed_flag
+		}
+
+		effects = {
+			GAK_iop_manufacturing_research_completed_close_button_click = {
+				clr_country_flag = GAK_iop_manufacturing_research_completed_flag
+				clear_variable = GAK_iop_manufacturing_research_completed_tech
+			}
+		}
+
+		properties = {
+			GAK_iop_manufacturing_research_completed_icon = {
+				image = "GFX_GAK_iop_manufacturing_tech_[?GAK_iop_manufacturing_research_completed_tech]"
+			}
+		}
+	}
+}

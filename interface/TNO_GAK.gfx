@@ -1,0 +1,154 @@
+spriteTypes = {
+	# Decisions
+	spriteType = {
+		name = "GFX_decision_category_iop"
+		textureFile = "gfx/interface/decisions/decision_category_iop.png"
+	}
+
+	# Scripted GUIs
+	spriteType = {
+		name = "GFX_GAK_war_for_the_company_griffin"
+		textureFile = "gfx/interface/scripted_guis/GAK/griffin.png"
+	}
+	spriteType = {
+		name = "GFX_GAK_war_for_the_company_kryuger"
+		textureFile = "gfx/interface/scripted_guis/GAK/kryuger.png"
+	}
+	progressbartype = {
+		name = "GFX_GAK_war_for_the_company_bar"
+		textureFile1 = "gfx/interface/scripted_guis/GAK/griffin_bar.png"
+		textureFile2 = "gfx/interface/scripted_guis/GAK/kryuger_bar.png"
+		size = { x = 448 y = 27 }
+		effectFile = "gfx/FX/progress.lua"
+	}
+
+	spriteType = {
+		name = "GFX_GAK_iop_manufacturing_iop_logo"
+		textureFile = "gfx/interface/scripted_guis/GAK/iop_logo.png"
+	}
+	spriteType = {
+		name = "GFX_GAK_iop_manufacturing_production_product_box"
+		textureFile = "gfx/interface/scripted_guis/GAK/production_box.png"
+		noOfFrames = 2
+	}
+	spriteType = {
+		name = "GFX_GAK_iop_manufacturing_production_product_logo_1"
+		textureFile = "gfx/interface/scripted_guis/GAK/first_gen_logo.png"
+	}
+	spriteType = {
+		name = "GFX_GAK_iop_manufacturing_production_product_logo_2"
+		textureFile = "gfx/interface/scripted_guis/GAK/second_gen_logo.png"
+	}
+	spriteType = {
+		name = "GFX_GAK_iop_manufacturing_production_product_logo_3"
+		textureFile = "gfx/interface/scripted_guis/GAK/third_gen_logo.png"
+	}
+	spriteType = {
+		name = "GFX_GAK_iop_manufacturing_production_product_logo_17"
+		textureFile = "gfx/interface/scripted_guis/GAK/hoc_logo.png"
+	}
+	spriteType = {
+		name = "GFX_GAK_iop_manufacturing_tech_1"
+		textureFile = "gfx/interface/scripted_guis/GAK/tech_first_gen_frame.png"
+	}
+	spriteType = {
+		name = "GFX_GAK_iop_manufacturing_tech_2"
+		textureFile = "gfx/interface/scripted_guis/GAK/tech_second_gen_frame.png"
+	}
+	spriteType = {
+		name = "GFX_GAK_iop_manufacturing_tech_3"
+		textureFile = "gfx/interface/scripted_guis/GAK/tech_third_gen_frame.png"
+	}
+	spriteType = {
+		name = "GFX_GAK_iop_manufacturing_tech_4"
+		textureFile = "gfx/interface/scripted_guis/GAK/tech_third_gen_frame.png"
+	}
+	spriteType = {
+		name = "GFX_GAK_iop_manufacturing_tech_5"
+		textureFile = "gfx/interface/scripted_guis/GAK/tech_third_gen_frame.png"
+	}
+	spriteType = {
+		name = "GFX_GAK_iop_manufacturing_tech_6"
+		textureFile = "gfx/interface/scripted_guis/GAK/tech_cold_weather_upgrades.png"
+	}
+	spriteType = {
+		name = "GFX_GAK_iop_manufacturing_tech_7"
+		textureFile = "gfx/interface/scripted_guis/GAK/tech_extreme_environment_upgrades.png"
+	}
+	spriteType = {
+		name = "GFX_GAK_iop_manufacturing_tech_8"
+		textureFile = "gfx/interface/scripted_guis/GAK/tech_desert_upgrades.png"
+	}
+	spriteType = {
+		name = "GFX_GAK_iop_manufacturing_tech_9"
+		textureFile = "gfx/interface/scripted_guis/GAK/tech_zener_link_extensions.png"
+	}
+	spriteType = {
+		name = "GFX_GAK_iop_manufacturing_tech_10"
+		textureFile = "gfx/interface/scripted_guis/GAK/tech_zener_net.png"
+	}
+	spriteType = {
+		name = "GFX_GAK_iop_manufacturing_tech_11"
+		textureFile = "gfx/interface/scripted_guis/GAK/tech_zener_web.png"
+	}
+	spriteType = {
+		name = "GFX_GAK_iop_manufacturing_tech_12"
+		textureFile = "gfx/interface/scripted_guis/GAK/tech_dummy_links.png"
+	}
+	spriteType = {
+		name = "GFX_GAK_iop_manufacturing_tech_13"
+		textureFile = "gfx/interface/scripted_guis/GAK/tech_smart_links.png"
+	}
+	spriteType = {
+		name = "GFX_GAK_iop_manufacturing_tech_14"
+		textureFile = "gfx/interface/scripted_guis/GAK/tech_weapon_imprints.png"
+	}
+	spriteType = {
+		name = "GFX_GAK_iop_manufacturing_tech_15"
+		textureFile = "gfx/interface/scripted_guis/GAK/tech_secondary_imprints.png"
+	}
+	spriteType = {
+		name = "GFX_GAK_iop_manufacturing_tech_16"
+		textureFile = "gfx/interface/scripted_guis/GAK/tech_heavy_weapon_imprints.png"
+	}
+	spriteType = {
+		name = "GFX_GAK_iop_manufacturing_tech_17"
+		textureFile = "gfx/interface/scripted_guis/GAK/tech_heavy_ordnance_corps.png"
+	}
+	spriteType = {
+		name = "GFX_GAK_iop_manufacturing_tech_18"
+		textureFile = "gfx/interface/scripted_guis/GAK/tech_independent_combat_protocols.png"
+	}
+	spriteType = {
+		name = "GFX_GAK_iop_manufacturing_tech_19"
+		textureFile = "gfx/interface/scripted_guis/GAK/tech_self_repair_kits.png"
+	}
+	spriteType = {
+		name = "GFX_GAK_iop_manufacturing_tech_20"
+		textureFile = "gfx/interface/scripted_guis/GAK/tech_doll_to_doll_imprints.png"
+	}
+	spriteType = {
+		name = "GFX_GAK_iop_manufacturing_tech_21"
+		textureFile = "gfx/interface/scripted_guis/GAK/tech_grey_box.png"
+	}
+	spriteType = {
+		name = "GFX_GAK_iop_manufacturing_tech_22"
+		textureFile = "gfx/interface/scripted_guis/GAK/tech_built_in_black_box.png"
+	}
+	spriteType = {
+		name = "GFX_GAK_iop_manufacturing_tech_23"
+		textureFile = "gfx/interface/scripted_guis/GAK/tech_zener_net_black_box.png"
+	}
+	spriteType = {
+		name = "GFX_GAK_iop_manufacturing_tech_24"
+		textureFile = "gfx/interface/scripted_guis/GAK/tech_hardened_internals.png"
+	}
+	spriteType = {
+		name = "GFX_GAK_iop_manufacturing_tech_25"
+		textureFile = "gfx/interface/scripted_guis/GAK/tech_subdermal_armor.png"
+	}
+	spriteType = {
+		name = "GFX_GAK_iop_manufacturing_tech_26"
+		textureFile = "gfx/interface/scripted_guis/GAK/tech_combat_synth_skin.png"
+	}
+}

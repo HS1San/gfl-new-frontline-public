@@ -1,0 +1,38 @@
+spriteTypes = {
+	progressbartype = {
+		name = "GFX_JFT_status_health_bar"
+		textureFile1 = "gfx/interface/scripted_guis/JFT/health_bar_full.png"
+		textureFile2 = "gfx/interface/scripted_guis/JFT/long_bar_empty.png"
+		size = { x = 291 y = 6 }
+		effectFile = "gfx/FX/progress.lua"
+	}
+	progressbartype = {
+		name = "GFX_JFT_status_affection_bar"
+		textureFile1 = "gfx/interface/scripted_guis/JFT/affection_bar_full.png"
+		textureFile2 = "gfx/interface/scripted_guis/JFT/long_bar_empty.png"
+		size = { x = 291 y = 6 }
+		effectFile = "gfx/FX/progress.lua"
+	}
+	progressbartype = {
+		name = "GFX_JFT_status_ammo_bar"
+		textureFile1 = "gfx/interface/scripted_guis/JFT/ammo_bar_full.png"
+		textureFile2 = "gfx/interface/scripted_guis/JFT/short_bar_empty.png"
+		size = { x = 142 y = 6 }
+		effectFile = "gfx/FX/progress.lua"
+	}
+	progressbartype = {
+		name = "GFX_JFT_status_special_bar"
+		textureFile1 = "gfx/interface/scripted_guis/JFT/special_bar_full.png"
+		textureFile2 = "gfx/interface/scripted_guis/JFT/short_bar_empty.png"
+		size = { x = 142 y = 6 }
+		effectFile = "gfx/FX/progress.lua"
+	}
+	spriteType = {
+		name = "GFX_JFT_status_frame"
+		textureFile = "gfx/interface/scripted_guis/JFT/frame.png"
+	}
+	spriteType = {
+		name = "GFX_Portrait_JFT_Jefuty"
+		textureFile = "gfx/leaders/JFT/Portrait_JFT_Jefuty.png"
+	}
+}

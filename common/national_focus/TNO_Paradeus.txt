@@ -1,0 +1,2083 @@
+﻿
+# do not attempt to play this - maho
+
+focus_tree = {
+	id = PRD_focus
+	country = {
+		factor = 0
+		modifier = {
+			add = 10
+			tag = PRD
+		}
+	}
+	default = no
+
+	#initial_show_position = { focus = PRD_unplanned_arrival }
+
+	#shared_focus = PRD_unplanned_arrival
+
+	#shared_focus = PRD_our_ascendancy
+
+	#shared_focus = JFT_a_new_dawn
+}
+
+shared_focus = {
+	id = PRD_unplanned_arrival
+	icon = GFX_PRD_No_Dissidents
+	allow_branch = {
+		has_country_flag = PRD_pre_regional_tree
+	}
+	cost = 3
+	x = 14
+	y = 0
+	completion_reward = {
+		log = "[GetDateText]: [Root.GetName]: Focus PRD_unplanned_arrival"
+		custom_effect_tooltip = PRD_placeholder_tt
+	}
+}
+
+shared_focus = {
+	id = PRD_safety_for_the_flock
+	icon = GFX_PRD_No_Dissidents
+	allow_branch = {
+		has_country_flag = PRD_pre_regional_tree
+	}
+	cost = 3
+	x = 0
+	y = 1
+	completion_reward = {
+		log = "[GetDateText]: [Root.GetName]: Focus PRD_safety_for_the_flock"
+		add_stability = 0.05
+	}
+	relative_position_id = PRD_unplanned_arrival
+	prerequisite = { focus = PRD_unplanned_arrival }
+}
+
+shared_focus = {
+	id = PRD_fathers_safety
+	icon = GFX_PRD_No_Dissidents
+	allow_branch = {
+		has_country_flag = PRD_pre_regional_tree
+	}
+	cost = 3
+	x = 0
+	y = 1
+	completion_reward = {
+		log = "[GetDateText]: [Root.GetName]: Focus PRD_fathers_safety"
+		add_political_power = 75
+	}
+	relative_position_id = PRD_safety_for_the_flock
+	prerequisite = { focus = PRD_safety_for_the_flock }
+}
+
+shared_focus = {
+	id = PRD_dealing_with_the_bombings
+	icon = GFX_PRD_Bombings
+	cost = 3
+	x = -9
+	y = 1
+	completion_reward = {
+		log = "[GetDateText]: [Root.GetName]: Focus PRD_dealing_with_the_bombings"
+		set_temp_variable = { temp_econ_spending_amount = 0.005 }
+		econ_spend_money_once_effect_raw_money = yes
+		hidden_effect = {
+			country_event = { id = paradeus_pre_regional.1 hours = 12 }
+		}
+	}
+	relative_position_id = PRD_fathers_safety
+	prerequisite = { focus = PRD_fathers_safety }
+}
+
+shared_focus = {
+	id = PRD_building_underground_facilities
+	icon = GFX_PRD_Underground
+	cost = 3
+	x = -2
+	y = 1
+	completion_reward = {
+		log = "[GetDateText]: [Root.GetName]: Focus PRD_building_underground_facilities"
+		add_ideas = PRD_underground_facilities_1
+	}
+	relative_position_id = PRD_dealing_with_the_bombings
+	prerequisite = { focus = PRD_dealing_with_the_bombings }
+}
+
+shared_focus = {
+	id = PRD_underground_laboratories
+	icon = GFX_PRD_Laboratory
+	cost = 3
+	x = -1
+	y = 1
+	completion_reward = {
+		log = "[GetDateText]: [Root.GetName]: Focus PRD_underground_laboratories"
+		TNO_improve_research_facilities_med = yes
+	}
+	relative_position_id = PRD_building_underground_facilities
+	prerequisite = { focus = PRD_building_underground_facilities }
+}
+
+shared_focus = {
+	id = PRD_underground_industry
+	icon = GFX_PRD_Expand_MilIndus_Complex
+	cost = 3
+	x = 1
+	y = 1
+	completion_reward = {
+		log = "[GetDateText]: [Root.GetName]: Focus PRD_underground_industry"
+		set_temp_variable = { temp_econ_GDP_boost_percentage = 0.10 }
+		econ_GDP_boost_once_percentage = yes
+		TNO_improve_industrial_equipment_med = yes
+	}
+	relative_position_id = PRD_building_underground_facilities
+	prerequisite = { focus = PRD_building_underground_facilities }
+}
+
+shared_focus = {
+	id = PRD_new_power_sources
+	icon = GFX_PRD_Electricity
+	cost = 3
+	x = 0
+	y = 1
+	completion_reward = {
+		log = "[GetDateText]: [Root.GetName]: Focus PRD_new_power_sources"
+		random_owned_controlled_state = {
+			add_resource = { type = power amount = 5 }
+		}
+	}
+	relative_position_id = PRD_underground_laboratories
+	prerequisite = { focus = PRD_underground_laboratories }
+}
+
+shared_focus = {
+	id = PRD_more_living_quarters
+	icon = GFX_PRD_Living_Quarters
+	cost = 3
+	x = 0
+	y = 1
+	completion_reward = {
+		log = "[GetDateText]: [Root.GetName]: Focus PRD_more_living_quarters"
+		TNO_improve_army_professionalism_med = yes
+	}
+	relative_position_id = PRD_underground_industry
+	prerequisite = { focus = PRD_underground_industry }
+}
+
+shared_focus = {
+	id = PRD_underground_prepared_for_habitation
+	icon = GFX_PRD_Habitation
+	cost = 3
+	x = 1
+	y = 1
+	completion_reward = {
+		log = "[GetDateText]: [Root.GetName]: Focus PRD_underground_prepared_for_habitation"
+		swap_ideas = {
+			remove_idea = PRD_underground_facilities_1
+			add_idea = PRD_underground_facilities_2
+		}
+		TNO_improve_admin_efficiency_med = yes
+	}
+	relative_position_id = PRD_new_power_sources
+	prerequisite = { focus = PRD_new_power_sources }
+	prerequisite = { focus = PRD_more_living_quarters }
+}
+
+shared_focus = {
+	id = PRD_confusing_the_luftwaffe
+	icon = GFX_PRD_Confusing_The_Luftwaffe
+	cost = 3
+	x = 2
+	y = 1
+	completion_reward = {
+		log = "[GetDateText]: [Root.GetName]: Focus PRD_confusing_the_luftwaffe"
+		add_ideas = PRD_distracted_the_luftwaffe_1
+		army_experience = 15
+	}
+	relative_position_id = PRD_dealing_with_the_bombings
+	prerequisite = { focus = PRD_dealing_with_the_bombings }
+}
+
+shared_focus = {
+	id = PRD_building_fake_targets
+	icon = GFX_PRD_Fake_Targets
+	cost = 3
+	x = 0
+	y = 1
+	completion_reward = {
+		log = "[GetDateText]: [Root.GetName]: Focus PRD_building_fake_targets"
+		swap_ideas = {
+			remove_idea = PRD_distracted_the_luftwaffe_1
+			add_idea = PRD_distracted_the_luftwaffe_2
+		}
+	}
+	relative_position_id = PRD_confusing_the_luftwaffe
+	prerequisite = { focus = PRD_confusing_the_luftwaffe }
+}
+
+shared_focus = {
+	id = PRD_sending_the_isomers_to_those_fake_targets
+	icon = GFX_PRD_Isomer
+	cost = 3
+	x = 0
+	y = 1
+	completion_reward = {
+		log = "[GetDateText]: [Root.GetName]: Focus PRD_sending_the_isomers_to_those_fake_targets"
+		add_manpower = -250
+		swap_ideas = {
+			remove_idea = PRD_distracted_the_luftwaffe_2
+			add_idea = PRD_distracted_the_luftwaffe_3
+		}
+	}
+	relative_position_id = PRD_building_fake_targets
+	prerequisite = { focus = PRD_building_fake_targets }
+}
+
+shared_focus = {
+	id = PRD_main_sectors_are_safe
+	icon = GFX_PRD_Main_Sectors_Are_Safe
+	cost = 3
+	x = 0
+	y = 1
+	completion_reward = {
+		log = "[GetDateText]: [Root.GetName]: Focus PRD_main_sectors_are_safe"
+		add_stability = 0.10
+	}
+	relative_position_id = PRD_sending_the_isomers_to_those_fake_targets
+	prerequisite = { focus = PRD_sending_the_isomers_to_those_fake_targets }
+}
+
+shared_focus = {
+	id = PRD_we_are_safe
+	icon = GFX_PRD_Underground_2
+	cost = 3
+	x = 2
+	y = 1
+	completion_reward = {
+		log = "[GetDateText]: [Root.GetName]: Focus PRD_we_are_safe"
+		add_stability = 0.10
+		set_temp_variable = { gdp_growth_temp = 1 }
+		econ_gdp_growth_change = yes
+	}
+	relative_position_id = PRD_underground_prepared_for_habitation
+	prerequisite = { focus = PRD_underground_prepared_for_habitation }
+	prerequisite = { focus = PRD_main_sectors_are_safe }
+}
+
+shared_focus = {
+	id = PRD_the_situation_has_changed
+	icon = GFX_PRD_Situation_Change
+	cost = 3
+	x = 0
+	y = 1
+	available = {
+		has_completed_focus = PRD_the_bombings_have_ceased
+	}
+	completion_reward = {
+		log = "[GetDateText]: [Root.GetName]: Focus PRD_the_situation_has_changed"
+		add_political_power = 100
+	}
+	relative_position_id = PRD_we_are_safe
+	prerequisite = { focus = PRD_we_are_safe }
+}
+
+shared_focus = {
+	id = PRD_scout_the_outside
+	icon = GFX_PRD_Scouting
+	cost = 3
+	x = -1
+	y = 1
+	completion_reward = {
+		log = "[GetDateText]: [Root.GetName]: Focus PRD_scout_the_outside"
+		add_tech_bonus = {
+			bonus = 3
+			uses = 1
+			category = recon_tech
+		}
+	}
+	relative_position_id = PRD_the_situation_has_changed
+	prerequisite = { focus = PRD_the_situation_has_changed }
+}
+
+shared_focus = {
+	id = PRD_secure_relic_site_ural_01
+	icon = GFX_PRD_Urals
+	cost = 3
+	x = 1
+	y = 1
+	completion_reward = {
+		log = "[GetDateText]: [Root.GetName]: Focus PRD_secure_relic_site_ural_01"
+		add_tech_bonus = {
+			name = industrial_bonus
+			bonus = 1
+			uses = 2
+			category = excavation_tech
+		}
+		TNO_improve_research_facilities_low = yes
+		set_temp_variable = { temp_value = 2 }
+		PRD_relic_component_change = yes
+	}
+	relative_position_id = PRD_the_situation_has_changed
+	prerequisite = { focus = PRD_the_situation_has_changed }
+}
+
+shared_focus = {
+	id = PRD_testing_the_nkvd
+	icon = GFX_PRD_NKVD
+	cost = 3
+	x = 0
+	y = 1
+	available = {
+		NOT = { has_country_flag = russia_raid_succeeded }
+		NOT = { has_country_flag = russia_raid_failed }
+		has_war = no
+		VOR = { has_war = no }
+	}
+	bypass = {
+		VOR = { exists = no }
+	}
+	completion_reward = {
+		log = "[GetDateText]: [Root.GetName]: Focus PRD_testing_the_nkvd"
+		start_border_war = {
+			change_state_after_war = no
+			attacker = {
+				state = 581
+				num_provinces = 4
+				on_win = raiding.1
+				on_lose = raiding.3
+				on_cancel = raiding.2
+			}
+
+			defender = {
+				state = 863
+				num_provinces = 4
+				on_win = raiding.6
+				on_lose = raiding.4
+				on_cancel = raiding.5
+			}
+		}
+		set_border_war_data = {
+			attacker = 581
+			defender = 863
+			combat_width = 20
+		}
+	}
+	relative_position_id = PRD_scout_the_outside
+	prerequisite = { focus = PRD_scout_the_outside }
+}
+
+shared_focus = {
+	id = PRD_get_those_damn_bandits_out
+	icon = GFX_PRD_Yugra
+	cost = 3
+	x = 0
+	y = 1
+	available = {
+	}
+	completion_reward = {
+		log = "[GetDateText]: [Root.GetName]: Focus PRD_get_those_damn_bandits_out"
+		start_border_war = {
+			change_state_after_war = no
+			attacker = {
+				state = 756
+				num_provinces = 4
+				on_win = raiding.1
+				on_lose = raiding.3
+				on_cancel = raiding.2
+			}
+
+			defender = {
+				state = 845
+				num_provinces = 4
+				on_win = raiding.6
+				on_lose = raiding.4
+				on_cancel = raiding.5
+			}
+		}
+		set_border_war_data = {
+			attacker = 756
+			defender = 845
+			combat_width = 20
+		}
+	}
+	relative_position_id = PRD_secure_relic_site_ural_01
+	prerequisite = { focus = PRD_secure_relic_site_ural_01 }
+}
+
+shared_focus = {
+	id = PRD_the_urals_will_be_ours
+	icon = GFX_PRD_The_Urals
+	cost = 3
+	x = 1
+	y = 1
+	completion_reward = {
+		log = "[GetDateText]: [Root.GetName]: Focus PRD_the_urals_will_be_ours"
+		add_equipment_to_stockpile = { type = strelet_equipment amount = 200 }
+		add_war_support = 0.10
+	}
+	relative_position_id = PRD_testing_the_nkvd
+	prerequisite = { focus = PRD_testing_the_nkvd }
+	prerequisite = { focus = PRD_get_those_damn_bandits_out }
+}
+
+shared_focus = {
+	id = PRD_our_new_underground_hq
+	icon = GFX_PRD_New_Underground_Base
+	cost = 3
+	x = 0
+	y = 2
+	available = {
+		has_completed_focus = PRD_we_are_safe
+	}
+	completion_reward = {
+		log = "[GetDateText]: [Root.GetName]: Focus PRD_our_new_underground_hq"
+		TNO_improve_admin_efficiency_low = yes
+		TNO_improve_research_facilities_low = yes
+		TNO_improve_army_professionalism_low = yes
+	}
+	relative_position_id = PRD_fathers_safety
+	prerequisite = { focus = PRD_fathers_safety }
+}
+
+shared_focus = {
+	id = PRD_expand_the_facilities
+	icon = GFX_PRD_Expand_Industry
+	cost = 3
+	x = -2
+	y = 1
+	completion_reward = {
+		log = "[GetDateText]: [Root.GetName]: Focus PRD_expand_the_facilities"
+		set_temp_variable = { temp_econ_spending_amount = 0.005 }
+		econ_spend_money_once_effect_raw_money = yes
+		swap_ideas = {
+			remove_idea = PRD_underground_facilities_2
+			add_idea = PRD_underground_facilities_3
+		}
+	}
+	relative_position_id = PRD_our_new_underground_hq
+	prerequisite = { focus = PRD_our_new_underground_hq }
+}
+
+shared_focus = {
+	id = PRD_expand_production_capabilities
+	icon = GFX_PRD_Expand_Production
+	cost = 3
+	x = -1
+	y = 1
+	completion_reward = {
+		log = "[GetDateText]: [Root.GetName]: Focus PRD_expand_production_capabilities"
+		swap_ideas = {
+			remove_idea = PRD_underground_facilities_3
+			add_idea = PRD_underground_facilities_4
+		}
+	}
+	relative_position_id = PRD_expand_the_facilities
+	prerequisite = { focus = PRD_expand_the_facilities }
+}
+
+shared_focus = {
+	id = PRD_expand_our_military_industrial_complexes
+	icon = GFX_PRD_Expand_The_Facilities
+	cost = 3
+	x = 1
+	y = 1
+	completion_reward = {
+		log = "[GetDateText]: [Root.GetName]: Focus PRD_expand_our_military_industrial_complexes"
+		set_temp_variable = { temp_econ_GDP_boost_percentage = 0.10 }
+		econ_GDP_boost_once_percentage = yes
+	}
+	relative_position_id = PRD_expand_the_facilities
+	prerequisite = { focus = PRD_expand_the_facilities }
+}
+
+shared_focus = {
+	id = PRD_the_need_for_more_electricity
+	icon = GFX_PRD_Need_For_Electricity
+	cost = 3
+	x = 1
+	y = 1
+	completion_reward = {
+		log = "[GetDateText]: [Root.GetName]: Focus PRD_the_need_for_more_electricity"
+		set_country_flag = tno_can_research_nuclear_tech
+		set_technology = { nuclear_technology_1 = 1 }
+	}
+	relative_position_id = PRD_expand_production_capabilities
+	prerequisite = { focus = PRD_expand_production_capabilities }
+	prerequisite = { focus = PRD_expand_our_military_industrial_complexes }
+}
+
+shared_focus = {
+	id = PRD_temporary_nuclear_reactors
+	icon = GFX_PRD_Temporary_Nuclear_Reactors
+	cost = 3
+	x = -1
+	y = 1
+	completion_reward = {
+		log = "[GetDateText]: [Root.GetName]: Focus PRD_temporary_nuclear_reactors"
+		random_owned_controlled_state = {
+			add_extra_state_shared_building_slots = 1
+			add_building_construction = {
+				type = nuclear_reactor
+				level = 1
+				instant_build = yes
+			}
+		}
+	}
+	relative_position_id = PRD_the_need_for_more_electricity
+	prerequisite = { focus = PRD_the_need_for_more_electricity }
+}
+
+shared_focus = {
+	id = PRD_experimental_anti_collapse_reactors
+	icon = GFX_PRD_Experiment_Anti_Collapse
+	cost = 3
+	x = 1
+	y = 1
+	completion_reward = {
+		log = "[GetDateText]: [Root.GetName]: Focus PRD_experimental_anti_collapse_reactors"
+		set_temp_variable = { temp_econ_spending_amount = 0.005 }
+		econ_spend_money_once_effect_raw_money = yes
+		TNO_improve_research_facilities_med = yes
+	}
+	relative_position_id = PRD_the_need_for_more_electricity
+	prerequisite = { focus = PRD_the_need_for_more_electricity }
+}
+
+shared_focus = {
+	id = PRD_first_fully_functional_anti_collapse_reactor
+	icon = GFX_PRD_Anti_Collapse_Reactor
+	cost = 3
+	x = 1
+	y = 1
+	completion_reward = {
+		log = "[GetDateText]: [Root.GetName]: Focus PRD_first_fully_functional_anti_collapse_reactor"
+		modify_building_resources = {
+			building = nuclear_reactor
+			resource = power
+			amount = 8
+		}
+	}
+	relative_position_id = PRD_temporary_nuclear_reactors
+	prerequisite = { focus = PRD_temporary_nuclear_reactors }
+	prerequisite = { focus = PRD_experimental_anti_collapse_reactors }
+}
+
+shared_focus = {
+	id = PRD_needs_for_electricity_fulfilled
+	icon = GFX_PRD_Needs_Fulfilled
+	cost = 3
+	x = 0
+	y = 1
+	completion_reward = {
+		log = "[GetDateText]: [Root.GetName]: Focus PRD_needs_for_electricity_fulfilled"
+		set_temp_variable = { gdp_growth_temp = 1 }
+		econ_gdp_growth_change = yes
+	}
+	relative_position_id = PRD_first_fully_functional_anti_collapse_reactor
+	prerequisite = { focus = PRD_first_fully_functional_anti_collapse_reactor }
+}
+
+shared_focus = {
+	id = PRD_collapse_fluid_bombs
+	icon = GFX_PRD_CollapseBombs
+	cost = 3
+	x = 0
+	y = 1
+	completion_reward = {
+		log = "[GetDateText]: [Root.GetName]: Focus PRD_collapse_fluid_bombs"
+		swap_ideas = {
+			remove_idea = PRD_collapse_technology_research_1
+			add_idea = PRD_collapse_technology_research_2
+		}
+	}
+	relative_position_id = PRD_needs_for_electricity_fulfilled
+	prerequisite = { focus = PRD_needs_for_electricity_fulfilled }
+}
+
+shared_focus = {
+	id = PRD_the_pitiful_state_of_our_forces
+	icon = GFX_PRD_Pitiful_Army
+	cost = 3
+	x = 2
+	y = 1
+	completion_reward = {
+		log = "[GetDateText]: [Root.GetName]: Focus PRD_the_pitiful_state_of_our_forces"
+		army_funding_minimal_increase_low = yes
+		army_funding_maximal_increase_low = yes
+	}
+	relative_position_id = PRD_our_new_underground_hq
+	prerequisite = { focus = PRD_our_new_underground_hq }
+}
+
+shared_focus = {
+	id = PRD_we_need_more_nytos
+	icon = GFX_PRD_Nytos
+	cost = 3
+	x = -1
+	y = 1
+	completion_reward = {
+		log = "[GetDateText]: [Root.GetName]: Focus PRD_we_need_more_nytos"
+		set_temp_variable = { temp_econ_spending_amount = 0.005 }
+		econ_spend_money_once_effect_raw_money = yes
+		add_equipment_to_stockpile = { type = nyto_equipment amount = 25 }
+	}
+	relative_position_id = PRD_the_pitiful_state_of_our_forces
+	prerequisite = { focus = PRD_the_pitiful_state_of_our_forces }
+}
+
+shared_focus = {
+	id = PRD_our_other_forces
+	icon = GFX_PRD_Other_Forces
+	cost = 3
+	x = 1
+	y = 1
+	completion_reward = {
+		log = "[GetDateText]: [Root.GetName]: Focus PRD_our_other_forces"
+		TNO_improve_conscription_policy_effectiveness_low = yes
+		add_equipment_to_stockpile = { type = strelet_equipment amount = 100 }
+	}
+	relative_position_id = PRD_the_pitiful_state_of_our_forces
+	prerequisite = { focus = PRD_the_pitiful_state_of_our_forces }
+}
+
+shared_focus = {
+	id = PRD_new_nyto_cloning_facilities
+	icon = GFX_PRD_MoreNytos
+	cost = 3
+	x = 0
+	y = 1
+	completion_reward = {
+		log = "[GetDateText]: [Root.GetName]: Focus PRD_new_nyto_cloning_facilities"
+		random_owned_controlled_state = {
+			add_extra_state_shared_building_slots = 2
+			add_building_construction = {
+				type = barracks
+				level = 2
+				instant_build = yes
+			}
+		}
+		add_equipment_to_stockpile = { type = nyto_equipment amount = 25 }
+	}
+	relative_position_id = PRD_we_need_more_nytos
+	prerequisite = { focus = PRD_we_need_more_nytos }
+}
+
+shared_focus = {
+	id = PRD_recruit_from_the_desperate
+	icon = GFX_PRD_Recruit_Desperate
+	cost = 3
+	x = 0
+	y = 1
+	completion_reward = {
+		log = "[GetDateText]: [Root.GetName]: Focus PRD_recruit_from_the_desperate"
+		TNO_improve_conscription_policy_effectiveness_low = yes
+		hidden_effect = {
+			country_event = { id = paradeus_pre_regional.2 hours = 12 }
+		}
+		add_equipment_to_stockpile = { type = strelet_equipment amount = 100 }
+	}
+	relative_position_id = PRD_our_other_forces
+	prerequisite = { focus = PRD_our_other_forces }
+}
+
+shared_focus = {
+	id = PRD_train_the_new_nytlets
+	icon = GFX_PRD_Training_Nytlets
+	cost = 3
+	x = 0
+	y = 1
+	completion_reward = {
+		log = "[GetDateText]: [Root.GetName]: Focus PRD_train_the_new_nytlets"
+		tno_training_improve = yes
+		TNO_improve_training_policy_effectiveness_monthly_med = yes
+		add_equipment_to_stockpile = { type = nyto_equipment amount = 25 }
+	}
+	relative_position_id = PRD_new_nyto_cloning_facilities
+	prerequisite = { focus = PRD_new_nyto_cloning_facilities }
+}
+
+shared_focus = {
+	id = PRD_strelet_numbers_replenished
+	icon = GFX_PRD_Strelet_Replenished
+	cost = 3
+	x = 0
+	y = 1
+	completion_reward = {
+		log = "[GetDateText]: [Root.GetName]: Focus PRD_strelet_numbers_replenished"
+		tno_conscription_worsen = yes
+		add_equipment_to_stockpile = { type = strelet_equipment amount = 100 }
+	}
+	relative_position_id = PRD_recruit_from_the_desperate
+	prerequisite = { focus = PRD_recruit_from_the_desperate }
+}
+
+shared_focus = {
+	id = PRD_full_command_capacity_restored
+	icon = GFX_PRD_FullCommand
+	cost = 3
+	x = 1
+	y = 1
+	completion_reward = {
+		log = "[GetDateText]: [Root.GetName]: Focus PRD_full_command_capacity_restored"
+		TNO_improve_army_professionalism_med = yes
+		add_tech_bonus = {
+			bonus = 0.50
+			uses = 2
+			category = land_doctrine
+		}
+	}
+	relative_position_id = PRD_train_the_new_nytlets
+	prerequisite = { focus = PRD_train_the_new_nytlets }
+	prerequisite = { focus = PRD_strelet_numbers_replenished }
+}
+
+shared_focus = {
+	id = PRD_our_army_army_of_fear
+	icon = GFX_PRD_Our_Army
+	cost = 3
+	x = 0
+	y = 2
+	completion_reward = {
+		log = "[GetDateText]: [Root.GetName]: Focus PRD_our_army_army_of_fear"
+		TNO_improve_military_supervision_policy_effectiveness_high = yes
+		swap_ideas = {
+			remove_idea = PRD_delicate_military_situation
+			add_idea = PRD_army_of_fear
+		}
+	}
+	relative_position_id = PRD_full_command_capacity_restored
+	prerequisite = { focus = PRD_full_command_capacity_restored }
+}
+
+shared_focus = {
+	id = PRD_the_bombings_have_ceased
+	icon = GFX_PRD_StopBomb
+	cost = 3
+	x = 2
+	y = 1
+	available = {
+		NOT = { has_idea = SIB_terror_bombing }
+	}
+	completion_reward = {
+		log = "[GetDateText]: [Root.GetName]: Focus PRD_the_bombings_have_ceased"
+		add_political_power = 75
+		add_war_support = 0.10
+	}
+	relative_position_id = PRD_collapse_fluid_bombs
+	prerequisite = { focus = PRD_collapse_fluid_bombs }
+	prerequisite = { focus = PRD_our_army_army_of_fear }
+}
+
+shared_focus = {
+	id = PRD_taking_the_urals
+	icon = GFX_PRD_Taking_the_Urals
+	cost = 2
+	x = 9
+	y = 1
+	available = {
+		has_completed_focus = PRD_the_urals_will_be_ours
+	}
+	completion_reward = {
+		log = "[GetDateText]: [Root.GetName]: Focus PRD_taking_the_urals"
+		add_equipment_to_stockpile = { type = infantry_equipment amount = 750 }
+		add_equipment_to_stockpile = { type = anti_tank_equipment amount = 500 }
+		add_timed_idea = { idea = PRD_urals_offensive days = 150 }
+	}
+	relative_position_id = PRD_fathers_safety
+	prerequisite = { focus = PRD_fathers_safety }
+}
+
+shared_focus = {
+	id = PRD_march_on_vorkuta
+	icon = GFX_PRD_NKVD
+	cost = 2
+	x = -2
+	y = 1
+	available = {
+		has_war = no
+	}
+	bypass = {
+		VOR = { exists = no }
+	}
+	will_lead_to_war_with = VOR
+	completion_reward = {
+		log = "[GetDateText]: [Root.GetName]: Focus PRD_march_on_vorkuta"
+		declare_war_on = { target = VOR type = russian_reclamation }
+	}
+	relative_position_id = PRD_taking_the_urals
+	prerequisite = { focus = PRD_taking_the_urals }
+}
+
+shared_focus = {
+	id = PRD_clean_up_the_rest_of_the_bandits
+	icon = GFX_PRD_Yugra
+	cost = 2
+	x = 0
+	y = 1
+	available = {
+		has_war = no
+	}
+	bypass = {
+		YGR = { exists = no }
+	}
+	will_lead_to_war_with = YGR
+	completion_reward = {
+		log = "[GetDateText]: [Root.GetName]: Focus PRD_clean_up_the_rest_of_the_bandits"
+		declare_war_on = { target = YGR type = russian_reclamation }
+	}
+	relative_position_id = PRD_taking_the_urals
+	prerequisite = { focus = PRD_taking_the_urals }
+}
+
+shared_focus = {
+	id = PRD_their_final_flight
+	icon = GFX_PRD_Aviator_Thing
+	cost = 2
+	x = 2
+	y = 1
+	available = {
+		has_war = no
+	}
+	bypass = {
+		FAV = { exists = no }
+	}
+	will_lead_to_war_with = FAV
+	completion_reward = {
+		log = "[GetDateText]: [Root.GetName]: Focus PRD_their_final_flight"
+		declare_war_on = { target = FAV type = russian_reclamation }
+	}
+	relative_position_id = PRD_taking_the_urals
+	prerequisite = { focus = PRD_taking_the_urals }
+}
+
+shared_focus = {
+	id = PRD_the_northern_urals_under_control
+	icon = GFX_PRD_The_Northern_Urals_Under_Control
+	cost = 2
+	x = 2
+	y = 2
+	completion_reward = {
+		log = "[GetDateText]: [Root.GetName]: Focus PRD_the_northern_urals_under_control"
+		add_stability = 0.10
+		add_war_support = 0.10
+		RUS_integration_cost_days_decrease = yes
+	}
+	relative_position_id = PRD_march_on_vorkuta
+	prerequisite = { focus = PRD_march_on_vorkuta }
+	prerequisite = { focus = PRD_clean_up_the_rest_of_the_bandits }
+	prerequisite = { focus = PRD_their_final_flight }
+}
+
+shared_focus = {
+	id = PRD_take_down_the_gun_dealers
+	icon = GFX_PRD_Zlatoust
+	cost = 2
+	x = 0
+	y = 2
+	available = {
+		has_war = no
+	}
+	bypass = {
+		ZLT = { exists = no }
+	}
+	will_lead_to_war_with = ZLT
+	completion_reward = {
+		log = "[GetDateText]: [Root.GetName]: Focus PRD_take_down_the_gun_dealers"
+		declare_war_on = { target = ZLT type = russian_reclamation }
+	}
+	relative_position_id = PRD_the_northern_urals_under_control
+	prerequisite = { focus = PRD_the_northern_urals_under_control }
+}
+
+shared_focus = {
+	id = PRD_an_end_to_their_journey
+	icon = GFX_PRD_Sverdlovsk
+	cost = 2
+	x = -2
+	y = 1
+	available = {
+		has_war = no
+		is_neighbor_of = SVR
+	}
+	bypass = {
+		SVR = { exists = no }
+	}
+	will_lead_to_war_with = SVR
+	completion_reward = {
+		log = "[GetDateText]: [Root.GetName]: Focus PRD_an_end_to_their_journey"
+		declare_war_on = { target = SVR type = russian_reclamation }
+	}
+	relative_position_id = PRD_take_down_the_gun_dealers
+	prerequisite = { focus = PRD_take_down_the_gun_dealers }
+}
+
+shared_focus = {
+	id = PRD_ending_stalins_pupils
+	icon = GFX_PRD_Tyumen
+	cost = 2
+	x = 0
+	y = 1
+	available = {
+		has_war = no
+		is_neighbor_of = TYM
+	}
+	bypass = {
+		TYM = { exists = no }
+	}
+	will_lead_to_war_with = TYM
+	completion_reward = {
+		log = "[GetDateText]: [Root.GetName]: Focus PRD_ending_stalins_pupils"
+		declare_war_on = { target = TYM type = russian_reclamation }
+	}
+	relative_position_id = PRD_take_down_the_gun_dealers
+	prerequisite = { focus = PRD_take_down_the_gun_dealers }
+}
+
+shared_focus = {
+	id = PRD_the_ones_who_cant_let_go
+	icon = GFX_PRD_Omsk
+	cost = 2
+	x = 2
+	y = 1
+	available = {
+		has_war = no
+		is_neighbor_of = OMS
+	}
+	bypass = {
+		OMS = { exists = no }
+	}
+	will_lead_to_war_with = OMS
+	completion_reward = {
+		log = "[GetDateText]: [Root.GetName]: Focus PRD_the_ones_who_cant_let_go"
+		country_event = { id = paradeus_pre_regional.1 hours = 12 }
+	}
+	relative_position_id = PRD_take_down_the_gun_dealers
+	prerequisite = { focus = PRD_take_down_the_gun_dealers }
+}
+
+shared_focus = {
+	id = PRD_our_first_step_completed
+	icon = GFX_PRD_Scouting
+	cost = 2
+	x = 2
+	y = 3
+	available = {
+		NOT = { country_exists = OMS }
+		NOT = { country_exists = SVR }
+		NOT = { country_exists = TYM }
+	}
+	completion_reward = {
+		log = "[GetDateText]: [Root.GetName]: Focus PRD_our_first_step_completed"
+		RUS_integration_cost_days_decrease = yes
+	}
+	relative_position_id = PRD_an_end_to_their_journey
+	prerequisite = { focus = PRD_an_end_to_their_journey }
+	prerequisite = { focus = PRD_ending_stalins_pupils }
+	prerequisite = { focus = PRD_the_ones_who_cant_let_go }
+}
+
+shared_focus = {
+	id = PRD_to_our_future_and_father
+	icon = GFX_PRD_No_Dissidents
+	cost = 3
+	x = 0
+	y = 1
+	completion_reward = {
+		log = "[GetDateText]: [Root.GetName]: Focus PRD_to_our_future_and_father"
+		add_political_power = 100
+		custom_effect_tooltip = PRD_new_focus_tree_tt
+		hidden_effect = {
+			PRD_jefuty_insurgency_initial = yes
+			PRD_clear_focus_tree = yes
+			set_country_flag = PRD_regional_tree
+			mark_focus_tree_layout_dirty = yes
+		}
+	}
+	relative_position_id = PRD_the_bombings_have_ceased
+	prerequisite = { focus = PRD_the_urals_will_be_ours }
+	prerequisite = { focus = PRD_the_bombings_have_ceased }
+	prerequisite = { focus = PRD_our_first_step_completed }
+}
+
+shared_focus = {
+	id = PRD_our_ascendancy
+	icon = GFX_PRD_No_Dissidents
+	allow_branch = {
+		has_country_flag = PRD_regional_tree
+	}
+	cost = 5
+	x = 14
+	y = 0
+	completion_reward = {
+		log = "[GetDateText]: [Root.GetName]: Focus PRD_our_ascendancy"
+		add_political_power = 100
+	}
+}
+
+shared_focus = {
+	id = PRD_building_our_new_society
+	icon = GFX_PRD_BuildingOurNewSociety
+	cost = 5
+	x = 13
+	y = 1
+	completion_reward = {
+		log = "[GetDateText]: [Root.GetName]: Focus PRD_building_our_new_society"
+		TNO_improve_admin_efficiency_low = yes
+	}
+	relative_position_id = PRD_our_ascendancy
+	prerequisite = { focus = PRD_our_ascendancy }
+}
+
+shared_focus = {
+	id = PRD_our_inquisitors
+	icon = GFX_PRD_The_Inquisitors
+	cost = 5
+	x = -3
+	y = 1
+	completion_reward = {
+		log = "[GetDateText]: [Root.GetName]: Focus PRD_our_inquisitors"
+		set_temp_variable = { temp_faction = 1 }
+		set_temp_variable = { temp_value = 2 }
+		PRD_jefuty_insurgency_base_max_change = yes
+		RUS_decrease_administrative_strain = yes
+	}
+	relative_position_id = PRD_building_our_new_society
+	prerequisite = { focus = PRD_building_our_new_society }
+}
+
+shared_focus = {
+	id = PRD_father_watches
+	icon = GFX_PRD_The_Father_Watches
+	cost = 5
+	x = 0
+	y = 1
+	completion_reward = {
+		log = "[GetDateText]: [Root.GetName]: Focus PRD_father_watches"
+		add_political_power = 50
+		tno_security_improve = yes
+	}
+	relative_position_id = PRD_our_inquisitors
+	prerequisite = { focus = PRD_our_inquisitors }
+}
+
+shared_focus = {
+	id = PRD_brainwash_the_young_and_old
+	icon = GFX_PRD_Brainwash_Them
+	cost = 5
+	x = 0
+	y = 1
+	completion_reward = {
+		log = "[GetDateText]: [Root.GetName]: Focus PRD_brainwash_the_young_and_old"
+		TNO_improve_slavery_policy_effectiveness_med = yes
+	}
+	relative_position_id = PRD_father_watches
+	prerequisite = { focus = PRD_father_watches }
+}
+
+shared_focus = {
+	id = PRD_loyal_subjects
+	icon = GFX_PRD_Most_Loyal_Subjects
+	cost = 5
+	x = 0
+	y = 1
+	completion_reward = {
+		log = "[GetDateText]: [Root.GetName]: Focus PRD_loyal_subjects"
+		set_temp_variable = { temp_faction = 2 }
+		set_temp_variable = { temp_value = 1 }
+		PRD_jefuty_insurgency_strength_weekly_change = yes
+		RUS_decrease_administrative_strain = yes
+	}
+	relative_position_id = PRD_brainwash_the_young_and_old
+	prerequisite = { focus = PRD_brainwash_the_young_and_old }
+}
+
+shared_focus = {
+	id = PRD_no_mercy_for_dissidents
+	icon = GFX_PRD_No_Mercy_For_Dissidents
+	cost = 5
+	x = 0
+	y = 1
+	completion_reward = {
+		log = "[GetDateText]: [Root.GetName]: Focus PRD_no_mercy_for_dissidents"
+		random_owned_controlled_state = {
+			add_extra_state_shared_building_slots = 1
+			add_building_construction = {
+				type = prisons
+				level = 1
+				instant_build = yes
+			}
+		}
+		random_owned_controlled_state = {
+			add_extra_state_shared_building_slots = 1
+			add_building_construction = {
+				type = prisons
+				level = 1
+				instant_build = yes
+			}
+		}
+	}
+	relative_position_id = PRD_building_our_new_society
+	prerequisite = { focus = PRD_building_our_new_society }
+}
+
+shared_focus = {
+	id = PRD_to_the_firing_lines
+	icon = GFX_PRD_Firing_Squad
+	cost = 5
+	x = -1
+	y = 1
+	completion_reward = {
+		log = "[GetDateText]: [Root.GetName]: Focus PRD_to_the_firing_lines"
+		TNO_improve_admin_efficiency_med = yes
+		effect_tooltip = {
+			every_owned_state = {
+				limit = {
+					check_variable = { PRD_jefuty_insurgency_faction_base = 1 }
+				}
+				set_temp_variable = { temp_faction = 1 }
+				set_temp_variable = { temp_value = 5 }
+				custom_effect_tooltip = PRD_jefuty_insurgency_increase_in_strength_good_tt
+			}
+		}
+		hidden_effect = {
+			for_each_loop = {
+				array = PRD_jefuty_insurgency_map_array
+
+				set_temp_variable = { temp_faction = 1 }
+				set_temp_variable = { temp_value = 5 }
+				set_temp_variable = { temp_state = v }
+				PRD_jefuty_insurgency_faction_strength_change = yes
+			}
+		}
+	}
+	relative_position_id = PRD_no_mercy_for_dissidents
+	prerequisite = { focus = PRD_no_mercy_for_dissidents }
+	mutually_exclusive = { focus = PRD_freed_people_free_test_subjects }
+}
+
+shared_focus = {
+	id = PRD_freed_people_free_test_subjects
+	icon = GFX_PRD_Free_Test_Subjects
+	cost = 5
+	x = 1
+	y = 1
+	completion_reward = {
+		log = "[GetDateText]: [Root.GetName]: Focus PRD_freed_people_free_test_subjects"
+		TNO_improve_research_facilities_med = yes
+		effect_tooltip = {
+			every_owned_state = {
+				limit = {
+					check_variable = { PRD_jefuty_insurgency_faction_base = 2 }
+				}
+				set_temp_variable = { temp_faction = 2 }
+				set_temp_variable = { temp_value = -2.5 }
+				custom_effect_tooltip = PRD_jefuty_insurgency_increase_in_strength_bad_tt
+			}
+			every_owned_state = {
+				limit = {
+					check_variable = { PRD_jefuty_insurgency_faction_base = 3 }
+				}
+				set_temp_variable = { temp_faction = 2 }
+				set_temp_variable = { temp_value = -2.5 }
+				custom_effect_tooltip = PRD_jefuty_insurgency_increase_in_strength_bad_tt
+			}
+		}
+		hidden_effect = {
+			for_each_loop = {
+				array = PRD_jefuty_insurgency_map_array
+
+				set_temp_variable = { temp_faction_1 = 1 }
+				set_temp_variable = { temp_faction_2 = 2 }
+				set_temp_variable = { temp_value = 2.5 }
+				set_temp_variable = { temp_state = v }
+				PRD_jefuty_insurgency_faction_strength_transfer_change = yes
+
+				set_temp_variable = { temp_faction_1 = 1 }
+				set_temp_variable = { temp_faction_2 = 3 }
+				set_temp_variable = { temp_value = 2.5 }
+				set_temp_variable = { temp_state = v }
+				PRD_jefuty_insurgency_faction_strength_transfer_change = yes
+			}
+		}
+	}
+	relative_position_id = PRD_no_mercy_for_dissidents
+	prerequisite = { focus = PRD_no_mercy_for_dissidents }
+	mutually_exclusive = { focus = PRD_to_the_firing_lines }
+}
+
+shared_focus = {
+	id = PRD_dissidents_none_here
+	icon = GFX_PRD_No_Dissidents
+	cost = 5
+	x = 1
+	y = 2
+	completion_reward = {
+		log = "[GetDateText]: [Root.GetName]: Focus PRD_dissidents_none_here"
+		set_temp_variable = { temp_faction = 1 }
+		set_temp_variable = { temp_value = 1 }
+		PRD_jefuty_insurgency_strength_weekly_change = yes
+		RUS_decrease_administrative_strain = yes
+	}
+	relative_position_id = PRD_to_the_firing_lines
+	prerequisite = { focus = PRD_to_the_firing_lines }
+	prerequisite = { focus = PRD_freed_people_free_test_subjects }
+}
+
+shared_focus = {
+	id = PRD_our_new_faith
+	icon = GFX_PRD_New_Religion
+	cost = 5
+	x = 3
+	y = 1
+	completion_reward = {
+		log = "[GetDateText]: [Root.GetName]: Focus PRD_our_new_faith"
+		TNO_improve_religious_rights_policy_effectiveness_low = yes
+		RUS_decrease_administrative_strain = yes
+	}
+	relative_position_id = PRD_building_our_new_society
+	prerequisite = { focus = PRD_building_our_new_society }
+}
+
+shared_focus = {
+	id = PRD_encourage_the_relic_cults
+	icon = GFX_PRD_Relic_Cult_Research
+	cost = 5
+	x = 0
+	y = 1
+	completion_reward = {
+		log = "[GetDateText]: [Root.GetName]: Focus PRD_encourage_the_relic_cults"
+		add_political_power = 75
+		TNO_improve_religious_rights_policy_effectiveness_monthly_low = yes
+	}
+	relative_position_id = PRD_our_new_faith
+	prerequisite = { focus = PRD_our_new_faith }
+}
+
+shared_focus = {
+	id = PRD_out_with_the_old
+	icon = GFX_PRD_Out_With_The_Old
+	cost = 5
+	x = 0
+	y = 1
+	completion_reward = {
+		log = "[GetDateText]: [Root.GetName]: Focus PRD_out_with_the_old"
+		set_temp_variable = { money_reserves_temp = 0.25 }
+		econ_money_reserves_change_raw_money = yes
+	}
+	relative_position_id = PRD_encourage_the_relic_cults
+	prerequisite = { focus = PRD_encourage_the_relic_cults }
+}
+
+shared_focus = {
+	id = PRD_in_with_the_new
+	icon = GFX_PRD_In_With_The_New
+	cost = 5
+	x = 0
+	y = 1
+	completion_reward = {
+		log = "[GetDateText]: [Root.GetName]: Focus PRD_in_with_the_new"
+		TNO_improve_religious_rights_policy_effectiveness_high = yes
+		TNO_improve_academic_base_med = yes
+	}
+	relative_position_id = PRD_out_with_the_old
+	prerequisite = { focus = PRD_out_with_the_old }
+}
+
+shared_focus = {
+	id = PRD_our_new_society_completed
+	icon = GFX_PRD_Our_New_Society
+	cost = 5
+	x = 3
+	y = 2
+	completion_reward = {
+		log = "[GetDateText]: [Root.GetName]: Focus PRD_our_new_society_completed"
+		add_political_power = 100
+		RUS_decrease_administrative_strain = yes
+	}
+	relative_position_id = PRD_loyal_subjects
+	prerequisite = { focus = PRD_loyal_subjects }
+	prerequisite = { focus = PRD_dissidents_none_here }
+	prerequisite = { focus = PRD_in_with_the_new }
+}
+
+shared_focus = {
+	id = PRD_begin_the_experiments
+	icon = GFX_PRD_No_Dissidents
+	cost = 5
+	x = 0
+	y = 1
+	available = {
+		has_country_flag = PRD_jefuty_insurgency_jefuty_captured
+		has_country_flag = PRD_jefuty_insurgency_batov_captured
+	}
+	completion_reward = {
+		log = "[GetDateText]: [Root.GetName]: Focus PRD_begin_the_experiments"
+		custom_effect_tooltip = PRD_placeholder_tt
+	}
+	relative_position_id = PRD_our_new_society_completed
+	prerequisite = { focus = PRD_our_new_society_completed }
+}
+
+shared_focus = {
+	id = PRD_the_batov_experiments
+	icon = GFX_PRD_No_Dissidents
+	cost = 5
+	x = -1
+	y = 1
+	completion_reward = {
+		log = "[GetDateText]: [Root.GetName]: Focus PRD_the_batov_experiments"
+		custom_effect_tooltip = PRD_placeholder_tt
+	}
+	relative_position_id = PRD_begin_the_experiments
+	prerequisite = { focus = PRD_begin_the_experiments }
+}
+
+shared_focus = {
+	id = PRD_strelets_redefined
+	icon = GFX_PRD_No_Dissidents
+	cost = 5
+	x = 0
+	y = 1
+	completion_reward = {
+		log = "[GetDateText]: [Root.GetName]: Focus PRD_strelets_redefined"
+		custom_effect_tooltip = PRD_placeholder_tt
+	}
+	relative_position_id = PRD_the_batov_experiments
+	prerequisite = { focus = PRD_the_batov_experiments }
+}
+
+shared_focus = {
+	id = PRD_welcoming_our_wayward_daughter
+	icon = GFX_PRD_No_Dissidents
+	cost = 5
+	x = 1
+	y = 1
+	completion_reward = {
+		log = "[GetDateText]: [Root.GetName]: Focus PRD_welcoming_our_wayward_daughter"
+		custom_effect_tooltip = PRD_placeholder_tt
+	}
+	relative_position_id = PRD_begin_the_experiments
+	prerequisite = { focus = PRD_begin_the_experiments }
+}
+
+shared_focus = {
+	id = PRD_the_new_nytos
+	icon = GFX_PRD_No_Dissidents
+	cost = 5
+	x = 0
+	y = 1
+	completion_reward = {
+		log = "[GetDateText]: [Root.GetName]: Focus PRD_the_new_nytos"
+		custom_effect_tooltip = PRD_placeholder_tt
+	}
+	relative_position_id = PRD_welcoming_our_wayward_daughter
+	prerequisite = { focus = PRD_welcoming_our_wayward_daughter }
+}
+
+shared_focus = {
+	id = PRD_looking_towards_the_economy
+	icon = GFX_PRD_The_FUCKING_Economy_God_Help_Us_Werbell_We_Are_Out_Of_MONEY
+	cost = 5
+	x = 4
+	y = 1
+	completion_reward = {
+		log = "[GetDateText]: [Root.GetName]: Focus PRD_looking_towards_the_economy"
+		set_temp_variable = { gdp_growth_temp = 0.50 }
+		econ_gdp_growth_change = yes
+	}
+	relative_position_id = PRD_our_ascendancy
+	prerequisite = { focus = PRD_our_ascendancy }
+}
+
+shared_focus = {
+	id = PRD_automating_our_factories
+	icon = GFX_PRD_Automated_Factories
+	cost = 5
+	x = -2
+	y = 1
+	completion_reward = {
+		log = "[GetDateText]: [Root.GetName]: Focus PRD_automating_our_factories"
+		set_temp_variable = { econ_centralization_temp = 5 }
+		econ_centralization_change = yes
+		TNO_improve_industrial_equipment_high = yes
+	}
+	relative_position_id = PRD_looking_towards_the_economy
+	prerequisite = { focus = PRD_looking_towards_the_economy }
+}
+
+shared_focus = {
+	id = PRD_ending_the_need_for_labor
+	icon = GFX_PRD_Elimination_Of_Labor
+	cost = 5
+	x = 0
+	y = 1
+	completion_reward = {
+		log = "[GetDateText]: [Root.GetName]: Focus PRD_ending_the_need_for_labor"
+		set_temp_variable = { econ_centralization_temp = 5 }
+		econ_centralization_change = yes
+		tno_max_workhours_improve = yes
+	}
+	relative_position_id = PRD_automating_our_factories
+	prerequisite = { focus = PRD_automating_our_factories }
+}
+
+shared_focus = {
+	id = PRD_everyone_works_admin_in_paradeus
+	icon = GFX_PRD_Administrative_Jobs
+	cost = 5
+	x = 0
+	y = 1
+	completion_reward = {
+		log = "[GetDateText]: [Root.GetName]: Focus PRD_everyone_works_admin_in_paradeus"
+		tno_unemployment_improve = yes
+		TNO_improve_admin_efficiency_med = yes
+	}
+	relative_position_id = PRD_ending_the_need_for_labor
+	prerequisite = { focus = PRD_ending_the_need_for_labor }
+}
+
+shared_focus = {
+	id = PRD_a_society_built_on_paradeus
+	icon = GFX_PRD_Paradeus_Society
+	cost = 5
+	x = 0
+	y = 1
+	completion_reward = {
+		log = "[GetDateText]: [Root.GetName]: Focus PRD_a_society_built_on_paradeus"
+		TNO_improve_poverty_med = yes
+		set_temp_variable = { gdp_growth_temp = 0.5 }
+		econ_gdp_growth_change = yes
+	}
+	relative_position_id = PRD_everyone_works_admin_in_paradeus
+	prerequisite = { focus = PRD_everyone_works_admin_in_paradeus }
+}
+
+shared_focus = {
+	id = PRD_the_black_market
+	icon = GFX_PRD_BlackMarket
+	cost = 5
+	x = 1
+	y = 1
+	completion_reward = {
+		log = "[GetDateText]: [Root.GetName]: Focus PRD_the_black_market"
+		add_ideas = PRD_black_market_1
+	}
+	relative_position_id = PRD_looking_towards_the_economy
+	prerequisite = { focus = PRD_looking_towards_the_economy }
+}
+
+shared_focus = {
+	id = PRD_arms_drugs_and_other_crude_things_for_sale
+	icon = GFX_PRD_BlackMarketKnickKnacks
+	cost = 5
+	x = -1
+	y = 1
+	completion_reward = {
+		log = "[GetDateText]: [Root.GetName]: Focus PRD_arms_drugs_and_other_crude_things_for_sale"
+		TNO_improve_poverty_low = yes
+		swap_ideas = {
+			remove_idea = PRD_black_market_1
+			add_idea = PRD_black_market_2
+		}
+	}
+	relative_position_id = PRD_the_black_market
+	prerequisite = { focus = PRD_the_black_market }
+}
+
+shared_focus = {
+	id = PRD_competing_with_the_local_market
+	icon = GFX_PRD_BlackMarketCompeteLocal
+	cost = 5
+	x = 0
+	y = 1
+	completion_reward = {
+		log = "[GetDateText]: [Root.GetName]: Focus PRD_competing_with_the_local_market"
+		set_temp_variable = { temp_econ_spending_amount = 0.05 }
+		econ_spend_money_once_effect_raw_money = yes
+		swap_ideas = {
+			remove_idea = PRD_black_market_2
+			add_idea = PRD_black_market_3
+		}
+	}
+	relative_position_id = PRD_arms_drugs_and_other_crude_things_for_sale
+	prerequisite = { focus = PRD_arms_drugs_and_other_crude_things_for_sale }
+}
+
+shared_focus = {
+	id = PRD_paradeus_black_market
+	icon = GFX_PRD_Paradeus_black_market
+	cost = 5
+	x = 0
+	y = 1
+	completion_reward = {
+		log = "[GetDateText]: [Root.GetName]: Focus PRD_paradeus_black_market"
+		TNO_improve_trade_laws_policy_effectiveness_high = yes
+		set_temp_variable = { temp_econ_GDP_boost_percentage = 0.05 }
+		econ_GDP_boost_once_percentage = yes
+	}
+	relative_position_id = PRD_competing_with_the_local_market
+	prerequisite = { focus = PRD_competing_with_the_local_market }
+}
+
+shared_focus = {
+	id = PRD_selling_off_the_useless_relics
+	icon = GFX_PRD_Useless_Relics
+	cost = 5
+	x = 1
+	y = 1
+	completion_reward = {
+		log = "[GetDateText]: [Root.GetName]: Focus PRD_selling_off_the_useless_relics"
+		set_temp_variable = { temp_gdp_gained = 0.05 }
+		econ_money_reserves_change_percent_gdp = yes
+	}
+	relative_position_id = PRD_the_black_market
+	prerequisite = { focus = PRD_the_black_market }
+}
+
+shared_focus = {
+	id = PRD_establishing_a_relic_market
+	icon = GFX_PRD_Our_Relics
+	cost = 5
+	x = 0
+	y = 1
+	completion_reward = {
+		log = "[GetDateText]: [Root.GetName]: Focus PRD_establishing_a_relic_market"
+		unlock_decision_tooltip = PRD_sell_off_relic_component
+	}
+	relative_position_id = PRD_selling_off_the_useless_relics
+	prerequisite = { focus = PRD_selling_off_the_useless_relics }
+}
+
+shared_focus = {
+	id = PRD_our_relics_our_market
+	icon = GFX_PRD_Relic_Network
+	cost = 5
+	x = 0
+	y = 1
+	completion_reward = {
+		log = "[GetDateText]: [Root.GetName]: Focus PRD_our_relics_our_market"
+		add_political_power = 75
+		custom_effect_tooltip = PRD_our_relics_our_market_tt
+	}
+	relative_position_id = PRD_establishing_a_relic_market
+	prerequisite = { focus = PRD_establishing_a_relic_market }
+}
+
+shared_focus = {
+	id = PRD_a_black_budget_economy
+	icon = GFX_PRD_FinalEconFocus
+	cost = 5
+	x = 2
+	y = 1
+	completion_reward = {
+		log = "[GetDateText]: [Root.GetName]: Focus PRD_a_black_budget_economy"
+		set_temp_variable = { gdp_growth_temp = 1.5 }
+		econ_gdp_growth_change = yes
+	}
+	relative_position_id = PRD_a_society_built_on_paradeus
+	prerequisite = { focus = PRD_a_society_built_on_paradeus }
+	prerequisite = { focus = PRD_paradeus_black_market }
+	prerequisite = { focus = PRD_our_relics_our_market }
+}
+
+shared_focus = {
+	id = PRD_our_militant_wing
+	icon = GFX_PRD_Strelet
+	cost = 5
+	x = -3
+	y = 1
+	completion_reward = {
+		log = "[GetDateText]: [Root.GetName]: Focus PRD_our_militant_wing"
+		add_war_support = 0.10
+	}
+	relative_position_id = PRD_our_ascendancy
+	prerequisite = { focus = PRD_our_ascendancy }
+}
+
+shared_focus = {
+	id = PRD_nyto_connection_optimization
+	icon = GFX_PRD_Optimize_Connexions
+	cost = 5
+	x = -1
+	y = 1
+	completion_reward = {
+		log = "[GetDateText]: [Root.GetName]: Focus PRD_nyto_connection_optimization"
+		add_ideas = PRD_optimized_nytos
+	}
+	relative_position_id = PRD_our_militant_wing
+	prerequisite = { focus = PRD_our_militant_wing }
+}
+
+shared_focus = {
+	id = PRD_establish_nodes_and_let_them_grow
+	icon = GFX_PRD_Nyto_Nodes
+	cost = 5
+	x = 0
+	y = 1
+	completion_reward = {
+		log = "[GetDateText]: [Root.GetName]: Focus PRD_establish_nodes_and_let_them_grow"
+		swap_ideas = {
+			remove_idea = PRD_optimized_nytos
+			add_idea = PRD_optimized_nytos_2
+		}
+	}
+	relative_position_id = PRD_nyto_connection_optimization
+	prerequisite = { focus = PRD_nyto_connection_optimization }
+}
+
+shared_focus = {
+	id = PRD_an_updated_nyto_armory
+	icon = GFX_PRD_NytoWeapons
+	cost = 5
+	x = 0
+	y = 1
+	completion_reward = {
+		log = "[GetDateText]: [Root.GetName]: Focus PRD_an_updated_nyto_armory"
+		army_funding_minimal_increase_low = yes
+		army_funding_maximal_increase_low = yes
+	}
+	relative_position_id = PRD_establish_nodes_and_let_them_grow
+	prerequisite = { focus = PRD_establish_nodes_and_let_them_grow }
+}
+
+shared_focus = {
+	id = PRD_the_nyto_optimized
+	icon = GFX_PRD_Nyto_Optimized
+	cost = 5
+	x = 0
+	y = 1
+	completion_reward = {
+		log = "[GetDateText]: [Root.GetName]: Focus PRD_the_nyto_optimized"
+		TNO_improve_army_professionalism_low = yes
+		swap_ideas = {
+			remove_idea = PRD_optimized_nytos_2
+			add_idea = PRD_optimized_nytos_3
+		}
+	}
+	relative_position_id = PRD_an_updated_nyto_armory
+	prerequisite = { focus = PRD_an_updated_nyto_armory }
+}
+
+shared_focus = {
+	id = PRD_improve_the_auxiliaries
+	icon = GFX_PRD_Auxilliaries
+	cost = 5
+	x = 1
+	y = 1
+	completion_reward = {
+		log = "[GetDateText]: [Root.GetName]: Focus PRD_improve_the_auxiliaries"
+		add_doctrine_cost_reduction = {
+			name = land_doc_bonus
+			cost_reduction = 0.50
+			uses = 2
+			category = land_doctrine
+		}
+	}
+	relative_position_id = PRD_our_militant_wing
+	prerequisite = { focus = PRD_our_militant_wing }
+}
+
+shared_focus = {
+	id = PRD_improve_their_weaponry
+	icon = GFX_PRD_Enhanced_Weaponry
+	cost = 5
+	x = 0
+	y = 1
+	completion_reward = {
+		log = "[GetDateText]: [Root.GetName]: Focus PRD_improve_their_weaponry"
+		set_temp_variable = { temp_econ_spending_amount = 0.05 }
+		econ_spend_money_once_effect_raw_money = yes
+		add_tech_bonus = {
+			bonus = 0.50
+			uses = 2
+			category = infantry_weapons
+		}
+		add_tech_bonus = {
+			bonus = 0.50
+			uses = 1
+			category = artillery
+		}
+	}
+	relative_position_id = PRD_improve_the_auxiliaries
+	prerequisite = { focus = PRD_improve_the_auxiliaries }
+}
+
+shared_focus = {
+	id = PRD_improve_their_armor
+	icon = GFX_PRD_Enhanced_Armor
+	cost = 5
+	x = 0
+	y = 1
+	completion_reward = {
+		log = "[GetDateText]: [Root.GetName]: Focus PRD_improve_their_armor"
+		TNO_improve_training_policy_effectiveness_high = yes
+	}
+	relative_position_id = PRD_improve_their_weaponry
+	prerequisite = { focus = PRD_improve_their_weaponry }
+}
+
+shared_focus = {
+	id = PRD_the_perfect_anvil
+	icon = GFX_PRD_The_Anvil
+	cost = 5
+	x = 0
+	y = 1
+	completion_reward = {
+		log = "[GetDateText]: [Root.GetName]: Focus PRD_the_perfect_anvil"
+		TNO_improve_military_supervision_policy_effectiveness_high = yes
+		TNO_improve_army_professionalism_low = yes
+	}
+	relative_position_id = PRD_improve_their_armor
+	prerequisite = { focus = PRD_improve_their_armor }
+}
+
+shared_focus = {
+	id = PRD_our_militant_wing_perfected
+	icon = GFX_PRD_Miliant_Wing_Perfected
+	cost = 5
+	x = 1
+	y = 2
+	completion_reward = {
+		log = "[GetDateText]: [Root.GetName]: Focus PRD_our_militant_wing_perfected"
+		swap_ideas = {
+			remove_idea = PRD_army_of_fear
+			add_idea = PRD_army_of_fear_2
+		}
+	}
+	relative_position_id = PRD_the_nyto_optimized
+	prerequisite = { focus = PRD_the_nyto_optimized }
+	prerequisite = { focus = PRD_the_perfect_anvil }
+}
+
+shared_focus = {
+	id = PRD_influencing_matters_abroad
+	icon = GFX_PRD_Globalplannen
+	cost = 5
+	x = -13
+	y = 1
+	completion_reward = {
+		log = "[GetDateText]: [Root.GetName]: Focus PRD_influencing_matters_abroad"
+		add_political_power = 100
+	}
+	relative_position_id = PRD_our_ascendancy
+	prerequisite = { focus = PRD_our_ascendancy }
+}
+
+shared_focus = {
+	id = PRD_destabilize_the_ofn
+	icon = GFX_PRD_OFNControl
+	cost = 5
+	x = -3
+	y = 1
+	completion_reward = {
+		log = "[GetDateText]: [Root.GetName]: Focus PRD_destabilize_the_ofn"
+		USA = {
+			add_stability = -0.025
+			custom_effect_tooltip = USA_subtract_OFN_unity
+			add_to_variable = { OFN_Unity = -1 }
+			clamp_variable = { var = OFN_Unity min = 1 max = 10 }
+		}
+	}
+	relative_position_id = PRD_influencing_matters_abroad
+	prerequisite = { focus = PRD_influencing_matters_abroad }
+}
+
+shared_focus = {
+	id = PRD_a_new_american_cult
+	icon = GFX_PRD_Cultists
+	cost = 5
+	x = -1
+	y = 1
+	completion_reward = {
+		log = "[GetDateText]: [Root.GetName]: Focus PRD_a_new_american_cult"
+		USA = {
+			TNO_worsen_religious_rights_policy_effectiveness_med = yes
+		}
+	}
+	relative_position_id = PRD_destabilize_the_ofn
+	prerequisite = { focus = PRD_destabilize_the_ofn }
+}
+
+shared_focus = {
+	id = PRD_infiltrate_the_states
+	icon = GFX_PRD_ControlGovernment
+	cost = 5
+	x = 1
+	y = 1
+	completion_reward = {
+		log = "[GetDateText]: [Root.GetName]: Focus PRD_infiltrate_the_states"
+		USA = {
+			TNO_worsen_admin_efficiency_low = yes
+		}
+	}
+	relative_position_id = PRD_destabilize_the_ofn
+	prerequisite = { focus = PRD_destabilize_the_ofn }
+}
+
+shared_focus = {
+	id = PRD_seed_distrust
+	icon = GFX_PRD_Sow_Distrust
+	cost = 5
+	x = 1
+	y = 1
+	completion_reward = {
+		log = "[GetDateText]: [Root.GetName]: Focus PRD_seed_distrust"
+		USA = {
+			if = {
+				limit = {
+					OR = {
+						check_variable = { presidents_party = 1 }
+						check_variable = { presidents_party = 2 }
+					}
+				}
+				custom_effect_tooltip = USA_subtract_RD_unity
+				add_to_variable = { USA_RD_Unity = -1 }
+			}
+			else = {
+				custom_effect_tooltip = USA_subtract_NPP_unity
+				add_to_variable = { USA_NPP_Unity = -1 }
+			}
+		}
+	}
+	relative_position_id = PRD_a_new_american_cult
+	prerequisite = { focus = PRD_a_new_american_cult }
+	prerequisite = { focus = PRD_infiltrate_the_states }
+}
+
+shared_focus = {
+	id = PRD_funding_the_nppy
+	icon = GFX_PRD_Yockey
+	cost = 5
+	x = 0
+	y = 1
+	completion_reward = {
+		log = "[GetDateText]: [Root.GetName]: Focus PRD_funding_the_nppy"
+		set_temp_variable = { temp_econ_spending_amount = 0.025 }
+		econ_spend_money_once_effect_raw_money = yes
+		USA = {
+			every_owned_state = {
+				limit = {
+					can_have_elections_in_state = yes
+					NOT = {
+						check_variable = { nationality = 337 }
+					}
+				}
+				if = {
+					limit = {
+						OR = {
+							check_variable = { nationality = 83 }
+							check_variable = { nationality = 84 }
+							check_variable = { nationality = 86 }
+						}
+					}
+					add_to_variable = { NPP_Y_bonus_popularity = 0.03 }
+					add_to_variable = { NPP_FR_bonus_popularity = -0.03 }
+				}
+				else = {
+					add_to_variable = { NPP_Y_bonus_popularity = 0.01 }
+					add_to_variable = { NPP_FR_bonus_popularity = -0.01 }
+				}
+			}
+		}
+	}
+	relative_position_id = PRD_seed_distrust
+	prerequisite = { focus = PRD_seed_distrust }
+}
+
+shared_focus = {
+	id = PRD_destablize_the_sphere
+	icon = GFX_PRD_JapanBurn
+	cost = 5
+	x = 0
+	y = 1
+	completion_reward = {
+		log = "[GetDateText]: [Root.GetName]: Focus PRD_destablize_the_sphere"
+		JAP = {
+			add_stability = -0.025
+			set_temp_variable = { temp_government_stability = -5 }
+			JAP_government_stability_change = yes
+		}
+	}
+	relative_position_id = PRD_influencing_matters_abroad
+	prerequisite = { focus = PRD_influencing_matters_abroad }
+}
+
+shared_focus = {
+	id = PRD_funding_korean_revolutionaries
+	icon = GFX_PRD_Korea_Revolutionaries
+	cost = 5
+	x = 0
+	y = 2
+	completion_reward = {
+		log = "[GetDateText]: [Root.GetName]: Focus PRD_funding_korean_revolutionaries"
+		set_temp_variable = { temp_econ_spending_amount = 0.025 }
+		econ_spend_money_once_effect_raw_money = yes
+		JAP = {
+			every_owned_state = {
+				limit = {
+					check_variable = { nationality = 65 }
+				}
+				add_resistance = 10
+			}
+		}
+	}
+	relative_position_id = PRD_destablize_the_sphere
+	prerequisite = { focus = PRD_destablize_the_sphere }
+}
+
+shared_focus = {
+	id = PRD_arming_the_nla
+	icon = GFX_PRD_Generic_Supplies
+	cost = 5
+	x = 0
+	y = 1
+	completion_reward = {
+		log = "[GetDateText]: [Root.GetName]: Focus PRD_arming_the_nla"
+		econ_spend_money_once_effect_raw_money = yes
+		YUN = {
+			add_equipment_to_stockpile = { type = infantry_equipment amount = 2500 producer = PRD }
+			add_equipment_to_stockpile = { type = anti_tank_equipment amount = 1000 producer = PRD }
+		}
+	}
+	relative_position_id = PRD_funding_korean_revolutionaries
+	prerequisite = { focus = PRD_funding_korean_revolutionaries }
+}
+
+shared_focus = {
+	id = PRD_destabilize_the_pakt
+	icon = GFX_PRD_PaktStab
+	cost = 5
+	x = 3
+	y = 1
+	available = {
+		OR = {
+			has_global_flag = german_civil_war_bormannvic
+			has_global_flag = german_civil_war_goeringvic
+			has_global_flag = german_civil_war_speervic
+		}
+	}
+	completion_reward = {
+		log = "[GetDateText]: [Root.GetName]: Focus PRD_destabilize_the_pakt"
+		GER = {
+			add_stability = -0.025
+			if = {
+				limit = { has_global_flag = german_civil_war_bormannvic }
+				BOR_SIG_SS_0_5 = yes
+				BOR_SIG_SS_2_5 = yes
+			}
+			else_if = {
+				limit = { has_global_flag = german_civil_war_speervic }
+				decrease_regime_stab_med = yes
+			}
+		}
+	}
+	relative_position_id = PRD_influencing_matters_abroad
+	prerequisite = { focus = PRD_influencing_matters_abroad }
+}
+
+shared_focus = {
+	id = PRD_sabotage_their_relic_research
+	icon = GFX_PRD_RelicSabotage
+	cost = 5
+	x = 0
+	y = 1
+	completion_reward = {
+		log = "[GetDateText]: [Root.GetName]: Focus PRD_sabotage_their_relic_research"
+		custom_effect_tooltip = PRD_placeholder_tt
+	}
+	relative_position_id = PRD_destabilize_the_pakt
+	prerequisite = { focus = PRD_destabilize_the_pakt }
+}
+
+shared_focus = {
+	id = PRD_arm_partisans
+	icon = GFX_PRD_SupportPartisans
+	cost = 5
+	x = 2
+	y = 1
+	completion_reward = {
+		log = "[GetDateText]: [Root.GetName]: Focus PRD_arm_partisans"
+		GER = {
+			add_stability = -0.025
+			every_subject_country = {
+				add_stability = -0.05
+			}
+		}
+	}
+	relative_position_id = PRD_destabilize_the_pakt
+	prerequisite = { focus = PRD_destabilize_the_pakt }
+}
+
+shared_focus = {
+	id = PRD_bribe_their_scientists
+	icon = GFX_PRD_BribeRelic
+	cost = 5
+	x = -1
+	y = 1
+	completion_reward = {
+		log = "[GetDateText]: [Root.GetName]: Focus PRD_bribe_their_scientists"
+		set_temp_variable = { temp_econ_spending_amount = 0.01 }
+		econ_spend_money_once_effect_raw_money = yes
+	}
+	relative_position_id = PRD_sabotage_their_relic_research
+	prerequisite = { focus = PRD_sabotage_their_relic_research }
+}
+
+shared_focus = {
+	id = PRD_our_paperclip
+	icon = GFX_PRD_Make_Them_Join
+	cost = 5
+	x = 0
+	y = 1
+	completion_reward = {
+		log = "[GetDateText]: [Root.GetName]: Focus PRD_our_paperclip"
+		TNO_improve_research_facilities_high = yes
+	}
+	relative_position_id = PRD_bribe_their_scientists
+	prerequisite = { focus = PRD_bribe_their_scientists }
+}
+
+shared_focus = {
+	id = PRD_unfortunate_accidents
+	icon = GFX_PRD_Accidents
+	cost = 5
+	x = 1
+	y = 1
+	completion_reward = {
+		log = "[GetDateText]: [Root.GetName]: Focus PRD_unfortunate_accidents"
+		GER = {
+			TNO_worsen_research_facilities_med = yes
+		}
+	}
+	relative_position_id = PRD_sabotage_their_relic_research
+	prerequisite = { focus = PRD_sabotage_their_relic_research }
+}
+
+shared_focus = {
+	id = PRD_elid_over_german_skies
+	icon = GFX_PRD_CollapseBombs
+	cost = 5
+	x = 0
+	y = 1
+	completion_reward = {
+		log = "[GetDateText]: [Root.GetName]: Focus PRD_elid_over_german_skies"
+		custom_effect_tooltip = PRD_placeholder_tt
+	}
+	relative_position_id = PRD_unfortunate_accidents
+	prerequisite = { focus = PRD_unfortunate_accidents }
+}
+
+shared_focus = {
+	id = PRD_our_plans_unseen
+	icon = GFX_PRD_No_Dissidents
+	cost = 5
+	x = 0
+	y = 1
+	completion_reward = {
+		log = "[GetDateText]: [Root.GetName]: Focus PRD_our_plans_unseen"
+		custom_effect_tooltip = PRD_placeholder_tt
+	}
+	relative_position_id = PRD_arming_the_nla
+	prerequisite = { focus = PRD_funding_the_nppy }
+	prerequisite = { focus = PRD_arming_the_nla }
+	prerequisite = { focus = PRD_our_paperclip }
+	prerequisite = { focus = PRD_elid_over_german_skies }
+}

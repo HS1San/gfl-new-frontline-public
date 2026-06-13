@@ -1,0 +1,964 @@
+GAK_debug_decisions = {
+	GAK_debug_load_pre_regional_tree_1 = {
+		visible = {
+			NOT = { has_country_flag = GAK_pre_regional_tree_1 }
+		}
+
+		complete_effect = {
+			log = "[GetDateText]: [Root.GetName]: Decision GAK_debug_load_pre_regional_tree_1"
+			GAK_clear_focus_tree = yes
+			set_country_flag = GAK_pre_regional_tree_1
+			mark_focus_tree_layout_dirty = yes
+		}
+
+		ai_will_do = {
+			base = 0
+		}
+	}
+	GAK_debug_load_pre_regional_tree_2 = {
+		visible = {
+			NOT = { has_country_flag = GAK_pre_regional_tree_2 }
+		}
+
+		complete_effect = {
+			log = "[GetDateText]: [Root.GetName]: Decision GAK_debug_load_pre_regional_tree_2"
+			GAK_clear_focus_tree = yes
+			set_country_flag = GAK_pre_regional_tree_2
+			mark_focus_tree_layout_dirty = yes
+		}
+
+		ai_will_do = {
+			base = 0
+		}
+	}
+	GAK_debug_load_lyons_pre_regional_tree = {
+		visible = {
+			NOT = { has_country_flag = GAK_lyons_pre_regional_tree }
+		}
+
+		complete_effect = {
+			log = "[GetDateText]: [Root.GetName]: Decision GAK_debug_load_lyons_pre_regional_tree"
+			GAK_clear_focus_tree = yes
+			set_country_flag = GAK_lyons_pre_regional_tree
+			mark_focus_tree_layout_dirty = yes
+		}
+
+		ai_will_do = {
+			base = 0
+		}
+	}
+	GAK_debug_load_kryuger_pre_regional_tree = {
+		visible = {
+			NOT = { has_country_flag = GAK_kryuger_pre_regional_tree }
+		}
+
+		complete_effect = {
+			log = "[GetDateText]: [Root.GetName]: Decision GAK_debug_load_kryuger_pre_regional_tree"
+			GAK_clear_focus_tree = yes
+			set_country_flag = GAK_kryuger_pre_regional_tree
+			mark_focus_tree_layout_dirty = yes
+		}
+
+		ai_will_do = {
+			base = 0
+		}
+	}
+	GAK_debug_load_lyons_smuta_tree = {
+		visible = {
+			NOT = { has_country_flag = GAK_lyons_smuta_tree }
+		}
+
+		complete_effect = {
+			log = "[GetDateText]: [Root.GetName]: Decision GAK_debug_load_lyons_smuta_tree"
+			GAK_clear_focus_tree = yes
+			set_country_flag = GAK_lyons_smuta_tree
+			mark_focus_tree_layout_dirty = yes
+		}
+
+		ai_will_do = {
+			base = 0
+		}
+	}
+	GAK_debug_load_kryuger_smuta_tree = {
+		visible = {
+			NOT = { has_country_flag = GAK_kryuger_smuta_tree }
+		}
+
+		complete_effect = {
+			log = "[GetDateText]: [Root.GetName]: Decision GAK_debug_load_kryuger_smuta_tree"
+			GAK_clear_focus_tree = yes
+			set_country_flag = GAK_kryuger_smuta_tree
+			mark_focus_tree_layout_dirty = yes
+		}
+
+		ai_will_do = {
+			base = 0
+		}
+	}
+	GAK_debug_load_lyons_regional_tree = {
+		visible = {
+			NOT = { has_country_flag = GAK_lyons_regional_tree }
+		}
+
+		complete_effect = {
+			log = "[GetDateText]: [Root.GetName]: Decision GAK_debug_load_lyons_regional_tree"
+			GAK_clear_focus_tree = yes
+			set_country_flag = GAK_lyons_regional_tree
+			mark_focus_tree_layout_dirty = yes
+		}
+
+		ai_will_do = {
+			base = 0
+		}
+	}
+	GAK_debug_load_lyons_super_regional_tree = {
+		visible = {
+			NOT = { has_country_flag = GAK_lyons_super_regional_tree }
+		}
+
+		complete_effect = {
+			log = "[GetDateText]: [Root.GetName]: Decision GAK_debug_load_lyons_super_regional_tree"
+			GAK_clear_focus_tree = yes
+			set_country_flag = GAK_lyons_super_regional_tree
+			mark_focus_tree_layout_dirty = yes
+		}
+
+		ai_will_do = {
+			base = 0
+		}
+	}
+	GAK_debug_start_war_for_the_company = {
+		visible = {
+			NOT = { has_country_flag = GAK_war_for_the_company_active }
+		}
+
+		complete_effect = {
+			log = "[GetDateText]: [Root.GetName]: Decision GAK_debug_start_war_for_the_company"
+			GAK_war_for_the_company_initial = yes
+		}
+
+		ai_will_do = {
+			base = 0
+		}
+	}
+	GAK_debug_enable_iop_manufacturing = {
+		visible = {
+			NOT = { has_country_flag = GAK_iop_manufacturing_active }
+		}
+
+		complete_effect = {
+			log = "[GetDateText]: [Root.GetName]: Decision GAK_debug_enable_iop_manufacturing"
+			GAK_iop_manufacturing_initial = yes
+		}
+
+		ai_will_do = {
+			base = 0
+		}
+	}
+}
+
+GAK_war_for_the_company_decisions = {
+	GAK_war_for_the_company_lyons_title = {
+		icon = GFX_decision_generic_decision
+
+		visible = {
+			has_country_flag = GAK_war_for_the_company_lyons_selected
+		}
+
+		available = {
+			hidden_trigger = { always = no }
+		}
+
+		priority = 10
+	}
+	GAK_war_for_the_company_kryuger_influence_increase = {
+		icon = GFX_decision_chess_king
+	
+		allowed = { always = no }
+
+		is_good = no
+		days_mission_timeout = 30
+		cancel_if_not_visible = yes
+
+		available = {
+			hidden_trigger = { always = no }
+		}
+
+		timeout_effect = {
+			log = "[GetDateText]: [Root.GetName]: Decision timeout GAK_war_for_the_company_kryuger_influence_increase"
+			set_temp_variable = { temp_value = -2.5 }
+			GAK_war_for_the_company_influence_change = yes
+			hidden_effect = {
+				activate_mission = GAK_war_for_the_company_kryuger_influence_increase
+			}
+		}
+
+		priority = 5
+	}
+	GAK_war_for_the_company_spread_our_message = {
+		icon = GFX_decision_generic_propaganda
+
+		visible = {
+			has_country_flag = GAK_war_for_the_company_lyons_selected
+		}
+
+		cost = 5
+		days_remove = 5
+
+		complete_effect = {
+			log = "[GetDateText]: [Root.GetName]: Decision GAK_war_for_the_company_spread_our_message"
+		}
+		remove_effect = {
+			log = "[GetDateText]: [Root.GetName]: Decision remove GAK_war_for_the_company_spread_our_message"
+			set_temp_variable = { temp_value = 0.5 }
+			GAK_war_for_the_company_influence_change = yes
+		}
+
+		ai_will_do = {
+			base = 0
+		}
+	}
+	GAK_war_for_the_company_seeking_candidates = {
+		icon = GFX_decision_generic_propaganda
+
+		visible = {
+			has_country_flag = GAK_war_for_the_company_lyons_selected
+		}
+
+		cost = 5
+		days_remove = 10
+
+		complete_effect = {
+			log = "[GetDateText]: [Root.GetName]: Decision GAK_war_for_the_company_seeking_candidates"
+			
+		}
+		remove_effect = {
+			log = "[GetDateText]: [Root.GetName]: Decision remove GAK_war_for_the_company_seeking_candidates"
+			set_temp_variable = { temp_value = 1 }
+			GAK_war_for_the_company_influence_change = yes
+			add_popularity = {
+				ideology = communist
+				popularity = 0.01
+			}
+		}
+		ai_will_do = {
+			base = 0
+		}
+	}
+	GAK_war_for_the_company_shredding_the_paper_trail = {
+		icon = GFX_decision_generic_break_treaty
+
+		visible = {
+			has_country_flag = GAK_war_for_the_company_lyons_selected
+		}
+
+		cost = 20
+		days_remove = 60
+
+		complete_effect = {
+			log = "[GetDateText]: [Root.GetName]: Decision GAK_war_for_the_company_shredding_the_paper_trail"
+			hidden_effect = {
+				add_command_power = -10
+				add_political_power = -25
+			}
+		}
+		remove_effect = {
+			log = "[GetDateText]: [Root.GetName]: Decision remove GAK_war_for_the_company_shredding_the_paper_trail"
+			add_days_mission_timeout = { mission = GAK_war_for_the_company_kryuger_influence_increase days = 40 }
+		}
+
+		ai_will_do = {
+			base = 0
+		}
+	}
+	GAK_war_for_the_company_assembling_the_pieces = {
+		icon = GFX_decision_generic_propaganda
+
+		visible = {
+			has_country_flag = GAK_war_for_the_company_lyons_selected
+			has_completed_focus = GAK_preparing_the_tinder
+		}
+
+		cost = 25
+		days_remove = 10
+
+		complete_effect = {
+			log = "[GetDateText]: [Root.GetName]: Decision GAK_war_for_the_company_assembling_the_pieces"
+		}
+		remove_effect = {
+			log = "[GetDateText]: [Root.GetName]: Decision remove GAK_war_for_the_company_assembling_the_pieces"
+			set_temp_variable = { temp_value = 2 }
+			GAK_war_for_the_company_influence_change = yes
+		}
+
+		ai_will_do = {
+			base = 0
+		}
+	}
+	GAK_war_for_the_company_encourage_paranoia = {
+		icon = GFX_decision_generic_propaganda
+
+		visible = {
+			has_country_flag = GAK_war_for_the_company_lyons_selected
+			has_completed_focus = GAK_are_you_ready
+		}
+
+		cost = 10
+		days_remove = 20
+
+		complete_effect = {
+			log = "[GetDateText]: [Root.GetName]: Decision GAK_war_for_the_company_encourage_paranoia"
+			custom_effect_tooltip = GAK_war_for_the_company_encourage_paranoia_tt
+			randomize_temp_variable = {
+				var = temp_stab
+				distribution = uniform
+				min = 1
+				max = 5
+			}
+			round_temp_variable = temp_stab
+			hidden_effect = {
+				add_stability = var:temp_stab
+			}
+		}
+		remove_effect = {
+			log = "[GetDateText]: [Root.GetName]: Decision remove GAK_war_for_the_company_encourage_paranoia"
+			set_temp_variable = { temp_value = 4 }
+			GAK_war_for_the_company_influence_change = yes
+		}
+
+		ai_will_do = {
+			base = 0
+		}
+	}
+	GAK_war_for_the_company_coordinated_media_campaign = {
+		icon = GFX_decision_generic_propaganda
+
+		visible = {
+			has_country_flag = GAK_war_for_the_company_lyons_selected
+			has_completed_focus = GAK_because_he_isnt
+		}
+		cost = 15
+		days_remove = 30
+
+		complete_effect = {
+			log = "[GetDateText]: [Root.GetName]: Decision GAK_war_for_the_company_coordinated_media_campaign"
+		}
+		remove_effect = {
+			log = "[GetDateText]: [Root.GetName]: Decision remove GAK_war_for_the_company_coordinated_media_campaign"
+			set_temp_variable = { temp_value = 5 }
+			GAK_war_for_the_company_influence_change = yes
+		}
+
+		ai_will_do = {
+			base = 0
+		}
+	}
+	GAK_war_for_the_company_rally_the_populace = {
+		icon = GFX_decision_generic_propaganda
+
+		visible = {
+			has_country_flag = GAK_war_for_the_company_lyons_selected
+			has_completed_focus = GAK_a_common_future
+		}
+		cost = 5
+		days_remove = 30
+
+		complete_effect = {
+			log = "[GetDateText]: [Root.GetName]: Decision GAK_war_for_the_company_rally_the_populace"
+			add_war_support = -0.03
+		}
+		remove_effect = {
+			log = "[GetDateText]: [Root.GetName]: Decision remove GAK_war_for_the_company_rally_the_populace"
+			set_temp_variable = { temp_value = 5 }
+			GAK_war_for_the_company_influence_change = yes
+		}
+
+		ai_will_do = {
+			base = 0
+		}
+	}
+	GAK_war_for_the_company_liberal_exemptions = {
+		icon = GFX_decision_generic_propaganda
+
+		visible = {
+			has_country_flag = GAK_war_for_the_company_lyons_selected
+			has_completed_focus = GAK_the_thin_red_line
+		}
+
+		cost = 10
+		days_remove = 60
+
+		complete_effect = {
+			log = "[GetDateText]: [Root.GetName]: Decision GAK_war_for_the_company_liberal_exemptions"
+			add_war_support = -0.05
+			add_stability = -0.05
+		}
+		remove_effect = {
+			log = "[GetDateText]: [Root.GetName]: Decision remove GAK_war_for_the_company_liberal_exemptions"
+			custom_effect_tooltip = GAK_war_for_the_company_liberal_exemptions_tt
+			randomize_temp_variable = {
+				var = temp_value
+				distribution = uniform
+				min = 5
+				max = 10
+			}
+			round_temp_variable = temp_value
+			hidden_effect = {
+				GAK_war_for_the_company_influence_change = yes
+			}
+		}
+
+		ai_will_do = {
+			base = 0
+		}
+	}
+
+	GAK_war_for_the_company_kryuger_title = {
+		icon = GFX_decision_generic_decision
+
+		visible = {
+			has_country_flag = GAK_war_for_the_company_kryuger_selected
+		}
+
+		available = {
+			hidden_trigger = { always = no }
+		}
+
+		priority = 10
+	}
+	GAK_war_for_the_company_lyons_influence_increase = {
+		icon = GFX_decision_chess_king
+	
+		allowed = { always = no }
+
+		is_good = no
+		days_mission_timeout = 30
+		cancel_if_not_visible = yes
+
+		available = {
+			hidden_trigger = { always = no }
+		}
+
+		timeout_effect = {
+			log = "[GetDateText]: [Root.GetName]: Decision timeout GAK_war_for_the_company_lyons_influence_increase"
+			set_temp_variable = { temp_value = 2.5 }
+			GAK_war_for_the_company_influence_change = yes
+			hidden_effect = {
+				activate_mission = GAK_war_for_the_company_lyons_influence_increase
+			}
+		}
+
+		priority = 5
+	}
+	GAK_war_for_the_company_commander_review = {
+		icon = GFX_decision_generic_military_parade
+
+		visible = {
+			has_country_flag = GAK_war_for_the_company_kryuger_selected
+		}
+
+		days_remove = 5
+		custom_cost_trigger = {
+			hidden_trigger = {
+				command_power > 2.99
+			}
+		}
+		custom_cost_text = GAK_war_for_the_company_commander_review_cost
+		complete_effect = {
+			log = "[GetDateText]: [Root.GetName]: Decision GAK_war_for_the_company_commander_review"
+			add_command_power = -3
+		}
+		remove_effect = {
+			log = "[GetDateText]: [Root.GetName]: Decision remove GAK_war_for_the_company_commander_review"
+			set_temp_variable = { temp_value = -0.5 }
+			GAK_war_for_the_company_influence_change = yes
+			
+		}
+
+		ai_will_do = {
+			base = 0
+		}
+	}
+	GAK_war_for_the_company_command_meeting = {
+		icon = GFX_decision_generic_shake_hands
+
+		visible = {
+			has_country_flag = GAK_war_for_the_company_kryuger_selected
+		}
+		days_remove = 10
+		custom_cost_trigger = {
+			hidden_trigger = {
+				command_power > 4.99
+			}
+		}
+		custom_cost_text = GAK_war_for_the_company_command_meeting_cost
+
+		complete_effect = {
+			log = "[GetDateText]: [Root.GetName]: Decision GAK_war_for_the_company_command_meeting"
+			hidden_effect = {
+				add_command_power = -5
+			}
+		}
+		remove_effect = {
+			log = "[GetDateText]: [Root.GetName]: Decision remove GAK_war_for_the_company_command_meeting"
+			set_temp_variable = { temp_value = -1 }
+			GAK_war_for_the_company_influence_change = yes
+		}
+
+		ai_will_do = {
+			base = 0
+		}
+	}
+	GAK_war_for_the_company_staff_supervision = {
+		icon = GFX_decision_generic_shake_hands
+
+		visible = {
+			has_country_flag = GAK_war_for_the_company_kryuger_selected
+			has_completed_focus = GAK_form_2065
+		}
+		days_remove = 15
+		custom_cost_trigger = {
+			hidden_trigger = {
+				command_power > 9.99
+			}
+		}
+		custom_cost_text = GAK_war_for_the_company_staff_supervision_cost
+
+		complete_effect = {
+			log = "[GetDateText]: [Root.GetName]: Decision GAK_war_for_the_company_staff_supervision"
+			hidden_effect = {
+				add_command_power = -10
+			}
+		}
+		remove_effect = {
+			log = "[GetDateText]: [Root.GetName]: Decision remove GAK_war_for_the_company_staff_supervision"
+			set_temp_variable = { temp_value = -2 }
+			GAK_war_for_the_company_influence_change = yes
+		}
+
+		ai_will_do = {
+			base = 0
+		}
+	}
+	GAK_war_for_the_company_identifying_sides = {
+		icon = GFX_decision_generic_shake_hands
+
+		visible = {
+			has_country_flag = GAK_war_for_the_company_kryuger_selected
+			has_completed_focus = GAK_which_side_are_you_on
+		}
+		days_remove = 15
+		custom_cost_trigger = {
+			hidden_trigger = {
+				command_power > 9.99
+			}
+		}
+		custom_cost_text = GAK_war_for_the_company_identifying_sides_cost
+
+		complete_effect = {
+			log = "[GetDateText]: [Root.GetName]: Decision GAK_war_for_the_company_identifying_sides"
+			hidden_effect = {
+				add_command_power = -10
+			}
+		}
+		remove_effect = {
+			log = "[GetDateText]: [Root.GetName]: Decision remove GAK_war_for_the_company_identifying_sides"
+			set_temp_variable = { temp_value = -2 }
+			GAK_war_for_the_company_influence_change = yes
+		}
+
+		ai_will_do = {
+			base = 0
+		}
+	}
+	GAK_war_for_the_company_private_talks = {
+		icon = GFX_decision_generic_military_parade
+
+		visible = {
+			has_country_flag = GAK_war_for_the_company_kryuger_selected
+			has_completed_focus = GAK_asking_questions
+		}
+
+		custom_cost_trigger = {
+			hidden_trigger = {
+				command_power > 19.99
+
+			}
+		}
+		days_remove = 15
+		custom_cost_text = GAK_war_for_the_company_private_talks_cost
+		complete_effect = {
+			log = "[GetDateText]: [Root.GetName]: Decision GAK_war_for_the_company_private_talks"
+			hidden_effect = {
+				add_command_power = -20
+			}
+		}
+		remove_effect = {
+			log = "[GetDateText]: [Root.GetName]: Decision remove GAK_war_for_the_company_private_talks"
+			set_temp_variable = { temp_value = -4 }
+			GAK_war_for_the_company_influence_change = yes
+			
+		}
+
+		ai_will_do = {
+			base = 0
+		}
+	}
+	GAK_war_for_the_company_asking_for_doll_assistance = {
+		icon = GFX_decision_generic_shake_hands
+
+		visible = {
+			has_country_flag = GAK_war_for_the_company_kryuger_selected
+			has_completed_focus = GAK_kryuger_is_watching
+		}
+		days_remove = 30
+		custom_cost_trigger = {
+			hidden_trigger = {
+				command_power > 49.99
+			}
+		}
+		custom_cost_text = GAK_war_for_the_company_asking_for_doll_assistance_cost
+
+		complete_effect = {
+			log = "[GetDateText]: [Root.GetName]: Decision GAK_war_for_the_company_asking_for_doll_assistance"
+			hidden_effect = {
+				add_command_power = -50
+			}
+		}
+		remove_effect = {
+			log = "[GetDateText]: [Root.GetName]: Decision remove GAK_war_for_the_company_asking_for_doll_assistance"
+			set_temp_variable = { temp_value = -10 }
+			GAK_war_for_the_company_influence_change = yes
+		}
+
+		ai_will_do = {
+			base = 0
+		}
+	}
+}
+
+RUS_DecisionCategory_Smuta = {
+	RUS_Decision_Smuta_Expansion_GAK_Generic = {
+
+		icon = GFX_decision_generic_assault
+
+		visible = {
+			is_central_siberian_nation = yes
+			is_neighbor_of = GAK
+			has_war = no
+			NOT = { has_non_aggression_pact_with = GAK }
+		}
+		available = {
+			set_temp_variable = { Y = 250 }
+			RUS_Smuta_ScriptedTrigger_Chaos_LessThanY = yes
+		}
+
+		fire_only_once = yes
+
+		custom_cost_trigger = {
+			set_temp_variable = { N = 0.7 }
+			check_variable = { Smuta_Supplies > 0.69 }
+		}
+		custom_cost_text = decision_cost_N_smuta_supplies
+
+		modifier = {
+			command_power_gain = -0.5
+			political_power_gain = -1
+		}
+
+		complete_effect = {
+			log = "[GetDateText]: [Root.GetName]: Decision Complete RUS_Decision_Smuta_Expansion_GAK_Generic"
+			set_temp_variable = { TargetTag = GAK }
+			RUS_Smuta_Expansion_TargetTag_Generic_Complete = yes
+			set_country_flag = RUS_Smuta_preparing_expansion
+		}
+
+		days_remove = 15
+		remove_effect = {
+			log = "[GetDateText]: [Root.GetName]: Decision Remove RUS_Decision_Smuta_Expansion_TOM_Generic"
+			set_temp_variable = { TargetTag = GAK }
+			RUS_Smuta_Expansion_TargetTag_Generic_Remove = yes
+			clr_country_flag = RUS_Smuta_preparing_expansion
+		}
+
+		cancel_trigger = { hidden_trigger = { NOT = { country_exists = GAK } } }
+		cancel_effect = {
+			remove_from_array = { Smuta_PrepareWarOn = GAK }
+			clr_country_flag = RUS_Smuta_preparing_expansion
+		}
+
+		ai_will_do = { #AI can't prepare multiple wars, players can cause more if they want
+			factor = 100
+			modifier = {
+				factor = 0
+				has_country_flag = RUS_Smuta_preparing_expansion
+			}
+		}
+	}
+
+	RUS_Decision_Smuta_GAK_those_that_do_exist = {
+
+		icon = GFX_decision_generic_assault
+
+		visible = {
+			has_completed_focus = GAK_those_that_do_exist
+		
+		}
+		available = {
+			has_war = yes
+			custom_trigger_tooltip = {
+				tooltip = GAK_one_smuta_action_at_a_time
+				NOT = {
+				has_decision = RUS_Decision_Smuta_GAK_the_rain_in_siberia
+				has_decision = RUS_Decision_Smuta_GAK_DEFYing_the_odds
+			}
+			}
+		}
+		custom_cost_trigger = {
+			hidden_trigger = {
+				command_power > 29.99
+			}
+		}
+		days_remove = 15
+		custom_cost_text = GAK_those_that_do_exist_dec_cost
+		
+		complete_effect = {
+			log = "[GetDateText]: [Root.GetName]: Decision Complete RUS_Decision_Smuta_GAK_those_that_do_exist"
+			every_enemy_country = {
+				add_timed_idea = {
+					idea = GAK_404_sabotage
+					days = 15
+				}
+			}
+			hidden_effect = {
+				add_command_power = -30
+				set_country_flag = GAK_doing_team_smuta_stuff
+			}
+		}
+		remove_effect = {
+			hidden_effect = {
+				clr_country_flag = GAK_doing_team_smuta_stuff
+			}
+		}
+		ai_will_do = { 
+			factor = 125
+		}
+	}
+
+	RUS_Decision_Smuta_GAK_the_rain_in_siberia = {
+
+		icon = GFX_decision_generic_assault
+
+		visible = {
+			has_completed_focus = GAK_the_rain_in_siberia
+		}
+		available = {
+			has_war = yes
+			custom_trigger_tooltip = {
+			tooltip = GAK_one_smuta_action_at_a_time
+				NOT = {
+					has_decision = RUS_Decision_Smuta_GAK_those_that_do_exist
+					has_decision = RUS_Decision_Smuta_GAK_DEFYing_the_odds
+				}
+			}
+		}
+		custom_cost_trigger = {
+			hidden_trigger = {
+				command_power > 29.99
+			}
+		}
+		days_remove = 15
+		custom_cost_text = GAK_the_rain_in_siberia_dec_cost
+		complete_effect = {
+			log = "[GetDateText]: [Root.GetName]: Decision Complete RUS_Decision_Smuta_GAK_the_rain_in_siberia"
+			every_enemy_country = {
+				add_timed_idea = {
+					idea = GAK_AR_Team_Sabotage
+					days = 15
+				}
+			}
+			hidden_effect = {
+				add_command_power = -30
+			}
+		}
+		ai_will_do = { 
+			factor = 125
+		}
+	}
+
+	RUS_Decision_Smuta_GAK_DEFYing_the_odds = {
+
+		icon = GFX_decision_generic_assault
+
+		visible = {
+			has_completed_focus = GAK_defying_the_odds
+		}
+		available = {
+			has_war = yes
+			custom_trigger_tooltip = {
+				tooltip = GAK_one_smuta_action_at_a_time
+				NOT = {
+					has_decision = RUS_Decision_Smuta_GAK_those_that_do_exist
+					has_decision = RUS_Decision_Smuta_GAK_the_rain_in_siberia
+				}
+			}
+		}
+		custom_cost_trigger = {
+			hidden_trigger = {
+				command_power > 29.99
+			}
+		}
+		days_remove = 15
+		custom_cost_text = GAK_DEFYing_the_odds_dec_cost
+		complete_effect = {
+			log = "[GetDateText]: [Root.GetName]: Decision Complete RUS_Decision_Smuta_GAK_DEFYing_the_odds"
+			GAK = {
+				add_timed_idea = {
+					idea = GAK_DEFY_Boost
+					days = 15
+				}
+			}
+			hidden_effect = {
+				add_command_power = -30
+			}
+		}
+		ai_will_do = { 
+			factor = 125
+		}
+	}
+	RUS_Decision_Smuta_GAK_Rally_Donations = {
+
+		icon = GFX_decision_generic_assault
+
+		visible = {
+			has_completed_focus = GAK_wild_promises
+		}
+		available = {
+			set_temp_variable = { Y = 250 }
+			RUS_Smuta_ScriptedTrigger_Chaos_LessThanY = yes
+		}
+		custom_cost_trigger = {
+			set_temp_variable = { N = 15 }
+		}
+		days_remove = 20
+		custom_cost_text = GAK_Rally_Donations_dec_cost
+		complete_effect = {
+			log = "[GetDateText]: [Root.GetName]: Decision Complete RUS_Decision_Smuta_GAK_DEFYing_the_odds"
+			set_temp_variable = { Y = 0.25 }
+			RUS_Smuta_Supplies_Add_Y = yes
+			hidden_effect = {
+				set_temp_variable = { Y = 15 }
+				RUS_Smuta_Chaos_Add_Y = yes
+				add_popularity = {
+					ideology = communist
+					popularity = -0.01
+				}
+			}
+		}
+		ai_will_do = { 
+			factor = 125
+		}
+	}
+	RUS_Decision_Smuta_GAK_Absorb_Collabs = {
+
+		icon = GFX_decision_generic_assault
+
+		visible = {
+			has_completed_focus = GAK_meet_in_the_middle
+		}
+		available = {
+			set_temp_variable = { Y = 250 }
+			RUS_Smuta_ScriptedTrigger_Chaos_LessThanY = yes
+		}
+		days_remove = 30
+		cost = 25
+		complete_effect = {
+			log = "[GetDateText]: [Root.GetName]: Decision Complete RUS_Decision_Smuta_GAK_DEFYing_the_odds"
+			set_temp_variable = { Y = -15 }
+			RUS_Smuta_Chaos_Add_Y = yes
+				add_popularity = {
+					ideology = communist
+					popularity = -0.025
+				}
+			random_list = {
+     		50 = { } #get owned
+    		50 = { 
+				set_temp_variable = { Y = 0.1 }
+				RUS_Smuta_Supplies_Add_Y = yes 
+			}
+			}
+			hidden_effect = {
+				add_political_power = -25
+			}
+		}
+		ai_will_do = { 
+			factor = 125
+		}
+	}
+	RUS_Decision_Smuta_GAK_organize_tribunals = {
+
+		icon = GFX_decision_generic_assault
+
+		visible = {
+			has_completed_focus = GAK_justice_overdue
+		}
+		available = {
+			set_temp_variable = { Y = 250 }
+			RUS_Smuta_ScriptedTrigger_Chaos_LessThanY = yes
+		}
+		days_remove = 30
+		custom_cost_trigger = {
+			set_temp_variable = { N = 6 }
+		}
+		custom_cost_text = GAK_organize_tribunals_dec_cost
+		complete_effect = {
+			log = "[GetDateText]: [Root.GetName]: Decision Complete RUS_Decision_Smuta_GAK_DEFYing_the_odds"
+			set_temp_variable = { Y = -20 }
+			RUS_Smuta_Chaos_Add_Y = yes
+			add_stability = 0.025
+			set_temp_variable = { temp_econ_spending_amount = 0.005 }
+			econ_spend_money_once_effect_raw_money = yes
+			hidden_effect = {
+				set_temp_variable = { Y = -0.06 }
+				RUS_Smuta_Supplies_Add_Y = yes 
+			}
+		}
+		ai_will_do = { 
+			factor = 125
+		}
+	}
+	RUS_Decision_Smuta_GAK_organize_a_spectacle = {
+
+		icon = GFX_decision_generic_assault
+
+		visible = {
+			has_completed_focus = GAK_extreme_prejudice
+		}
+		available = {
+			set_temp_variable = { Y = 250 }
+			RUS_Smuta_ScriptedTrigger_Chaos_LessThanY = yes
+		}
+		days_remove = 30
+		cost = 25
+		complete_effect = {
+			log = "[GetDateText]: [Root.GetName]: Decision Complete RUS_Decision_Smuta_GAK_DEFYing_the_odds"
+			random_list = {
+				50 = {
+					country_event = { id = griffin_and_kryuger_smuta.1 hours = 12 }
+				}
+				35 = {
+					country_event = { id = griffin_and_kryuger_smuta.2 hours = 12 }
+				}
+				15 = {
+					country_event = { id = griffin_and_kryuger_smuta.3 hours = 12 }
+				}
+			}
+			hidden_effect = {
+				add_political_power = -25
+			}
+		}
+		ai_will_do = { 
+			factor = 125
+		}
+	}
+}

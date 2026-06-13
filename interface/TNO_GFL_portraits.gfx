@@ -1,0 +1,45 @@
+spriteTypes = {
+	## Portraits ##
+
+	# GAK
+	spriteType = {
+		name = "GFX_Portrait_GAK_Gentiane_Camus"
+		texturefile = "gfx/leaders/GAK/Portrait_GAK_Gentiane_Camus.png"
+	}
+	spriteType = {
+		name = "GFX_Portrait_GAK_Feodor_Kamolovich_Kamolov"
+		texturefile = "gfx/leaders/GAK/Portrait_GAK_Feodor_Kamolovich_Kamolov.png"
+	}
+	spriteType = {
+		name = "GFX_Portrait_GAK_Franklin"
+		texturefile = "gfx/leaders/GAK/Portrait_GAK_Franklin.png"
+	}
+	spriteType = {
+		name = "GFX_Portrait_GAK_Shi_Jun"
+		texturefile = "gfx/leaders/GAK/Portrait_GAK_Shi_Jun.png"
+	}
+	spriteType = {
+		name = "GFX_Portrait_GAK_Kawasaki"
+		texturefile = "gfx/leaders/GAK/Portrait_GAK_Kawasaki.png"
+	}
+	spriteType = {
+		name = "GFX_Portrait_GAK_Gentiane_Camus_small"
+		texturefile = "gfx/interface/ideas/ministers/GAK/GAK_minister_Gentiane_Camus.png"
+	}
+	spriteType = {
+		name = "GFX_Portrait_GAK_Feodor_Kamolovich_Kamolov_small"
+		texturefile = "gfx/interface/ideas/ministers/GAK/GAK_minister_Feodor_Kamolovich_Kamolov.png"
+	}
+	spriteType = {
+		name = "GFX_Portrait_GAK_Franklin_small"
+		texturefile = "gfx/interface/ideas/ministers/GAK/GAK_minister_Franklin.png"
+	}
+	spriteType = {
+		name = "GFX_Portrait_GAK_Shi_Jun_small"
+		texturefile = "gfx/interface/ideas/ministers/GAK/GAK_minister_Shi_Jun.png"
+	}
+	spriteType = {
+		name = "GFX_Portrait_GAK_Kawasaki_small"
+		texturefile = "gfx/interface/ideas/ministers/GAK/GAK_minister_Kawasaki.png"
+	}
+}

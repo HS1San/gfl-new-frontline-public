@@ -1,0 +1,52 @@
+GAK_debug_decisions = {
+	icon = GFX_decision_category_debug
+
+	allowed = {
+		original_tag = GAK
+	}
+
+	visible = {
+		is_debug = yes
+		is_ai = no
+	}
+
+	visible_when_empty = yes
+
+	priority = 1000
+}
+
+GAK_war_for_the_company_decisions = {
+	icon = GFX_decision_category_power_struggle
+
+	allowed = {
+		original_tag = GAK
+	}
+
+	visible = {
+		has_country_flag = GAK_war_for_the_company_active
+	}
+
+	scripted_gui = GAK_war_for_the_company
+
+	visible_when_empty = yes
+
+	priority = 200
+}
+
+GAK_iop_manufacturing_decisions = {
+	icon = GFX_decision_category_iop
+
+	allowed = {
+		original_tag = GAK
+	}
+
+	visible = {
+		has_country_flag = GAK_iop_manufacturing_active
+	}
+
+	scripted_gui = GAK_iop_manufacturing
+
+	visible_when_empty = yes
+
+	priority = 100
+}

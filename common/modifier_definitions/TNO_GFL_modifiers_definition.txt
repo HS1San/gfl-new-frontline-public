@@ -1,0 +1,6 @@
+GAK_iop_research_speed_factor = {
+	color_type = good
+	value_type = percentage
+	precision = 2
+	category = country
+}

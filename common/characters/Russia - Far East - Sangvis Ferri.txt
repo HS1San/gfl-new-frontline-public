@@ -1,0 +1,14 @@
+characters = {
+	SVF_elisa = {
+		name = SVF_elisa
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/JFT/Portrait_JFT_Jefuty.png"
+			}
+		}
+		country_leader = {
+			desc = SVF_elisa_desc
+			ideology = ultranationalism_subtype
+		}
+	}
+}

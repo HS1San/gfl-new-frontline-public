@@ -1,0 +1,659 @@
+PRD_debug_decisions = {
+	PRD_debug_load_pre_regional_tree = {
+		visible = {
+			NOT = { has_country_flag = PRD_pre_regional_tree }
+		}
+
+		complete_effect = {
+			log = "[GetDateText]: [Root.GetName]: Decision PRD_debug_load_pre_regional_tree"
+			PRD_clear_focus_tree = yes
+			set_country_flag = PRD_pre_regional_tree
+			mark_focus_tree_layout_dirty = yes
+		}
+
+		ai_will_do = {
+			base = 0
+		}
+	}
+	PRD_debug_load_regional_tree = {
+		visible = {
+			NOT = { has_country_flag = PRD_regional_tree }
+		}
+
+		complete_effect = {
+			log = "[GetDateText]: [Root.GetName]: Decision PRD_debug_load_regional_tree"
+			PRD_clear_focus_tree = yes
+			set_country_flag = PRD_regional_tree
+			mark_focus_tree_layout_dirty = yes
+		}
+
+		ai_will_do = {
+			base = 0
+		}
+	}
+	JFT_load_regional_tree = {
+		visible = {
+			NOT = { has_country_flag = JFT_load_regional_tree }
+		}
+
+		complete_effect = {
+			log = "[GetDateText]: [Root.GetName]: Decision JFT_load_regional_tree"
+			PRD_clear_focus_tree = yes
+			set_country_flag = JFT_regional_tree
+			mark_focus_tree_layout_dirty = yes
+		}
+
+		ai_will_do = {
+			base = 0
+		}
+	}
+	PRD_start_jefutys_insurgency = {
+		visible = {
+			NOT = { has_country_flag = PRD_jefuty_insurgency_active }
+		}
+
+		complete_effect = {
+			log = "[GetDateText]: [Root.GetName]: Decision JFT_load_regional_tree"
+			PRD_jefuty_insurgency_initial = yes
+		}
+
+		ai_will_do = {
+			base = 0
+		}
+	}
+}
+
+PRD_jefuty_insurgency_decisions = {
+	PRD_jefuty_insurgency_acquire_extra_base = {
+		icon = GFX_decision_generic_building_army_base
+
+		visible = {
+			
+		}
+
+		cost = 50
+		days_remove = 21
+
+		available = {
+			set_temp_variable = { temp_faction = 1 }
+			set_temp_variable = { temp_value = temp_faction:PRD_jefuty_insurgency_base_max }
+			PRD_jefuty_insurgency_base_less_than = yes
+		}
+
+		complete_effect = {
+			log = "[GetDateText]: [Root.GetName]: Decision PRD_jefuty_insurgency_acquire_extra_base"
+			add_stability = -0.05
+			add_war_support = -0.05
+		}
+		remove_effect = {
+			log = "[GetDateText]: [Root.GetName]: Decision remove PRD_jefuty_insurgency_acquire_extra_base"
+			set_temp_variable = { temp_faction = 1 }
+			set_temp_variable = { temp_value = 1 }
+			PRD_jefuty_insurgency_base_change = yes
+		}
+
+		ai_will_do = {
+			base = 10
+		}
+	}
+	PRD_jefuty_insurgency_build_base = {
+		icon = GFX_decision_generic_destroy_fort
+
+		visible = {
+			check_variable = { PRD_jefuty_insurgency_selected_state:PRD_jefuty_insurgency_faction_base = 0 }
+		}
+
+		cost = 25
+		days_remove = 14
+
+		available = {
+			set_temp_variable = { temp_faction = 1 }
+			set_temp_variable = { temp_state = PRD_jefuty_insurgency_selected_state }
+			PRD_has_neighboring_faction_base = yes
+		}
+
+		complete_effect = {
+			log = "[GetDateText]: [Root.GetName]: Decision PRD_jefuty_insurgency_build_base"
+			set_variable = { PRD_jefuty_insurgency_build_base_state = PRD_jefuty_insurgency_selected_state }
+		}
+		remove_effect = {
+			log = "[GetDateText]: [Root.GetName]: Decision remove PRD_jefuty_insurgency_build_base"
+			if = {
+				limit = {
+					check_variable = { PRD_jefuty_insurgency_build_base_state > 0 }
+				}
+				set_temp_variable = { temp_faction = 1 }
+				set_temp_variable = { temp_state = PRD_jefuty_insurgency_build_base_state }
+				PRD_jefuty_insurgency_faction_base_add = yes
+				clear_variable = PRD_jefuty_insurgency_build_base_state
+			}
+			else = {
+				effect_tooltip = {
+					set_temp_variable = { temp_faction = 1 }
+					set_temp_variable = { temp_state = PRD_jefuty_insurgency_selected_state }
+					PRD_jefuty_insurgency_faction_base_add = yes
+				}
+			}
+		}
+
+		ai_will_do = {
+			base = 10
+		}
+	}
+	PRD_jefuty_insurgency_dismantle_base = {
+		icon = GFX_decision_exfiltrate_state
+
+		visible = {
+			check_variable = { PRD_jefuty_insurgency_selected_state:PRD_jefuty_insurgency_faction_base = 1 }
+		}
+
+		custom_cost_text = decision_cost_10_cp
+		custom_cost_trigger = {
+			hidden_trigger = {
+				command_power > 9.99
+			}
+		}
+		days_remove = 14
+
+		complete_effect = {
+			log = "[GetDateText]: [Root.GetName]: Decision PRD_jefuty_insurgency_dismantle_base"
+			set_variable = { PRD_jefuty_insurgency_dismantle_base_state = PRD_jefuty_insurgency_selected_state }
+		}
+		remove_effect = {
+			log = "[GetDateText]: [Root.GetName]: Decision remove PRD_jefuty_insurgency_dismantle_base"
+			if = {
+				limit = {
+					check_variable = { PRD_jefuty_insurgency_dismantle_base_state > 0 }
+				}
+				set_temp_variable = { temp_state = PRD_jefuty_insurgency_dismantle_base_state }
+				PRD_jefuty_insurgency_faction_base_remove = yes
+				clear_variable = PRD_jefuty_insurgency_dismantle_base_state
+			}
+			else = {
+				effect_tooltip = {
+					set_temp_variable = { temp_state = PRD_jefuty_insurgency_selected_state }
+					PRD_jefuty_insurgency_faction_base_remove = yes
+				}
+			}
+		}
+
+		ai_will_do = {
+			base = 10
+		}
+	}
+	PRD_jefuty_insurgency_attack_enemy_base = {
+		icon = GFX_decision_generic_border_war
+
+		visible = {
+			OR = {
+				check_variable = { PRD_jefuty_insurgency_selected_state:PRD_jefuty_insurgency_faction_base = 2 }
+				check_variable = { PRD_jefuty_insurgency_selected_state:PRD_jefuty_insurgency_faction_base = 3 }
+			}
+		}
+
+		custom_cost_text = decision_cost_15_cp_25_pp
+		custom_cost_trigger = {
+			hidden_trigger = {
+				has_political_power > 24.99
+				command_power > 14.99
+			}
+		}
+		days_remove = 14
+
+		available = {
+			set_temp_variable = { temp_faction = 1 }
+			set_temp_variable = { temp_state = PRD_jefuty_insurgency_selected_state }
+			PRD_has_neighboring_faction_base = yes
+		}
+
+		complete_effect = {
+			log = "[GetDateText]: [Root.GetName]: Decision PRD_jefuty_insurgency_attack_enemy_base"
+			set_variable = { PRD_jefuty_insurgency_attack_enemy_base_state = PRD_jefuty_insurgency_selected_state }
+		}
+		remove_effect = {
+			log = "[GetDateText]: [Root.GetName]: Decision remove PRD_jefuty_insurgency_attack_enemy_base"
+			if = {
+				limit = {
+					check_variable = { PRD_jefuty_insurgency_attack_enemy_base > 0 }
+				}
+				set_temp_variable = { temp_state = PRD_jefuty_insurgency_attack_enemy_base }
+				PRD_jefuty_insurgency_faction_base_remove = yes
+				clear_variable = PRD_jefuty_insurgency_attack_enemy_base
+			}
+			else = {
+				effect_tooltip = {
+					set_temp_variable = { temp_state = PRD_jefuty_insurgency_selected_state }
+					PRD_jefuty_insurgency_faction_base_remove = yes
+				}
+			}
+		}
+
+		ai_will_do = {
+			base = 10
+		}
+	}
+	PRD_jefuty_insurgency_root_out_insurgency = {
+		icon = GFX_decision_generic_border_war
+
+		visible = {
+
+		}
+
+		custom_cost_text = decision_cost_5_cp_15_pp
+		custom_cost_trigger = {
+			hidden_trigger = {
+				has_political_power > 14.99
+				command_power > 4.99
+			}
+		}
+		days_remove = 14
+
+		available = {
+			divisions_in_state = {
+				state = var:PRD_jefuty_insurgency_selected_state
+				size > 4
+			}
+		}
+
+		complete_effect = {
+			log = "[GetDateText]: [Root.GetName]: Decision PRD_jefuty_insurgency_root_out_insurgency"
+			set_variable = { PRD_jefuty_insurgency_root_out_insurgency_state = PRD_jefuty_insurgency_selected_state }
+		}
+		remove_effect = {
+			log = "[GetDateText]: [Root.GetName]: Decision remove PRD_jefuty_insurgency_root_out_insurgency"
+			if = {
+				limit = {
+					check_variable = { PRD_jefuty_insurgency_root_out_insurgency_state > 0 }
+				}
+				set_temp_variable = { temp_faction = 1 }
+				set_temp_variable = { temp_value = 5 }
+				set_temp_variable = { temp_state = PRD_jefuty_insurgency_root_out_insurgency_state }
+				PRD_jefuty_insurgency_faction_strength_change = yes
+				clear_variable = PRD_jefuty_insurgency_root_out_insurgency_state
+			}
+			else = {
+				effect_tooltip = {
+					set_temp_variable = { temp_faction = 1 }
+					set_temp_variable = { temp_value = 5 }
+					set_temp_variable = { temp_state = PRD_jefuty_insurgency_selected_state }
+					PRD_jefuty_insurgency_faction_strength_change = yes
+				}
+			}
+		}
+
+		ai_will_do = {
+			base = 10
+		}
+	}
+	PRD_jefuty_insurgency_capture_batov = {
+		icon = GFX_decision_arrest
+
+		visible = {
+			
+		}
+
+		cost = 50
+		days_remove = 21
+
+		available = {
+			set_temp_variable = { temp_faction = 3 }
+			set_temp_variable = { temp_value = 15 }
+			PRD_jefuty_insurgency_total_strength_less_than = yes
+		}
+
+		complete_effect = {
+			log = "[GetDateText]: [Root.GetName]: Decision PRD_jefuty_insurgency_capture_batov"
+		}
+		remove_effect = {
+			log = "[GetDateText]: [Root.GetName]: Decision remove PRD_jefuty_insurgency_capture_batov"
+			custom_effect_tooltip = PRD_jefuty_insurgency_capture_batov_tt
+			country_event = { id = paradeus_regional.2 hours = 12 }
+		}
+
+		ai_will_do = {
+			base = 10
+		}
+	}
+	PRD_jefuty_insurgency_capture_jefuty = {
+		icon = GFX_decision_arrest
+
+		cost = 50
+		days_remove = 21
+
+		available = {
+			set_temp_variable = { temp_faction = 2 }
+			set_temp_variable = { temp_value = 15 }
+			PRD_jefuty_insurgency_total_strength_less_than = yes
+			has_country_flag = PRD_jefuty_insurgency_batov_captured
+		}
+
+		complete_effect = {
+			log = "[GetDateText]: [Root.GetName]: Decision PRD_jefuty_insurgency_capture_jefuty"
+		}
+		remove_effect = {
+			log = "[GetDateText]: [Root.GetName]: Decision remove PRD_jefuty_insurgency_capture_jefuty"
+			custom_effect_tooltip = PRD_jefuty_insurgency_capture_jefuty_tt
+			effect_tooltip = {
+				country_event = { id = paradeus_regional.3 hours = 12 }
+			}
+		}
+
+		ai_will_do = {
+			base = 10
+		}
+	}
+	PRD_jefuty_insurgency_increase_in_paradeus_strength = {
+		icon = GFX_decision_generic_prepare_civil_war
+
+		allowed = { always = no }
+
+		is_good = yes
+		days_mission_timeout = 7
+
+		available = {
+			hidden_trigger = { always = no }
+		}
+
+		cancel_trigger = {
+			has_country_flag = PRD_jefuty_insurgency_jefuty_captured
+			has_country_flag = PRD_jefuty_insurgency_batov_captured
+		}
+
+		timeout_effect = {
+			log = "[GetDateText]: [Root.GetName]: Decision timeout PRD_jefuty_insurgency_increase_in_paradeus_strength"
+			effect_tooltip = {
+				every_owned_state = {
+					limit = {
+						check_variable = { PRD_jefuty_insurgency_faction_base = 1 }
+					}
+					set_temp_variable = { temp_faction = 1 }
+					set_temp_variable = { temp_value = temp_faction:PRD_jefuty_insurgency_strength_weekly }
+					custom_effect_tooltip = PRD_jefuty_insurgency_increase_in_strength_good_tt
+				}
+			}
+			hidden_effect = {
+				for_each_loop = {
+					array = PRD_jefuty_insurgency_map_array
+
+					if = {
+						limit = {
+							check_variable = { v:PRD_jefuty_insurgency_faction_base = 1 }
+						}
+						set_temp_variable = { temp_faction = 1 }
+						set_temp_variable = { temp_value = temp_faction:PRD_jefuty_insurgency_strength_weekly }
+						set_temp_variable = { temp_state = v }
+						PRD_jefuty_insurgency_faction_strength_change = yes
+					}
+				}
+			}
+		}
+	}
+	PRD_jefuty_insurgency_increase_in_jefuty_strength = {
+		icon = GFX_decision_generic_prepare_civil_war
+
+		allowed = { always = no }
+
+		is_good = no
+		days_mission_timeout = 7
+
+		available = {
+			hidden_trigger = { always = no }
+		}
+
+		cancel_trigger = {
+			has_country_flag = PRD_jefuty_insurgency_jefuty_captured
+		}
+
+		timeout_effect = {
+			log = "[GetDateText]: [Root.GetName]: Decision timeout PRD_jefuty_insurgency_increase_in_jefuty_strength"
+			effect_tooltip = {
+				every_owned_state = {
+					limit = {
+						check_variable = { PRD_jefuty_insurgency_faction_base = 2 }
+					}
+					set_temp_variable = { temp_faction = 2 }
+					set_temp_variable = { temp_value = temp_faction:PRD_jefuty_insurgency_strength_weekly }
+					custom_effect_tooltip = PRD_jefuty_insurgency_increase_in_strength_bad_tt
+				}
+			}
+			hidden_effect = {
+				for_each_loop = {
+					array = PRD_jefuty_insurgency_map_array
+
+					if = {
+						limit = {
+							check_variable = { v:PRD_jefuty_insurgency_faction_base = 2 }
+						}
+						set_temp_variable = { temp_faction_1 = 2 }
+						set_temp_variable = { temp_faction_2 = 1 }
+						set_temp_variable = { temp_value = temp_faction:PRD_jefuty_insurgency_strength_weekly }
+						set_temp_variable = { temp_state = v }
+						PRD_jefuty_insurgency_faction_strength_transfer_change = yes
+					}
+				}
+			}
+		}
+	}
+	PRD_jefuty_insurgency_increase_in_batov_strength = {
+		icon = GFX_decision_generic_prepare_civil_war
+	
+		allowed = { always = no }
+
+		is_good = no
+		days_mission_timeout = 7
+
+		available = {
+			hidden_trigger = { always = no }
+		}
+
+		cancel_trigger = {
+			has_country_flag = PRD_jefuty_insurgency_batov_captured
+		}
+
+		timeout_effect = {
+			log = "[GetDateText]: [Root.GetName]: Decision timeout PRD_jefuty_insurgency_increase_in_batov_strength"
+			effect_tooltip = {
+				every_owned_state = {
+					limit = {
+						check_variable = { PRD_jefuty_insurgency_faction_base = 3 }
+					}
+					set_temp_variable = { temp_faction = 3 }
+					set_temp_variable = { temp_value = temp_faction:PRD_jefuty_insurgency_strength_weekly }
+					custom_effect_tooltip = PRD_jefuty_insurgency_increase_in_strength_bad_tt
+				}
+			}
+			hidden_effect = {
+				for_each_loop = {
+					array = PRD_jefuty_insurgency_map_array
+
+					if = {
+						limit = {
+							check_variable = { v:PRD_jefuty_insurgency_faction_base = 3 }
+						}
+						set_temp_variable = { temp_faction_1 = 3 }
+						set_temp_variable = { temp_faction_2 = 1 }
+						set_temp_variable = { temp_value = temp_faction:PRD_jefuty_insurgency_strength_weekly }
+						set_temp_variable = { temp_state = v }
+						PRD_jefuty_insurgency_faction_strength_transfer_change = yes
+					}
+				}
+			}
+		}
+	}
+	PRD_jefuty_insurgency_put_down_the_insurgency = {
+		icon = GFX_decision_revolt
+
+		allowed = { always = no }
+
+		is_good = no
+		days_mission_timeout = 300
+
+		available = {
+			has_country_flag = PRD_jefuty_insurgency_jefuty_captured
+			has_country_flag = PRD_jefuty_insurgency_batov_captured
+		}
+
+		complete_effect = {
+			log = "[GetDateText]: [Root.GetName]: Decision timeout PRD_jefuty_insurgency_put_down_the_insurgency"
+			custom_effect_tooltip = PRD_jefuty_insurgency_put_down_the_insurgency_tt
+			clr_country_flag = PRD_jefuty_insurgency_active
+		}
+		timeout_effect = {
+			log = "[GetDateText]: [Root.GetName]: Decision timeout PRD_jefuty_insurgency_put_down_the_insurgency"
+			custom_effect_tooltip = PRD_jefuty_insurgency_put_down_the_insurgency_tt_timeout
+			country_event = { id = paradeus_regional.4 hours = 12 }
+			clr_country_flag = PRD_jefuty_insurgency_active
+		}
+	}
+}
+
+PRD_relic_decisions = {
+	PRD_acquire_relic_component = {
+		icon = GFX_decision_generic_industry
+
+		cost = 15
+		days_re_enable = 60
+		days_remove = 30
+
+		modifier = {
+			production_speed_buildings_factor = -0.10
+		}
+
+		complete_effect = {
+			log = "[GetDateText]: [Root.GetName]: Decision PRD_acquire_relic_component"
+			set_temp_variable = { temp_month_income_spent = 3 }
+			econ_spend_money_once_effect_month_income = yes
+		}
+		remove_effect = {
+			log = "[GetDateText]: [Root.GetName]: Decision remove PRD_acquire_relic_component"
+			set_temp_variable = { temp_value = 1 }
+			PRD_relic_component_change = yes
+		}
+
+		ai_will_do = {
+			base = 10
+		}
+	}
+	PRD_develop_nyto_equipment = {
+		icon = GFX_decision_generic_industry
+
+		available = {
+			set_temp_variable = { temp_value = 1 }
+			PRD_relic_component_at_least = yes
+		}
+
+		cost = 25
+		days_remove = 10
+
+		modifier = {
+			industrial_capacity_factory = -0.15
+		}
+
+		complete_effect = {
+			log = "[GetDateText]: [Root.GetName]: Decision PRD_develop_nyto_equipment"
+			set_temp_variable = { temp_value = -1 }
+			PRD_relic_component_change = yes
+		}
+		remove_effect = {
+			log = "[GetDateText]: [Root.GetName]: Decision remove PRD_develop_nyto_equipment"
+			add_equipment_to_stockpile = { type = nyto_equipment amount = 50 }
+		}
+
+		ai_will_do = {
+			base = 10
+		}
+	}
+	PRD_develop_strelet_equipment = {
+		icon = GFX_decision_generic_industry
+
+		available = {
+			set_temp_variable = { temp_value = 1 }
+			PRD_relic_component_at_least = yes
+		}
+
+		cost = 25
+		days_remove = 10
+
+		modifier = {
+			industrial_capacity_factory = -0.15
+		}
+
+		complete_effect = {
+			log = "[GetDateText]: [Root.GetName]: Decision PRD_develop_strelet_equipment"
+			set_temp_variable = { temp_value = -1 }
+			PRD_relic_component_change = yes
+		}
+		remove_effect = {
+			log = "[GetDateText]: [Root.GetName]: Decision remove PRD_develop_strelet_equipment"
+			add_equipment_to_stockpile = { type = strelet_equipment amount = 200 }
+		}
+
+		ai_will_do = {
+			base = 10
+		}
+	}
+	PRD_sell_off_relic_component = {
+		icon = GFX_decision_generic_industry
+
+		visible = {
+			has_completed_focus = PRD_selling_off_the_useless_relics
+		}
+
+		available = {
+			set_temp_variable = { temp_value = 1 }
+			PRD_relic_component_at_least = yes
+		}
+
+		cost = 25
+		days_remove = 10
+
+		complete_effect = {
+			log = "[GetDateText]: [Root.GetName]: Decision PRD_sell_off_relic_component"
+			set_temp_variable = { temp_value = -1 }
+			PRD_relic_component_change = yes
+		}
+		remove_effect = {
+			log = "[GetDateText]: [Root.GetName]: Decision remove PRD_sell_off_relic_component"
+			if = {
+				limit = { has_completed_focus = PRD_our_relics_our_market }
+				set_temp_variable = { temp_month_income_gained = 4 }
+				econ_money_reserves_change_month_income = yes
+			}
+			else = {
+				set_temp_variable = { temp_month_income_gained = 2 }
+				econ_money_reserves_change_month_income = yes
+			}
+		}
+
+		ai_will_do = {
+			base = 1
+		}
+	}
+}
+
+PRD_tech_development_decisions = {
+	PRD_tech_development_reduce_resource_production = {
+		visible = {
+		}
+
+		complete_effect = {
+			log = "[GetDateText]: [Root.GetName]: Decision PRD_tech_development_reduce_resource_production"
+		}
+
+		ai_will_do = {
+			base = 0
+		}
+	}
+	PRD_tech_development_increase_resource_production = {
+		visible = {
+		}
+
+		complete_effect = {
+			log = "[GetDateText]: [Root.GetName]: Decision PRD_tech_development_increase_resource_production"
+		}
+
+		ai_will_do = {
+			base = 0
+		}
+	}
+}

@@ -1,0 +1,52 @@
+﻿division_template = {
+	name = "Nyto Division"	
+	division_names_group = PRD_NYT_01
+
+	regiments = {
+		nyto = { x = 0 y = 0 }
+		nyto = { x = 0 y = 1 }
+   		nyto = { x = 0 y = 2 }
+	}
+	support = {
+	}
+}
+
+division_template = {
+	name = "Strelet Division"	
+	division_names_group = PRD_STR_01
+
+	regiments = {
+		strelet = { x = 0 y = 0 }
+		strelet = { x = 0 y = 1 }
+   		strelet = { x = 0 y = 2 }
+		strelet = { x = 1 y = 0 }
+		strelet = { x = 1 y = 1 }
+   		strelet = { x = 1 y = 2 }
+	}
+	support = {
+	}
+}
+
+units = {
+	division = {
+		division_name = {
+			is_name_ordered = yes
+			name_order = 1
+		}
+		location = 1684
+		division_template = "Nyto Division"
+		start_experience_factor = 0.5
+		start_equipment_factor = 1
+	}
+	division = {
+		division_name = {
+			is_name_ordered = yes
+			name_order = 1
+		}
+		location = 1684
+		division_template = "Strelet Division"
+		start_experience_factor = 0.5
+		start_equipment_factor = 1
+	}
+}
+

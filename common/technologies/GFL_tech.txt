@@ -1,0 +1,272 @@
+technologies = {
+	nyto_tech = {
+		allow = { always = no }
+
+		research_cost = 1
+
+		enable_equipments = {
+			nyto_equipment_1
+		}
+		enable_subunits = {
+			nyto
+		}
+	}
+
+	strelet_tech = {
+		allow = { always = no }
+
+		research_cost = 1
+
+		enable_equipments = {
+			strelet_equipment_1
+		}
+		enable_subunits = {
+			strelet
+		}
+	}
+
+	tech_first_gen_frame = {
+		allow = { always = no }
+
+		research_cost = 1
+
+		enable_equipments = {
+			tactical_doll_equipment_1
+		}
+		enable_subunits = {
+			tactical_doll
+		}
+	}
+	tech_second_gen_frame = {
+		allow = { always = no }
+
+		research_cost = 1
+
+		enable_equipments = {
+			tactical_doll_equipment_2
+		}
+	}
+	tech_third_gen_frame = {
+		allow = { always = no }
+
+		research_cost = 1
+
+		enable_equipments = {
+			tactical_doll_equipment_3
+		}
+	}
+	tech_cold_weather_upgrades = {
+		allow = { always = no }
+
+		research_cost = 1
+
+		tactical_doll = {
+			acclimatization_cold_climate_gain_factor = 0.10
+		}
+	}
+	tech_extreme_environment_upgrades = {
+		allow = { always = no }
+
+		research_cost = 1
+
+		tactical_doll = {
+			mountain = {
+				attack = 0.05
+				movement = 0.05
+			}
+			jungle = {
+				attack = 0.05
+				movement = 0.05
+			}
+			marsh = {
+				attack = 0.05
+				movement = 0.05
+			}
+		}
+	}
+	tech_desert_upgrades = {
+		allow = { always = no }
+
+		research_cost = 1
+
+		tactical_doll = {
+			acclimatization_hot_climate_gain_factor = 0.10
+			desert = {
+				attack = 0.05
+				movement = 0.05
+			}
+		}
+	}
+	tech_zener_link_extensions = {
+		allow = { always = no }
+
+		research_cost = 1
+
+		tactical_doll = {
+			initiative = 0.10
+		}
+	}
+	tech_zener_net = {
+		allow = { always = no }
+
+		research_cost = 1
+
+		tactical_doll = {
+			initiative = 0.10
+		}
+	}
+	tech_zener_web = {
+		allow = { always = no }
+
+		research_cost = 1
+
+		tactical_doll = {
+			initiative = 0.10
+		}
+	}
+	tech_dummy_links = {
+		allow = { always = no }
+
+		research_cost = 1
+
+		tactical_doll = {
+			default_morale = 0.20
+		}
+	}
+	tech_smart_links = {
+		allow = { always = no }
+
+		research_cost = 1
+
+		tactical_doll = {
+			default_morale = 0.20
+		}
+	}
+	tech_weapon_imprints = {
+		allow = { always = no }
+
+		research_cost = 1
+
+		tactical_doll = {
+			soft_attack = 0.10
+			hard_attack = 0.05
+			breakthrough = 0.05
+		}
+	}
+	tech_secondary_imprints = {
+		allow = { always = no }
+
+		research_cost = 1
+
+		tactical_doll = {
+			soft_attack = 0.10
+		}
+	}
+	tech_heavy_weapon_imprints = {
+		allow = { always = no }
+
+		research_cost = 1
+
+		tactical_doll = {
+			hard_attack = 0.10
+			breakthrough = 0.05
+		}
+	}
+	tech_heavy_ordnance_corps = {
+		allow = { always = no }
+
+		research_cost = 1
+
+		enable_equipments = {
+			heavy_ordnance_corps_equipment_1
+		}
+		enable_subunits = {
+			heavy_ordnance_corps_support
+			heavy_ordnance_corps
+		}
+	}
+	tech_independent_combat_protocols = {
+		allow = { always = no }
+
+		research_cost = 1
+
+		tactical_doll = {
+			casualty_trickleback = 0.05
+			supply_consumption_factor = -0.05
+		}
+	}
+	tech_self_repair_kits = {
+		allow = { always = no }
+
+		research_cost = 1
+
+		tactical_doll = {
+			casualty_trickleback = 0.05
+			supply_consumption_factor = -0.05
+		}
+	}
+	tech_doll_to_doll_imprints = {
+		allow = { always = no }
+
+		research_cost = 1
+
+		tactical_doll = {
+			casualty_trickleback = 0.10
+			supply_consumption_factor = -0.10
+		}
+	}
+	tech_grey_box = {
+		allow = { always = no }
+
+		research_cost = 1
+
+		tactical_doll = {
+			experience_loss_factor = -0.10
+		}
+	}
+	tech_built_in_black_box = {
+		allow = { always = no }
+
+		research_cost = 1
+
+		tactical_doll = {
+			experience_loss_factor = -0.10
+		}
+	}
+	tech_zener_net_black_box = {
+		allow = { always = no }
+
+		research_cost = 1
+
+		tactical_doll = {
+			experience_loss_factor = -0.10
+		}
+	}
+	tech_hardened_internals = {
+		allow = { always = no }
+
+		research_cost = 1
+
+		tactical_doll = {
+			defense = 0.05
+		}
+	}
+	tech_subdermal_armor = {
+		allow = { always = no }
+
+		research_cost = 1
+
+		tactical_doll = {
+			defense = 0.05
+		}
+	}
+	tech_combat_synth_skin = {
+		allow = { always = no }
+
+		research_cost = 1
+
+		tactical_doll = {
+			defense = 0.05
+		}
+	}
+}

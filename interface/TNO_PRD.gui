@@ -1,0 +1,260 @@
+guiTypes = {
+	containerWindowType = {
+		name = "PRD_jefuty_insurgency_container"
+		position = { x = 0 y = 0 }
+		size = { width = 482 height = 750 }
+
+		containerWindowType = {
+			name = "PRD_jefuty_insurgency_top_container"
+			position = { x = 11 y = -6 }
+			size = { width = 482 height = 50 }
+
+			iconType = {
+				name = "PRD_jefuty_insurgency_top_bg"
+				spriteType = GFX_OMS_insurgency_top_bar_bg
+			}
+			instantTextBoxType = {
+				name = "PRD_jefuty_insurgency_top_strength_title"
+				position = { x = 0 y = 8 }
+				font = aldrich_24_outline
+				text = PRD_jefuty_insurgency_top_strength_title
+				maxWidth = 345
+				maxHeight = 20
+				format = center
+			}
+			iconType = {
+				name = "PRD_jefuty_insurgency_batov_top_strength_bar"
+				position = { x = 0 y = 37 }
+				spriteType = GFX_OMS_insurgency_top_bar_strength_bar
+			}
+			iconType = {
+				name = "PRD_jefuty_insurgency_jefuty_top_strength_bar"
+				position = { x = 0 y = 37 }
+				spriteType = GFX_PRD_jefuty_insurgency_jefuty_top_strength_bar
+				pdx_tooltip = PRD_jefuty_insurgency_top_strength_bar_tt
+			}
+			instantTextBoxType = {
+				name = "PRD_jefuty_insurgency_top_base_title"
+				position = { x = 343 y = 8 }
+				font = aldrich_24_outline
+				text = PRD_jefuty_insurgency_top_base_title
+				maxWidth = 139
+				maxHeight = 40
+				format = center
+				pdx_tooltip = PRD_jefuty_insurgency_top_base_text_tt
+			}
+			instantTextBoxType = {
+				name = "PRD_jefuty_insurgency_top_base_text"
+				position = { x = 343 y = 40 }
+				font = "aldrich_48_outline"
+				text = "[?1.PRD_jefuty_insurgency_base_available|Y0]"
+				maxWidth = 139
+				maxHeight = 50
+				format = center
+				pdx_tooltip = PRD_jefuty_insurgency_top_base_text_tt
+			}
+		}
+
+		containerWindowType = {
+			name = "PRD_jefuty_insurgency_action_container"
+
+			buttonType = {
+				name = "OMS_army_button"
+				position = { x = 442 y = 188 }
+				spriteType = GFX_blank
+				pdx_tooltip = OMS_army_button_tt
+			}
+			buttonType = {
+				name = "OMS_ISD_button"
+				position = { x = 442 y = 108 }
+				spriteType = GFX_blank
+				pdx_tooltip = OMS_ISD_button_tt
+			}
+		}
+
+		containerWindowType = {
+			name = "PRD_jefuty_insurgency_map_container"
+			position = { x = 16 y = 102 }
+			size = { width = 462 height = 506 }
+
+			gridboxtype = {
+				name = "PRD_jefuty_insurgency_map_grid"
+				slotsize = { width = 0 height = 0 }
+			}
+		}
+
+		instantTextBoxType = {
+			name = "PRD_jefuty_insurgency_selected_state_text"
+			position = { x = 21 y = 626 }
+			font = aldrich_22_outline
+			text = PRD_jefuty_insurgency_selected_state_text
+			maxWidth = 462
+			maxHeight = 46
+			format = center
+		}
+
+		buttonType = {
+			name = "PRD_jefuty_insurgency_debug_button"
+			position = { x = -999 y = -999 }
+			spriteType = GFX_blank
+			shortcut = shift+c
+		}
+	}
+
+	containerWindowType = {
+		name = "PRD_jefuty_insurgency_map_entry"
+
+		iconType = {
+			name = "PRD_jefuty_insurgency_map_select_icon"
+			spriteType = GFX_PRD_jefuty_insurgency_map_fill_403
+			alwaystransparent = yes
+		}
+		buttonType = {
+			name = "PRD_jefuty_insurgency_map_button"
+			spriteType = GFX_PRD_jefuty_insurgency_map_fill_403
+			pdx_tooltip = PRD_jefuty_insurgency_map_icon_tt
+		}
+		iconType = {
+			name = "PRD_jefuty_insurgency_map_icon"
+			spriteType = GFX_PRD_jefuty_insurgency_map_fill_403
+			alwaystransparent = yes
+		}
+	}
+
+	containerWindowType = {
+		name = "PRD_tech_development_container"
+		position = { x = 0 y = 0 }
+		size = { width = 482 height = 500 }
+
+		instantTextBoxType = {
+			name = "PRD_tech_development_title"
+			position = { x = 0 y = 30 }
+			font = aldrich_22_outline
+			text = PRD_tech_development_title
+			maxWidth = 462
+			maxHeight = 46
+			format = center
+		}
+
+		instantTextBoxType = {
+			name = "PRD_tech_development_production_text"
+			position = { x = 0 y = 75 }
+			font = aldrich_18_outline
+			text = PRD_tech_development_production_text
+			maxWidth = 462
+			maxHeight = 46
+			format = center
+		}
+
+		iconType = {
+			name = "PRD_tech_development_faction_logo"
+			position = { x = 175 y = 150 }
+			spriteType = GFX_PRD_No_Dissidents
+		}
+		instantTextBoxType = {
+			name = "PRD_tech_development_faction_logo_text"
+			position = { x = 0 y = 175 }
+			font = aldrich_18_outline
+			text = PRD_tech_development_faction_logo_text
+			maxWidth = 462
+			maxHeight = 46
+			format = center
+		}
+
+		buttonType = {
+			name = "PRD_tech_development_open_production_button"
+			position = { x = 125 y = 300 }
+			spriteType = GFX_diplo_actions_bg
+			buttonFont = aldrich_18_outline
+			text = PRD_tech_development_open_production_button_text
+		}
+		buttonType = {
+			name = "PRD_tech_development_open_research_button"
+			position = { x = 125 y = 350 }
+			spriteType = GFX_diplo_actions_bg
+			buttonFont = aldrich_18_outline
+			text = PRD_tech_development_open_research_button_text
+		}
+	}
+
+	containerWindowType = {
+		name = "PRD_tech_development_research_container"
+		position = { x = 800 y = 200 }
+		size = { width = 650 height = 650 }
+
+		background = {
+			name = "PRD_tech_development_research_bg"
+			spriteType = GFX_tiled_bg
+		}
+
+		buttonType = {
+			name = "PRD_tech_development_research_tech_button"
+			position = { x = 25 y = 50 }
+			spriteType = GFX_diplo_actions_bg
+			buttonFont = aldrich_18_outline
+			text = PRD_tech_development_research_tech_button_text
+		}
+		instantTextBoxType = {
+			name = "PRD_tech_development_research_info_text"
+			position = { x = 25 y = 100 }
+			font = aldrich_18_outline
+			text = PRD_tech_development_research_info_text
+			maxWidth = 462
+			maxHeight = 46
+			format = left
+		}
+
+		containerWindowType = {
+			name = "PRD_tech_development_research_tech_grid_container"
+			position = { x = 300 y = 100 }
+			size = { width = 300 height = 450 }
+			verticalScrollbar = "right_vertical_slider"
+
+			background = {
+				name = "PRD_tech_development_research_tech_grid_bg"
+			}
+
+			gridboxType = {
+				name = "PRD_tech_development_research_tech_grid"
+				position = { x = 150 y = 25 }
+				slotsize = { width = 250 height = 150 }
+				add_horizontal = no
+			}
+		}
+
+		instantTextBoxType = {
+			name = "PRD_tech_development_research_resource_text"
+			position = { x = 25 y = 550 }
+			font = aldrich_18_outline
+			text = PRD_tech_development_research_resource_text
+			maxWidth = 462
+			maxHeight = 46
+			format = left
+		}
+	}
+
+	containerWindowType = {
+		name = "PRD_tech_development_research_tech_entry"
+
+		iconType = {
+			name = "PRD_tech_development_research_tech_researched_bg"
+			position = { x = 0 y = 0 }
+			spriteType = GFX_technology_researched_item_bg
+		}
+		iconType = {
+			name = "PRD_tech_development_research_tech_available_bg"
+			position = { x = 0 y = 0 }
+			spriteType = GFX_technology_available_item_bg
+		}
+		iconType = {
+			name = "PRD_tech_development_research_tech_unavailable_bg"
+			position = { x = 0 y = 0 }
+			spriteType = GFX_technology_unavailable_item_bg
+		}
+		buttonType = {
+			name = "PRD_tech_development_research_tech_icon"
+			position = { x = 0 y = 0 }
+			spriteType = GFX_PRD_tech_development_tech_1
+		}
+	}
+}

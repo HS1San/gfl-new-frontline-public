@@ -1,0 +1,42 @@
+spriteTypes = {
+	spriteType = {
+		name = "GFX_report_event_captured_batov"
+		texturefile = "gfx/event_pictures/report_event_captured_batov.png"
+	}
+	spriteType = {
+		name = "GFX_report_event_griffin"
+		texturefile = "gfx/event_pictures/report_event_griffin.png"
+	}
+	spriteType = {
+		name = "GFX_report_event_griffin_and_kryuger"
+		texturefile = "gfx/event_pictures/report_event_griffin_and_kryuger.png"
+	}
+	spriteType = {
+		name = "GFX_report_event_griffin_and_kryuger_logo"
+		texturefile = "gfx/event_pictures/report_event_griffin_and_kryuger_logo.png"
+	}
+	spriteType = {
+		name = "GFX_report_event_griffin_lyons_mirror_stage"
+		texturefile = "gfx/event_pictures/report_event_griffin_lyons_mirror_stage.png"
+	}
+	spriteType = {
+		name = "GFX_report_event_jefuty"
+		texturefile = "gfx/event_pictures/report_event_jefuty.png"
+	}
+	spriteType = {
+		name = "GFX_report_event_kryuger_solemn"
+		texturefile = "gfx/event_pictures/report_event_kryuger_solemn.png"
+	}
+	spriteType = {
+		name = "GFX_report_event_mp40"
+		texturefile = "gfx/event_pictures/report_event_mp40.png"
+	}
+	spriteType = {
+		name = "GFX_report_event_nyto_1"
+		texturefile = "gfx/event_pictures/report_event_nyto_1.png"
+	}
+	spriteType = {
+		name = "GFX_report_event_nyto_2"
+		texturefile = "gfx/event_pictures/report_event_nyto_2.png"
+	}
+}

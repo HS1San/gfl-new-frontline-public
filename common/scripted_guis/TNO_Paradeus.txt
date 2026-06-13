@@ -1,0 +1,185 @@
+scripted_gui = {
+	PRD_jefuty_insurgency = {
+		context_type = decision_category
+		window_name = "PRD_jefuty_insurgency_container"
+		dirty = show_PRD_jefuty_insurgency
+
+		visible = {
+			always = yes
+		}
+
+		dynamic_lists = {
+			PRD_jefuty_insurgency_map_grid = {
+				array = PRD_jefuty_insurgency_map_array
+				index = PRD_jefuty_insurgency_map_index
+				change_scope = yes
+				entry_container = PRD_jefuty_insurgency_map_entry
+			}
+		}
+
+		effects = {
+			PRD_jefuty_insurgency_map_button_click = {
+				set_variable = { PRD.PRD_jefuty_insurgency_selected_state = v }
+				add_to_variable = { PRD.show_PRD_jefuty_insurgency = 1 }
+			}
+			PRD_jefuty_insurgency_debug_button_click = {
+				for_each_loop = {
+					array = PRD_jefuty_insurgency_map_array
+
+					if = {
+						limit = {
+							set_temp_variable = { temp_highest_faction = v:PRD_jefuty_insurgency_faction_array^0 }
+							check_variable = { temp_highest_faction:PRD_jefuty_insurgency_faction_strength@var:v > 95 }
+						}
+						add_to_variable = { v:ai_faction = 1 }
+
+						if = {
+							limit = {
+								check_variable = { v:ai_faction > v:PRD_jefuty_insurgency_faction_array^num }
+							}
+							set_variable = { v:ai_faction = 1 }
+						}
+					}
+
+					randomize_variable = { var = ai_percent distribution = uniform min = 8 max = 10 }
+					round_variable = ai_percent
+
+					set_temp_variable = { temp_state = v }
+					set_temp_variable = { temp_faction = v:ai_faction }
+					set_temp_variable = { temp_value = ai_percent }
+					PRD_jefuty_insurgency_faction_strength_change = yes
+				}
+
+				add_to_variable = { PRD.show_PRD_jefuty_insurgency = 1 }
+			}
+		}
+
+		triggers = {
+			PRD_jefuty_insurgency_map_select_icon_visible = {
+				check_variable = { v = PRD.PRD_jefuty_insurgency_selected_state }
+			}
+		}
+
+		properties = {
+			PRD_jefuty_insurgency_batov_top_strength_bar = {
+				frame = 3.PRD_jefuty_insurgency_total_strength_frame
+			}
+			PRD_jefuty_insurgency_jefuty_top_strength_bar = {
+				frame = 2.PRD_jefuty_insurgency_total_strength_frame
+			}
+			PRD_jefuty_insurgency_map_select_icon = {
+				image = "GFX_OMS_insurgency_map_state_[?v]_selected"
+				x = PRD_jefuty_insurgency_map_x3
+				y = PRD_jefuty_insurgency_map_y3
+			}
+			PRD_jefuty_insurgency_map_button = {
+				image = "GFX_PRD_jefuty_insurgency_map_[?v]"
+				x = PRD_jefuty_insurgency_map_x
+				y = PRD_jefuty_insurgency_map_y2
+			}
+			PRD_jefuty_insurgency_map_icon = {
+				frame = PRD_jefuty_insurgency_map_frame
+				image = "GFX_PRD_jefuty_insurgency_map_fill_[?v]"
+				x = PRD_jefuty_insurgency_map_x
+				y = PRD_jefuty_insurgency_map_y
+			}
+		}
+	}
+
+	PRD_tech_development = {
+		context_type = decision_category
+		window_name = "PRD_tech_development_container"
+		dirty = show_PRD_tech_development
+
+		visible = {
+			always = yes
+		}
+
+		effects = {
+			PRD_tech_development_open_production_button_click = {
+				if = {
+					limit = {
+						check_variable = { show_PRD_tech_development_research > 0 }
+					}
+					clear_variable = show_PRD_tech_development_research
+				}
+				else = {
+					set_variable = { show_PRD_tech_development_research = 1 }
+				}
+			}
+			PRD_tech_development_open_research_button_click = {
+				if = {
+					limit = {
+						check_variable = { show_PRD_tech_development_research > 0 }
+					}
+					clear_variable = show_PRD_tech_development_research
+				}
+				else = {
+					set_variable = { show_PRD_tech_development_research = 1 }
+				}
+			}
+		}
+	}
+
+	PRD_tech_development_research = {
+		window_name = "PRD_tech_development_research_container"
+		dirty = show_PRD_tech_development_research
+
+		visible = {
+			check_variable = { show_PRD_tech_development_research > 0 }
+		}
+
+		dynamic_lists = {
+			PRD_tech_development_research_tech_grid = {
+				array = PRD_tech_development_research_tech_array
+				index = PRD_tech_development_research_tech_index
+				change_scope = yes
+				entry_container = PRD_tech_development_research_tech_entry
+			}
+		}
+
+		triggers = {
+			PRD_tech_development_research_tech_researched_bg_visible = {
+				check_variable = { PRD_tech_development_research_tech_status = 3 }
+			}
+			PRD_tech_development_research_tech_available_bg_visible = {
+				check_variable = { PRD_tech_development_research_tech_status = 2 }
+			}
+			PRD_tech_development_research_tech_unavailable_bg_visible = {
+				check_variable = { PRD_tech_development_research_tech_status = 1 }
+			}
+		}
+
+		effects = {
+			PRD_tech_development_research_tech_button_click = {
+				set_variable = { PRD_tech_development_research_tech_selected:PRD_tech_development_research_tech_status = 3 }
+				add_to_variable = { show_PRD_tech_development_research = 1 }
+			}
+			PRD_tech_development_research_tech_icon_click = {
+				for_each_loop = {
+					array = PRD.PRD_tech_development_research_tech_array
+					value = v1
+
+					if = {
+						limit = {
+							check_variable = { v1:PRD_tech_development_research_tech_status = 2 }
+						}
+						set_variable = { v1:PRD_tech_development_research_tech_status = 1 }
+					}
+				}
+
+				set_variable = { PRD_tech_development_research_tech_status = 2 }
+
+				set_variable = { PRD.PRD_tech_development_research_tech_selected = v }
+
+				add_to_variable = { PRD.show_PRD_tech_development_research = 1 }
+			}
+		}
+
+		properties = {
+			PRD_tech_development_research_tech_icon = {
+				image = "GFX_PRD_tech_development_tech_[?v]"
+			}
+		}
+	}
+}

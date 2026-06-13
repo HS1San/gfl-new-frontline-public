@@ -1,0 +1,334 @@
+ideas = {
+	country = {
+		PRD_collapse_technology_research_1 = {
+			name = PRD_collapse_technology_research
+			on_add = { log = "[GetDateText]: [Root.GetName]: add idea PRD_collapse_technology_research_1" }
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			picture = PRD_collapse_technology_research
+			modifier = {
+				army_attack_factor = 0.10
+				research_speed_factor = 0.05
+			}
+		}
+		PRD_collapse_technology_research_2 = {
+			name = PRD_collapse_technology_research
+			on_add = { log = "[GetDateText]: [Root.GetName]: add idea PRD_collapse_technology_research_2" }
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			picture = PRD_collapse_technology_research
+			modifier = {
+				army_attack_factor = 0.20
+				research_speed_factor = 0.10
+			}
+		}
+		PRD_delicate_military_situation = {
+			on_add = { log = "[GetDateText]: [Root.GetName]: add idea PRD_delicate_military_situation" }
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			picture = GBE_militia_based_army
+			modifier = {
+				army_attack_factor = -0.25
+				army_cost_modifier = -0.30
+				army_defence_factor = -0.25
+				attrition = 0.10
+				max_planning = -0.10
+				special_forces_attack_factor = 0.10
+				special_forces_defence_factor = 0.10
+			}
+		}
+		PRD_underground_facilities_1 = {
+			name = PRD_underground_facilities
+			on_add = { log = "[GetDateText]: [Root.GetName]: add idea PRD_underground_facilities_1" }
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			picture = generic_planned_economy
+			modifier = {
+				industry_air_damage_factor = -0.25
+				production_speed_buildings_factor = 0.05
+			}
+		}
+		PRD_underground_facilities_2 = {
+			name = PRD_underground_facilities
+			on_add = { log = "[GetDateText]: [Root.GetName]: add idea PRD_underground_facilities_2" }
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			picture = generic_planned_economy
+			modifier = {
+				industry_air_damage_factor = -0.50
+				production_speed_buildings_factor = 0.10
+			}
+		}
+		PRD_underground_facilities_3 = {
+			name = PRD_underground_facilities
+			on_add = { log = "[GetDateText]: [Root.GetName]: add idea PRD_underground_facilities_3" }
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			picture = generic_planned_economy
+			modifier = {
+				industry_air_damage_factor = -0.50
+				industrial_capacity_factory = 0.05
+				production_speed_buildings_factor = 0.10
+			}
+		}
+		PRD_underground_facilities_4 = {
+			name = PRD_underground_facilities
+			on_add = { log = "[GetDateText]: [Root.GetName]: add idea PRD_underground_facilities_4" }
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			picture = generic_planned_economy
+			modifier = {
+				industry_air_damage_factor = -0.50
+				industrial_capacity_factory = 0.10
+				production_speed_buildings_factor = 0.10
+				production_units_to_GDP_ratio_modifier = 0.05
+			}
+		}
+		PRD_distracted_the_luftwaffe_1 = {
+			name = PRD_distracted_the_luftwaffe
+			on_add = { log = "[GetDateText]: [Root.GetName]: add idea PRD_distracted_the_luftwaffe_1" }
+			allowed = {
+				always = no
+			}
+			cancel = {
+				NOT = { has_idea = SIB_terror_bombing }
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			picture = GER_overextended_luftwaffe
+			modifier = {
+				industry_free_repair_factor = 0.10
+				production_speed_buildings_factor = 0.05
+			}
+		}
+		PRD_distracted_the_luftwaffe_2 = {
+			name = PRD_distracted_the_luftwaffe
+			on_add = { log = "[GetDateText]: [Root.GetName]: add idea PRD_distracted_the_luftwaffe_1" }
+			allowed = {
+				always = no
+			}
+			cancel = {
+				NOT = { has_idea = SIB_terror_bombing }
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			picture = GER_overextended_luftwaffe
+			modifier = {
+				industry_free_repair_factor = 0.20
+				production_speed_buildings_factor = 0.10
+			}
+		}
+		PRD_distracted_the_luftwaffe_3 = {
+			name = PRD_distracted_the_luftwaffe
+			on_add = { log = "[GetDateText]: [Root.GetName]: add idea PRD_distracted_the_luftwaffe_3" }
+			allowed = {
+				always = no
+			}
+			cancel = {
+				NOT = { has_idea = SIB_terror_bombing }
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			picture = GER_overextended_luftwaffe
+			modifier = {
+				consumer_goods_use_modifier = -0.05
+				industry_free_repair_factor = 0.30
+				production_speed_buildings_factor = 0.15
+			}
+		}
+		PRD_army_of_fear = {
+			on_add = { log = "[GetDateText]: [Root.GetName]: add idea PRD_army_of_fear" }
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			picture = PRD_army_of_fear
+			modifier = {
+				army_attack_factor = -0.15
+				army_cost_modifier = -0.15
+				army_defence_factor = -0.15
+				army_org_factor = 0.05
+				max_planning = -0.05
+				special_forces_attack_factor = 0.15
+				special_forces_defence_factor = 0.15
+			}
+		}
+		PRD_army_of_fear_2 = {
+			on_add = { log = "[GetDateText]: [Root.GetName]: add idea PRD_army_of_fear_2" }
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			picture = PRD_army_of_fear
+			modifier = {
+				army_attack_factor = -0.10
+				army_cost_modifier = -0.15
+				army_defence_factor = -0.10
+				army_org_factor = 0.075
+				max_planning = -0.05
+				special_forces_attack_factor = 0.20
+				special_forces_defence_factor = 0.20
+			}
+		}
+		PRD_optimized_nytos = {
+			on_add = { log = "[GetDateText]: [Root.GetName]: add idea PRD_optimized_nytos" }
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			picture = PRD_army_of_fear
+			modifier = {
+				experience_gain_army_unit_factor = 0.05
+				army_morale_factor = 0.05
+				recon_factor = 0.05
+			}
+		}
+		PRD_optimized_nytos_2 = {
+			on_add = { log = "[GetDateText]: [Root.GetName]: add idea PRD_optimized_nytos_2" }
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			picture = PRD_army_of_fear
+			modifier = {
+				experience_gain_army_unit_factor = 0.05
+				army_morale_factor = 0.05
+				recon_factor = 0.05
+				max_command_power = 30
+			}
+		}
+		PRD_optimized_nytos_3 = {
+			on_add = { log = "[GetDateText]: [Root.GetName]: add idea PRD_optimized_nytos_3" }
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			picture = PRD_army_of_fear
+			modifier = {
+				experience_gain_army_unit_factor = 0.1
+				army_morale_factor = 0.05
+				recon_factor = 0.1
+				max_command_power = 30
+			}
+		}
+		PRD_urals_offensive = {
+			on_add = { log = "[GetDateText]: [Root.GetName]: add idea PRD_urals_offensive" }
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			picture = GBE_militia_based_army
+			modifier = {
+				army_attack_factor = 0.10
+				planning_speed = 0.20
+			}
+		}
+		PRD_black_market_1 = {
+			name = PRD_black_market
+			on_add = { log = "[GetDateText]: [Root.GetName]: add idea PRD_black_market_1" }
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			picture = BRT_black_market_payments
+			modifier = {
+				consumer_goods_use_modifier = -0.05
+				misc_income_percent_of_GDP_modifier = 0.025
+			}
+		}
+		PRD_black_market_2 = {
+			name = PRD_black_market
+			on_add = { log = "[GetDateText]: [Root.GetName]: add idea PRD_black_market_2" }
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			picture = BRT_black_market_payments
+			modifier = {
+				consumer_goods_use_modifier = -0.05
+				misc_income_percent_of_GDP_modifier = 0.05
+			}
+		}
+		PRD_black_market_3 = {
+			name = PRD_black_market
+			on_add = { log = "[GetDateText]: [Root.GetName]: add idea PRD_black_market_3" }
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			picture = BRT_black_market_payments
+			modifier = {
+				consumer_goods_use_modifier = -0.10
+				misc_income_percent_of_GDP_modifier = 0.05
+			}
+		}
+	}
+}

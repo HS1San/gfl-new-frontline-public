@@ -1,0 +1,11 @@
+﻿capital = 890
+
+recruit_character = SVF_elisa
+
+set_popularities = {
+	ultranationalism = 100
+}
+
+set_politics = {
+	ruling_party = ultranationalism
+}

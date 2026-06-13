@@ -1,0 +1,189 @@
+﻿add_namespace = paradeus_pre_regional
+
+# Interruptions
+country_event = {
+	id = paradeus_pre_regional.1
+	immediate = { log = "[GetDateText]: [Root.GetName]: event paradeus_pre_regional.1" }
+	title = paradeus_pre_regional.1.t
+	desc = paradeus_pre_regional.1.desc
+	picture = GFX_report_event_russia_devastated_village
+
+	is_triggered_only = yes
+
+	option = {
+		name = paradeus_pre_regional.1.a
+	}
+}
+
+# The Willing Cultists
+country_event = {
+	id = paradeus_pre_regional.2
+	immediate = { log = "[GetDateText]: [Root.GetName]: event paradeus_pre_regional.2" }
+	title = paradeus_pre_regional.2.t
+	desc = paradeus_pre_regional.2.desc
+	picture = GFX_report_event_russia_devastated_village
+
+	is_triggered_only = yes
+
+	option = {
+		name = paradeus_regional.2.a
+	}
+}
+
+# The Negotiations Begin
+country_event = {
+	id = paradeus_pre_regional.3
+	immediate = { log = "[GetDateText]: [Root.GetName]: event paradeus_pre_regional.3" }
+	title = paradeus_pre_regional.3.t
+	desc = paradeus_pre_regional.3.desc
+	picture = GFX_report_event_omsk_building
+
+	fire_only_once = yes
+	is_triggered_only = yes
+
+	option = {
+		name = paradeus_pre_regional.3.a
+		hidden_effect = {
+			random_list = {
+				1 = {
+					country_event = { id = paradeus_pre_regional.2 days = 5 }
+				}
+				1 = {
+					country_event = { id = paradeus_pre_regional.3 days = 5 }
+				}
+			}
+		}
+	}
+}
+
+# Negotiations Failed
+country_event = {
+	id = paradeus_pre_regional.4
+	immediate = { log = "[GetDateText]: [Root.GetName]: event paradeus_pre_regional.4" }
+	title = paradeus_pre_regional.4.t
+	desc = paradeus_pre_regional.4.desc
+	picture = GFX_report_event_omsk_building
+
+	fire_only_once = yes
+	is_triggered_only = yes
+
+	option = {
+		name = paradeus_pre_regional.4.a
+		declare_war_on = { target = OMS type = russian_reclamation }
+	}
+}
+
+# Negotiations Succeeds
+country_event = {
+	id = paradeus_pre_regional.5
+	immediate = { log = "[GetDateText]: [Root.GetName]: event paradeus_pre_regional.5" }
+	title = paradeus_pre_regional.5.t
+	desc = paradeus_pre_regional.5.desc
+	picture = GFX_report_event_omsk_building
+
+	fire_only_once = yes
+	is_triggered_only = yes
+
+	option = {
+		name = paradeus_pre_regional.5.a
+		OMS = {
+			every_unit_leader = {
+				set_nationality = PRD
+			}
+		}
+		annex_country = { target = OMS transfer_troops = yes }
+	}
+}
+
+# Cellmates
+country_event = {
+	id = paradeus_pre_regional.6
+	immediate = { log = "[GetDateText]: [Root.GetName]: event paradeus_pre_regional.6" }
+	title = paradeus_pre_regional.6.t
+	desc = paradeus_pre_regional.6.desc
+	picture = GFX_report_event_iberia_prison_jail_cell
+
+	is_triggered_only = yes
+
+	option = {
+		name = paradeus_pre_regional.6.a
+	}
+}
+
+add_namespace = paradeus_regional
+
+# Prayer
+country_event = {
+	id = paradeus_regional.1
+	immediate = { log = "[GetDateText]: [Root.GetName]: event paradeus_regional.1" }
+	title = paradeus_regional.1.t
+	desc = paradeus_regional.1.desc
+	picture = GFX_report_event_nyto_2
+
+	is_triggered_only = yes
+
+	option = {
+		name = paradeus_regional.1.a
+	}
+}
+
+# "Traveller Returning
+country_event = {
+	id = paradeus_regional.2
+	immediate = { log = "[GetDateText]: [Root.GetName]: event paradeus_regional.2" }
+	title = paradeus_regional.2.t
+	desc = paradeus_regional.2.desc
+	picture = GFX_report_event_captured_batov
+
+	is_triggered_only = yes
+
+	option = {
+		name = paradeus_regional.2.a
+	}
+}
+
+# Homecoming
+country_event = {
+	id = paradeus_regional.3
+	immediate = { log = "[GetDateText]: [Root.GetName]: event paradeus_regional.3" }
+	title = paradeus_regional.3.t
+	desc = paradeus_regional.3.desc
+	picture = GFX_report_event_jefuty
+
+	is_triggered_only = yes
+
+	option = {
+		name = paradeus_regional.3.a
+	}
+}
+
+# Sic Semper Tyrannis
+country_event = {
+	id = paradeus_regional.4
+	immediate = { log = "[GetDateText]: [Root.GetName]: event paradeus_regional.4" }
+	title = paradeus_regional.4.t
+	desc = paradeus_regional.4.desc
+	picture = GFX_report_event_SC_agent_in_chair
+
+	is_triggered_only = yes
+
+	option = {
+		name = paradeus_regional.4.a
+		PRD_jefuty_coup = yes
+	}
+}
+
+# The Final Step
+country_event = {
+	id = paradeus_regional.5
+	immediate = { log = "[GetDateText]: [Root.GetName]: event paradeus_regional.5" }
+	title = paradeus_regional.5.t
+	desc = paradeus_regional.5.desc
+	picture = GFX_report_event_nyto_1
+
+	is_triggered_only = yes
+
+	option = {
+		name = paradeus_regional.5.a
+	}
+}

@@ -1,0 +1,37 @@
+JFT_status_initial = {
+	set_variable = { JFT_status_level = 20 }
+	set_variable = { JFT_status_experience = 500 }
+	set_variable = { JFT_status_experience_max = 2900 }
+
+	set_variable = { JFT_status_health = 100 }
+
+	set_variable = { JFT_status_affection = 50 }
+
+	set_variable = { JFT_status_ammo = 6 }
+	set_variable = { JFT_status_ammo_max = 12 }
+
+	set_variable = { JFT_status_stamina = 25 }
+	set_variable = { JFT_status_stamina_max = 30 }
+
+	set_variable = { JFT_status_ability_army_attack_factor = 0.115 }
+	set_variable = { JFT_status_ability_army_defence_factor = 0.150 }
+	set_variable = { JFT_status_ability_army_org_factor = 0.100 }
+	set_variable = { JFT_status_ability_army_morale_factor = 0.200 }
+	set_variable = { JFT_status_ability_army_speed_factor = 0.105 }
+	set_variable = { JFT_status_ability_planning_speed = 0.040 }
+	set_variable = { JFT_status_ability_max_planning_factor = 0.060 }
+
+	JFT_status_reload = yes
+}
+
+JFT_status_reload = {
+	set_variable = { JFT_status_ammo_frame = JFT_status_ammo }
+	divide_variable = { JFT_status_ammo_frame = JFT_status_ammo_max }
+	multiply_variable = { JFT_status_ammo_frame = 100 }
+
+	set_variable = { JFT_status_stamina_frame = JFT_status_stamina }
+	divide_variable = { JFT_status_stamina_frame = JFT_status_stamina_max }
+	multiply_variable = { JFT_status_stamina_frame = 100 }
+
+	add_to_variable = { show_JFT_status = 1 }
+}

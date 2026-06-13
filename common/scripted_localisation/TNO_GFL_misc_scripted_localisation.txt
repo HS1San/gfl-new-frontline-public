@@ -1,0 +1,19 @@
+defined_text = {
+	name = GetGFLScopedQuicksortArray
+	text = {
+		trigger = {
+			check_variable = { temp_array_sort = 1 }
+		}
+		localization_key = "temp_state:PRD_jefuty_insurgency_faction_array"
+	}
+}
+
+defined_text = {
+	name = GetGFLScopedQuicksortValue
+	text = {
+		trigger = {
+			check_variable = { temp_value_sort = 1 }
+		}
+		localization_key = "PRD_jefuty_insurgency_faction_strength@var:temp_state"
+	}
+}

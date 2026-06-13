@@ -1,0 +1,215 @@
+defined_text = {
+	name = GetPRDJefutyInsurgencyColourContext1
+	text = {
+		trigger = {
+			set_temp_variable = { PRD_jefuty_insurgency_colour_id = 2.PRD_jefuty_insurgency_faction_strength@var:PRD_jefuty_insurgency_selected_state }
+		}
+		localization_key = "[GetPRDJefutyInsurgencyColour]"
+	}
+}
+
+defined_text = {
+	name = GetPRDJefutyInsurgencyColourContext2
+	text = {
+		trigger = {
+			set_temp_variable = { PRD_jefuty_insurgency_colour_id = 3.PRD_jefuty_insurgency_faction_strength@var:PRD_jefuty_insurgency_selected_state }
+		}
+		localization_key = "[GetPRDJefutyInsurgencyColour]"
+	}
+}
+
+defined_text = {
+	name = GetPRDJefutyInsurgencyColour
+	text = {
+		trigger = {
+			check_variable = { PRD_jefuty_insurgency_colour_id > 50 }
+		}
+		localization_key = OMS_color_red
+	}
+	text = {
+		trigger = {
+			check_variable = { PRD_jefuty_insurgency_colour_id > 25 }
+		}
+		localization_key = OMS_color_yellow
+	}
+	text = {
+		localization_key = OMS_color_green
+	}
+}
+
+defined_text = {
+	name = GetPRDJefutyInsurgencyColourOppContext1
+	text = {
+		trigger = {
+			set_temp_variable = { PRD_jefuty_insurgency_colour_id = 1.PRD_jefuty_insurgency_faction_strength@var:PRD_jefuty_insurgency_selected_state }
+		}
+		localization_key = "[GetPRDJefutyInsurgencyOppColour]"
+	}
+}
+
+defined_text = {
+	name = GetPRDJefutyInsurgencyOppColour
+	text = {
+		trigger = {
+			check_variable = { PRD_jefuty_insurgency_colour_id > 50 }
+		}
+		localization_key = OMS_color_green
+	}
+	text = {
+		trigger = {
+			check_variable = { PRD_jefuty_insurgency_colour_id > 25 }
+		}
+		localization_key = OMS_color_yellow
+	}
+	text = {
+		localization_key = OMS_color_red
+	}
+}
+
+defined_text = {
+	name = GetPRDJefutyInsurgencyFactionList
+	text = {
+		trigger = {
+			check_variable = { v:PRD_jefuty_insurgency_faction_array^num = 0 }
+		}
+		localization_key = ""
+	}
+	text = {
+		trigger = {
+			set_temp_variable = { temp_count = -1 }
+		}
+		localization_key = "[GetPRDJefutyInsurgencyFactionListEntry]"
+	}
+}
+
+defined_text = {
+	name = GetPRDJefutyInsurgencyFactionListEntry
+	text = {
+		trigger = {
+			add_to_temp_variable = { temp_count = 1 }
+			check_variable = { v:PRD_jefuty_insurgency_faction_array^num > temp_count }
+			set_temp_variable = { temp_faction = v:PRD_jefuty_insurgency_faction_array^temp_count }
+		}
+		localization_key = PRD_jefuty_insurgency_faction_list_entry_text
+	}
+	text = {
+		localization_key = ""
+	}
+}
+
+defined_text = {
+	name = GetPRDJefutyInsurgencyFactionNameContext1
+	text = {
+		trigger = {
+			set_temp_variable = { PRD_jefuty_insurgency_faction_id = temp_faction }
+		}
+		localization_key = "[GetPRDJefutyInsurgencyFactionName]"
+	}
+}
+
+defined_text = {
+	name = GetPRDJefutyInsurgencyFactionNameContext2
+	text = {
+		trigger = {
+			set_temp_variable = { PRD_jefuty_insurgency_faction_id = PRD_jefuty_insurgency_selected_state:PRD_jefuty_insurgency_faction_base }
+		}
+		localization_key = "[GetPRDJefutyInsurgencyFactionName]"
+	}
+}
+
+defined_text = {
+	name = GetPRDJefutyInsurgencyFactionNameContext3
+	text = {
+		trigger = {
+			set_temp_variable = { PRD_jefuty_insurgency_faction_id = v:PRD_jefuty_insurgency_faction_base }
+		}
+		localization_key = "[GetPRDJefutyInsurgencyFactionName]"
+	}
+}
+
+defined_text = {
+	name = GetPRDJefutyInsurgencyFactionNameContext4
+	text = {
+		trigger = {
+			set_temp_variable = { PRD_jefuty_insurgency_faction_id = temp_faction_1 }
+		}
+		localization_key = "[GetPRDJefutyInsurgencyFactionName]"
+	}
+}
+
+defined_text = {
+	name = GetPRDJefutyInsurgencyFactionName
+	text = {
+		trigger = {
+			check_variable = { PRD_jefuty_insurgency_faction_id = 1 }
+		}
+		localization_key = PRD_jefuty_insurgency_faction_1
+	}
+	text = {
+		trigger = {
+			check_variable = { PRD_jefuty_insurgency_faction_id = 2 }
+		}
+		localization_key = PRD_jefuty_insurgency_faction_2
+	}
+	text = {
+		trigger = {
+			check_variable = { PRD_jefuty_insurgency_faction_id = 3 }
+		}
+		localization_key = PRD_jefuty_insurgency_faction_3
+	}
+	text = {
+		localization_key = PRD_jefuty_insurgency_faction_none
+	}
+}
+
+defined_text = {
+	name = GetPRDJefutyInsurgencyStateNameContext1
+	text = {
+		trigger = {
+			check_variable = { PRD_jefuty_insurgency_build_base_state > 0 }
+		}
+		localization_key = "[?PRD_jefuty_insurgency_build_base_state.GetName]"
+	}
+	text = {
+		localization_key = "[?PRD_jefuty_insurgency_selected_state.GetName]"
+	}
+}
+
+defined_text = {
+	name = GetPRDJefutyInsurgencyStateNameContext2
+	text = {
+		trigger = {
+			check_variable = { PRD_jefuty_insurgency_dismantle_base_state > 0 }
+		}
+		localization_key = "[?PRD_jefuty_insurgency_dismantle_base_state.GetName]"
+	}
+	text = {
+		localization_key = "[?PRD_jefuty_insurgency_selected_state.GetName]"
+	}
+}
+
+defined_text = {
+	name = GetPRDJefutyInsurgencyStateNameContext3
+	text = {
+		trigger = {
+			check_variable = { PRD_jefuty_insurgency_attack_enemy_base > 0 }
+		}
+		localization_key = "[?PRD_jefuty_insurgency_attack_enemy_base.GetName]"
+	}
+	text = {
+		localization_key = "[?PRD_jefuty_insurgency_selected_state.GetName]"
+	}
+}
+
+defined_text = {
+	name = GetPRDJefutyInsurgencyStateNameContext4
+	text = {
+		trigger = {
+			check_variable = { PRD_jefuty_insurgency_root_out_insurgency_state > 0 }
+		}
+		localization_key = "[?PRD_jefuty_insurgency_root_out_insurgency_state.GetName]"
+	}
+	text = {
+		localization_key = "[?PRD_jefuty_insurgency_selected_state.GetName]"
+	}
+}

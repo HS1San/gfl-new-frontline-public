@@ -1,0 +1,104 @@
+scripted_gui = {
+	JFT_status_open = {
+		context_type = player_context
+		parent_window_token = politics_tab
+		window_name = "JFT_status_open_container"
+
+		visible = {
+			original_tag = PRD
+			#has_country_leader = { character = JFT_jefuty }
+		}
+
+		effects = {
+			JFT_status_open_button_click = {
+				if = {
+					limit = { has_variable = show_JFT_status }
+					clear_variable = show_JFT_status
+				}
+				else = {
+					set_variable = { show_JFT_status = 1 }
+				}
+			}
+		}
+
+		triggers = {
+			gui_alert_visible = {
+				always = no
+			}
+		}
+	}
+
+	JFT_status = {
+		context_type = player_context
+		window_name = "JFT_status_container"
+		dirty = show_JFT_status
+
+		visible = {
+			check_variable = { show_JFT_status > 0 }
+		}
+
+		effects = {
+			JFT_status_restore_health_button_click = {
+				add_to_variable = { JFT_status_health = 5 }
+				clamp_variable = { var = JFT_status_health max = 100 }
+				JFT_status_reload = yes
+			}
+			JFT_status_restore_ammo_button_click = {
+				add_to_variable = { JFT_status_ammo = 1 }
+				clamp_variable = { var = JFT_status_ammo max = JFT_status_ammo_max }
+				JFT_status_reload = yes
+			}
+			JFT_status_restore_stamina_button_click = {
+				add_to_variable = { JFT_status_stamina = 1 }
+				clamp_variable = { var = JFT_status_stamina max = JFT_status_stamina_max }
+				JFT_status_reload = yes
+			}
+			JFT_status_increase_affection_button_click = {
+				add_to_variable = { JFT_status_affection = 5 }
+				clamp_variable = { var = JFT_status_affection max = 100 }
+				JFT_status_reload = yes
+			}
+			JFT_status_increase_experience_button_click = {
+				add_to_variable = { JFT_status_experience = 250 }
+				clamp_variable = { var = JFT_status_experience max = JFT_status_experience_max }
+
+				if = {
+					limit = {
+						check_variable = { JFT_status_experience = JFT_status_experience_max }
+					}
+					add_to_variable = { JFT_status_level = 1 }
+					add_to_variable = { JFT_status_experience_max = 500 }
+					set_variable = { JFT_status_experience = 0 }
+					
+					add_to_variable = { JFT_status_ability_army_attack_factor = 0.020 }
+					add_to_variable = { JFT_status_ability_army_defence_factor = 0.020 }
+					add_to_variable = { JFT_status_ability_army_org_factor = 0.010 }
+					add_to_variable = { JFT_status_ability_army_morale_factor = 0.015 }
+					add_to_variable = { JFT_status_ability_army_speed_factor = 0.015 }
+					add_to_variable = { JFT_status_ability_planning_speed = 0.005 }
+					add_to_variable = { JFT_status_ability_max_planning_factor = 0.005 }
+				}
+
+				JFT_status_reload = yes
+			}
+			JFT_status_close_button_click = {
+				clear_variable = show_JFT_status
+			}
+		}
+
+		properties = {
+			JFT_status_health_bar = {
+				frame = JFT_status_health
+			}
+			JFT_status_affection_bar = {
+				frame = JFT_status_affection
+			}
+			JFT_status_ammo_bar = {
+				frame = JFT_status_ammo_frame
+			}
+			JFT_status_special_bar = {
+				frame = JFT_status_stamina_frame
+			}
+		}
+	}
+}

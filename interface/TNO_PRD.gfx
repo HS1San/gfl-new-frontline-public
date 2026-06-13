@@ -1,0 +1,257 @@
+spriteTypes = {
+	spriteType = {
+		name = "GFX_PRD_jefuty_insurgency_map_403"
+		textureFile = "gfx/interface/scripted_guis/PRD/403_fill.png"
+		transparencecheck = yes
+	}
+	spriteType = {
+		name = "GFX_PRD_jefuty_insurgency_map_571"
+		textureFile = "gfx/interface/scripted_guis/PRD/571_fill.png"
+		transparencecheck = yes
+	}
+	spriteType = {
+		name = "GFX_PRD_jefuty_insurgency_map_572"
+		textureFile = "gfx/interface/scripted_guis/PRD/572_fill.png"
+		transparencecheck = yes
+	}
+	spriteType = {
+		name = "GFX_PRD_jefuty_insurgency_map_573"
+		textureFile = "gfx/interface/scripted_guis/PRD/573_fill.png"
+		transparencecheck = yes
+	}
+	spriteType = {
+		name = "GFX_PRD_jefuty_insurgency_map_579"
+		textureFile = "gfx/interface/scripted_guis/PRD/579_fill.png"
+		transparencecheck = yes
+	}
+	spriteType = {
+		name = "GFX_PRD_jefuty_insurgency_map_580"
+		textureFile = "gfx/interface/scripted_guis/PRD/580_fill.png"
+		transparencecheck = yes
+	}
+	spriteType = {
+		name = "GFX_PRD_jefuty_insurgency_map_653"
+		textureFile = "gfx/interface/scripted_guis/PRD/653_fill.png"
+		transparencecheck = yes
+	}
+	spriteType = {
+		name = "GFX_PRD_jefuty_insurgency_map_754"
+		textureFile = "gfx/interface/scripted_guis/PRD/754_fill.png"
+		transparencecheck = yes
+	}
+	spriteType = {
+		name = "GFX_PRD_jefuty_insurgency_map_756"
+		textureFile = "gfx/interface/scripted_guis/PRD/756_fill.png"
+		transparencecheck = yes
+	}
+	spriteType = {
+		name = "GFX_PRD_jefuty_insurgency_map_844"
+		textureFile = "gfx/interface/scripted_guis/PRD/844_fill.png"
+		transparencecheck = yes
+	}
+	spriteType = {
+		name = "GFX_PRD_jefuty_insurgency_map_845"
+		textureFile = "gfx/interface/scripted_guis/PRD/845_fill.png"
+		transparencecheck = yes
+	}
+	spriteType = {
+		name = "GFX_PRD_jefuty_insurgency_map_863"
+		textureFile = "gfx/interface/scripted_guis/PRD/863_fill.png"
+		transparencecheck = yes
+	}
+	spriteType = {
+		name = "GFX_PRD_jefuty_insurgency_map_871"
+		textureFile = "gfx/interface/scripted_guis/PRD/871_fill.png"
+		transparencecheck = yes
+	}
+	progressbartype = {
+		name = "GFX_PRD_jefuty_insurgency_map_fill_403"
+		color = { 0.194 0.148 0 0 }
+		colortwo = { 0 0 0 0 }
+		textureFile1 = "gfx/interface/scripted_guis/PRD/403_fill.png"
+		textureFile2 = "gfx/interface/scripted_guis/PRD/colour.png"
+		size = { x = 194 y = 148 }
+		effectFile = "gfx/FX/paradeus_jefuty_insurgency.lua"
+		steps = 2000
+	}
+	progressbartype = {
+		name = "GFX_PRD_jefuty_insurgency_map_fill_571"
+		color = { 0.164 0.170 0 0 }
+		colortwo = { 0 0 0 0 }
+		textureFile1 = "gfx/interface/scripted_guis/PRD/571_fill.png"
+		textureFile2 = "gfx/interface/scripted_guis/PRD/colour.png"
+		size = { x = 164 y = 170 }
+		effectFile = "gfx/FX/paradeus_jefuty_insurgency.lua"
+		steps = 2000
+	}
+	progressbartype = {
+		name = "GFX_PRD_jefuty_insurgency_map_fill_572"
+		color = { 0.195 0.102 0 0 }
+		colortwo = { 0 0 0 0 }
+		textureFile1 = "gfx/interface/scripted_guis/PRD/572_fill.png"
+		textureFile2 = "gfx/interface/scripted_guis/PRD/colour.png"
+		size = { x = 195 y = 102 }
+		effectFile = "gfx/FX/paradeus_jefuty_insurgency.lua"
+		steps = 2000
+	}
+	progressbartype = {
+		name = "GFX_PRD_jefuty_insurgency_map_fill_573"
+		color = { 0.060 0.109 0 0 }
+		colortwo = { 0 0 0 0 }
+		textureFile1 = "gfx/interface/scripted_guis/PRD/573_fill.png"
+		textureFile2 = "gfx/interface/scripted_guis/PRD/colour.png"
+		size = { x = 60 y = 109 }
+		effectFile = "gfx/FX/paradeus_jefuty_insurgency.lua"
+		steps = 2000
+	}
+	progressbartype = {
+		name = "GFX_PRD_jefuty_insurgency_map_fill_579"
+		color = { 0.203 0.201 0 0 }
+		colortwo = { 0 0 0 0 }
+		textureFile1 = "gfx/interface/scripted_guis/PRD/579_fill.png"
+		textureFile2 = "gfx/interface/scripted_guis/PRD/colour.png"
+		size = { x = 203 y = 201 }
+		effectFile = "gfx/FX/paradeus_jefuty_insurgency.lua"
+		steps = 2000
+	}
+	progressbartype = {
+		name = "GFX_PRD_jefuty_insurgency_map_fill_580"
+		color = { 0.182 0.158 0 0 }
+		colortwo = { 0 0 0 0 }
+		textureFile1 = "gfx/interface/scripted_guis/PRD/580_fill.png"
+		textureFile2 = "gfx/interface/scripted_guis/PRD/colour.png"
+		size = { x = 182 y = 158 }
+		effectFile = "gfx/FX/paradeus_jefuty_insurgency.lua"
+		steps = 2000
+	}
+	progressbartype = {
+		name = "GFX_PRD_jefuty_insurgency_map_fill_653"
+		color = { 0.149 0.113 0 0 }
+		colortwo = { 0 0 0 0 }
+		textureFile1 = "gfx/interface/scripted_guis/PRD/653_fill.png"
+		textureFile2 = "gfx/interface/scripted_guis/PRD/colour.png"
+		size = { x = 149 y = 113 }
+		effectFile = "gfx/FX/paradeus_jefuty_insurgency.lua"
+		steps = 2000
+	}
+	progressbartype = {
+		name = "GFX_PRD_jefuty_insurgency_map_fill_754"
+		color = { 0.048 0.045 0 0 }
+		colortwo = { 0 0 0 0 }
+		textureFile1 = "gfx/interface/scripted_guis/PRD/754_fill.png"
+		textureFile2 = "gfx/interface/scripted_guis/PRD/colour.png"
+		size = { x = 48 y = 45 }
+		effectFile = "gfx/FX/paradeus_jefuty_insurgency.lua"
+		steps = 2000
+	}
+	progressbartype = {
+		name = "GFX_PRD_jefuty_insurgency_map_fill_756"
+		color = { 0.149 0.167 0 0 }
+		colortwo = { 0 0 0 0 }
+		textureFile1 = "gfx/interface/scripted_guis/PRD/756_fill.png"
+		textureFile2 = "gfx/interface/scripted_guis/PRD/colour.png"
+		size = { x = 149 y = 167 }
+		effectFile = "gfx/FX/paradeus_jefuty_insurgency.lua"
+		steps = 2000
+	}
+	progressbartype = {
+		name = "GFX_PRD_jefuty_insurgency_map_fill_844"
+		color = { 0.101 0.151 0 0 }
+		colortwo = { 0 0 0 0 }
+		textureFile1 = "gfx/interface/scripted_guis/PRD/844_fill.png"
+		textureFile2 = "gfx/interface/scripted_guis/PRD/colour.png"
+		size = { x = 101 y = 151 }
+		effectFile = "gfx/FX/paradeus_jefuty_insurgency.lua"
+		steps = 2000
+	}
+	progressbartype = {
+		name = "GFX_PRD_jefuty_insurgency_map_fill_845"
+		color = { 0.107 0.119 0 0 }
+		colortwo = { 0 0 0 0 }
+		textureFile1 = "gfx/interface/scripted_guis/PRD/845_fill.png"
+		textureFile2 = "gfx/interface/scripted_guis/PRD/colour.png"
+		size = { x = 107 y = 119 }
+		effectFile = "gfx/FX/paradeus_jefuty_insurgency.lua"
+		steps = 2000
+	}
+	progressbartype = {
+		name = "GFX_PRD_jefuty_insurgency_map_fill_863"
+		color = { 0.204 0.224 0 0 }
+		colortwo = { 0 0 0 0 }
+		textureFile1 = "gfx/interface/scripted_guis/PRD/863_fill.png"
+		textureFile2 = "gfx/interface/scripted_guis/PRD/colour.png"
+		size = { x = 204 y = 224 }
+		effectFile = "gfx/FX/paradeus_jefuty_insurgency.lua"
+		steps = 2000
+	}
+	progressbartype = {
+		name = "GFX_PRD_jefuty_insurgency_map_fill_871"
+		color = { 0.086 0.140 0 0 }
+		colortwo = { 0 0 0 0 }
+		textureFile1 = "gfx/interface/scripted_guis/PRD/871_fill.png"
+		textureFile2 = "gfx/interface/scripted_guis/PRD/colour.png"
+		size = { x = 86 y = 140 }
+		effectFile = "gfx/FX/paradeus_jefuty_insurgency.lua"
+		steps = 2000
+	}
+	progressbartype = {
+		name = "GFX_PRD_jefuty_insurgency_jefuty_top_strength_bar"
+		textureFile1 = "gfx/interface/scripted_guis/PRD/jefuty_strength_bar_full.png"
+		textureFile2 = "gfx/interface/scripted_guis/PRD/jefuty_strength_bar_empty.png"
+		size = { x = 345 y = 50 }
+		effectFile = "gfx/FX/progress.lua"
+	}
+
+	spriteType = {
+		name = "GFX_PRD_tech_development_tech_1"
+		textureFile = "gfx/interface/scripted_guis/PRD/tech_strelet.png"
+	}
+	spriteType = {
+		name = "GFX_PRD_tech_development_tech_2"
+		textureFile = "gfx/interface/scripted_guis/PRD/tech_strelet_plus.png"
+	}
+	spriteType = {
+		name = "GFX_PRD_tech_development_tech_3"
+		textureFile = "gfx/interface/scripted_guis/PRD/tech_squad_automatic_weapon.png"
+	}
+	spriteType = {
+		name = "GFX_PRD_tech_development_tech_4"
+		textureFile = "gfx/interface/scripted_guis/PRD/tech_doppelsoldner.png"
+	}
+	spriteType = {
+		name = "GFX_PRD_tech_development_tech_5"
+		textureFile = "gfx/interface/scripted_guis/PRD/tech_gladiator.png"
+	}
+	spriteType = {
+		name = "GFX_PRD_tech_development_tech_6"
+		textureFile = "gfx/interface/scripted_guis/PRD/tech_rodelero.png"
+	}
+	spriteType = {
+		name = "GFX_PRD_tech_development_tech_7"
+		textureFile = "gfx/interface/scripted_guis/PRD/tech_uhlan.png"
+	}
+	spriteType = {
+		name = "GFX_PRD_tech_development_tech_8"
+		textureFile = "gfx/interface/scripted_guis/PRD/tech_visjnoe.png"
+	}
+	spriteType = {
+		name = "GFX_PRD_tech_development_tech_9"
+		textureFile = "gfx/interface/scripted_guis/PRD/tech_cherub_uav.png"
+	}
+	spriteType = {
+		name = "GFX_PRD_tech_development_tech_10"
+		textureFile = "gfx/interface/scripted_guis/PRD/tech_ipat_02.png"
+	}
+	spriteType = {
+		name = "GFX_PRD_tech_development_tech_11"
+		textureFile = "gfx/interface/scripted_guis/PRD/tech_obelisk.png"
+	}
+	spriteType = {
+		name = "GFX_PRD_tech_development_tech_12"
+		textureFile = "gfx/interface/scripted_guis/PRD/tech_obelisk_t1.png"
+	}
+	spriteType = {
+		name = "GFX_PRD_tech_development_tech_13"
+		textureFile = "gfx/interface/scripted_guis/PRD/tech_punisher_armor.png"
+	}
+}

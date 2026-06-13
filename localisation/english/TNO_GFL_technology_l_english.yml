@@ -1,0 +1,30 @@
+﻿l_english:
+
+ # Equipment
+  nyto_equipment: "Nyto Equipment"
+  nyto_equipment_1: "Nyto Equipment"
+  strelet_equipment: "Strelet Equipment"
+  strelet_equipment_1: "Strelet Equipment"
+  tactical_doll_equipment: "Tactical Doll"
+  tactical_doll_equipment_1: "First Generation Tactical Doll"
+  tactical_doll_equipment_1_desc: "The ancestor from which all modern mass-produced doll technology hails, first-generation dolls predate even IOP itself. With obvious robotic features and parts exposed to the outside world, most first-generation frames appear far more robotic than their humanoid successors.\n\nInitially designed to be a cost-efficient replacement for human labor in dangerous areas, first-generation doll technology was quickly adopted for warfare to cheaply provide heavier firepower to units without wasting precious manpower.\n\nThough long rendered obsolete by later developments in doll technology, extensive modernization programs and their ease of manufacturing has kept them in service across countless fields in the 21st century from which IOP hails."
+  tactical_doll_equipment_2: "Second Generation Tactical Doll"
+  tactical_doll_equipment_2_desc: "First created by IOP to meet the demands of a recovering world, second-generation doll frames represent a massive leap from their ancestors. Built atop a human-like frame with articulated faces and utilizing the latest developments in neural cloud technology, the average second-generation doll was no longer a faceless, cold and lifeless robot but something far more human and approachable.\n\nEquipped with such features as plug-and-play functionality and options for advanced customization, all while remaining easy to produce and sturdy, second-generation dolls were the most widespread dolls in service at the time of IOP's sudden transportation to this world."
+  tactical_doll_equipment_3: "Third Generation Tactical Doll"
+  tactical_doll_equipment_3_desc: "A mere theoretical even for the world from which IOP hails, Third Generation Dolls truly blurs the lines between human and android.\n\nTrading the artificially imprinted personalities of prior generations for a human-equivalent Neural Cloud and bestowed with the latest developments in Synth-Skin, it is now nearly impossible to tell a Third Generation Doll from a human without professional assistance.\n\nWhile they pose many new issues for the philosophical and perhaps theological fields by their existence alone, they represent the best of modern-day doll technology and will likely remain so for the foreseeable future."
+  heavy_ordnance_corps_equipment: "Heavy Ordnance Corps"
+  heavy_ordnance_corps_equipment_1: "Heavy Ordnance Corps"
+  heavy_ordnance_corps_equipment_1_desc: "Thanks to their employing of Zener Protocol technology, Dolls enjoy near-instantaneous and encrypted communication directly with each others' neural clouds, allowing them to have similarly quick reaction times. This trait made them a natural fit for crewing heavy weapons.\n\nBy imprinting a single crewed weapon system into a group of T-Dolls, typically the same number as a human crew for the said system - bypassing the issue of overwhelming singular T-Dolls with the volume of information involved in the process - while ensuring compatibility with existing systems, it is now possible for T-Dolls to operate such weapons with the same frightening proficiency with which they operate imprinted small arms."
+
+  GAK_infantry_equipment_2_desc: "During the interim years before the development and eventually release of the AG-1M there was a wide variety of upgrade kits tests pushed into service for the AKM, but none as popular as the AK-G. The -G upgrade kit was easy to produce and install, coming with a modernized stock, a "cheese grater" upper handguard for enhanced cooling, a angled cut barrel to help with recoil, and an easy to install rifle grenade system. The AK-G series of modifications helped keep the AKM a mainstay within Griffin and Kruyger, before the AG-1M came into service and replaced it."
+  GAK_infantry_equipment_3_desc: "The Avtomat Grifona Version 1 Modernizirovannyj, shortened down to AG-1M, was the first rifle designed and produced post-Singularity. Switching from the heavier 7.62x39mm caliber to the much lighter 5.45x39mm was a logical choice, both due to its reduction in weight and its superior penetrative properties. The AG-1M also featured some more modern design concepts, with the introduction of a lever-delayed blowback system and a polymer stock, though due to issues with producing the needed polymers for the stock alone, a polymer handguard was omitted from the final design."
+  GAK_infantry_equipment_4_desc: "The AG-2M was less a wholly new rifle and more just a general improvement kit for the already popular standard issue AG-1M. Finally fitting on a full set of polymer furniture, the rifle is considerably lighter than its previous counterpart. In addition, a line of brand-new optics were designed alongside the rifle for the newly added Picatinny rail placed atop the rifle."
+  GAK_infantry_equipment_5_desc: "The AG-3M is the premier rifle of Russia. Sleek, customizable, and comfortable, the AG-3M is a modern weapon for the modern operator. Developed following the astounding success of the AG-2M, further improvements were made: Updated ergonomics, better ironsights, a vastly improved buttstock, and the addition of more rails to mount various accessories all serve to make this one of the best weapons of this era. Add on to that the addition of ambidextrous features, a massive rework of the rifle's internal lever-delayed blowback for further reliability, and the creation of a new generation of muzzle attachments, and you have a weapon that any new-age mercenary or military would dream of owning."
+
+ # Units
+  nyto: "Nyto"
+  strelet: "Strelet"
+  tactical_doll: "Tactical Dolls"
+  heavy_ordnance_corps_support: "Support Heavy Ordnance Corps"
+  heavy_ordnance_corps: "Heavy Ordnance Corps"
+  

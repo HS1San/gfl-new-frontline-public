@@ -1,0 +1,9 @@
+﻿capital = 890
+
+set_popularities = {
+	ultranationalism = 100
+}
+
+set_politics = {
+	ruling_party = ultranationalism
+}

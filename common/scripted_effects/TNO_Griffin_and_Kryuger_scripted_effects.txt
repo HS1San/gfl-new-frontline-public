@@ -1,0 +1,589 @@
+GAK_clear_focus_tree = {
+	clr_country_flag = GAK_pre_regional_tree_1
+	clr_country_flag = GAK_pre_regional_tree_2
+	clr_country_flag = GAK_lyons_pre_regional_tree
+	clr_country_flag = GAK_kryuger_pre_regional_tree
+	clr_country_flag = GAK_lyons_smuta_tree
+	clr_country_flag = GAK_kryuger_smuta_tree
+	clr_country_flag = GAK_lyons_regional_tree
+	clr_country_flag = GAK_lyons_super_regional_tree
+}
+
+GAK_war_for_the_company_initial = {
+	unlock_decision_category_tooltip = GAK_war_for_the_company_decisions
+
+	set_country_flag = GAK_war_for_the_company_active
+
+	set_variable = { GAK_war_for_the_company_lyons_influence = 40 }
+	set_variable = { GAK_war_for_the_company_kryuger_influence = 60 }
+
+	hidden_effect = {
+		if = {
+			limit = { has_country_flag = GAK_war_for_the_company_lyons_selected }
+			activate_mission = GAK_war_for_the_company_kryuger_influence_increase
+		}
+		else_if = {
+			limit = { has_country_flag = GAK_war_for_the_company_kryuger_selected }
+			activate_mission = GAK_war_for_the_company_lyons_influence_increase
+		}
+	}
+
+	GAK_war_for_the_company_reload = yes
+}
+
+GAK_war_for_the_company_end = {
+	custom_effect_tooltip = GAK_war_for_the_company_end_tt
+
+	clr_country_flag = GAK_war_for_the_company_active
+	GAK_clear_focus_tree = yes
+
+	if = {
+		limit = {
+			check_variable = { GAK_war_for_the_company_lyons_influence > GAK_war_for_the_company_kryuger_influence }
+			check_variable = { GAK_war_for_the_company_lyons_influence < 70 }
+		}
+		custom_effect_tooltip = GAK_war_for_the_company_lyons_weak_end_tt
+		add_political_power = -150
+		add_stability = -0.25
+		set_country_flag = GAK_lyons_pre_regional_tree
+		hidden_effect = {
+			set_politics = { ruling_party = communist }
+		}
+	}
+	else_if = {
+		limit = {
+			check_variable = { GAK_war_for_the_company_kryuger_influence > GAK_war_for_the_company_lyons_influence }
+			check_variable = { GAK_war_for_the_company_kryuger_influence < 70 }
+		}
+		custom_effect_tooltip = GAK_war_for_the_company_kryuger_weak_end_tt
+		add_political_power = -150
+		add_stability = -0.25
+		set_country_flag = GAK_kryuger_pre_regional_tree
+	}
+	else_if = {
+		limit = {
+			check_variable = { GAK_war_for_the_company_lyons_influence > GAK_war_for_the_company_kryuger_influence }
+		}
+		custom_effect_tooltip = GAK_war_for_the_company_lyons_end_tt
+		set_country_flag = GAK_lyons_pre_regional_tree
+		hidden_effect = {
+			set_politics = { ruling_party = communist }
+		}
+	}
+	else_if = {
+		limit = {
+			check_variable = { GAK_war_for_the_company_kryuger_influence > GAK_war_for_the_company_lyons_influence }
+		}
+		custom_effect_tooltip = GAK_war_for_the_company_kryuger_end_tt
+		set_country_flag = GAK_kryuger_pre_regional_tree
+	}
+	else = {
+		custom_effect_tooltip = GAK_war_for_the_company_wtf_end_tt
+		add_political_power = -150
+		add_stability = -0.25
+		hidden_effect = {
+			random_list = {
+				1 = {
+					set_country_flag = GAK_lyons_pre_regional_tree
+					hidden_effect = {
+						set_politics = { ruling_party = communist }
+					}
+				}
+				1 = {
+					set_country_flag = GAK_kryuger_pre_regional_tree
+				}
+			}
+		}
+	}
+
+	mark_focus_tree_layout_dirty = yes
+}
+
+GAK_war_for_the_company_reload = {
+	set_variable = { GAK_war_for_the_company_bar_x = 4.44 }
+	multiply_variable = { GAK_war_for_the_company_bar_x = GAK_war_for_the_company_lyons_influence }
+	round_variable = GAK_war_for_the_company_bar_x
+	add_to_variable = { GAK_war_for_the_company_bar_x = 27 }
+
+	add_to_variable = { GAK_war_for_the_company_dirty = 1 }
+
+	hidden_effect = {
+		set_popularities = {
+			communist = GAK_war_for_the_company_lyons_influence
+			paternalism = GAK_war_for_the_company_kryuger_influence
+		}
+	}
+}
+
+GAK_war_for_the_company_influence_change = {
+	set_temp_variable = { temp_before_1 = GAK_war_for_the_company_lyons_influence }
+	set_temp_variable = { temp_after_1 = GAK_war_for_the_company_lyons_influence }
+	set_temp_variable = { temp_total_1 = GAK_war_for_the_company_lyons_influence }
+	set_temp_variable = { temp_before_2 = GAK_war_for_the_company_kryuger_influence }
+	set_temp_variable = { temp_after_2 = GAK_war_for_the_company_kryuger_influence }
+	set_temp_variable = { temp_total_2 = GAK_war_for_the_company_kryuger_influence }
+	add_to_temp_variable = { temp_total_1 = temp_value }
+	subtract_from_temp_variable = { temp_total_2 = temp_value }
+
+	if = {
+		limit = {
+			check_variable = { temp_total_1 > 100 }
+		}
+		subtract_from_temp_variable = { temp_total_1 = 100 }
+		subtract_from_temp_variable = { temp_value = temp_total_1 }
+	}
+	else_if = {
+		limit = {
+			check_variable = { temp_total_1 < 0 }
+		}
+		subtract_from_temp_variable = { temp_value = temp_total_1 }
+	}
+
+	add_to_temp_variable = { temp_after_1 = temp_value }
+	subtract_from_temp_variable = { temp_after_2 = temp_value }
+
+	if = {
+		limit = {
+			check_variable = { temp_value < 0 }
+		}
+		multiply_temp_variable = { temp_value = -1 }
+		custom_effect_tooltip = GAK_war_for_the_company_influence_kryuger_change_tt
+	}
+	else = {
+		custom_effect_tooltip = GAK_war_for_the_company_influence_lyons_change_tt
+	}
+
+	set_variable = { GAK_war_for_the_company_lyons_influence = temp_after_1 }
+	set_variable = { GAK_war_for_the_company_kryuger_influence = temp_after_2 }
+
+	GAK_war_for_the_company_reload = yes
+}
+
+GAK_iop_manufacturing_initial = {
+	clear_array = GAK_iop_manufacturing_tech_research_array
+
+	add_to_array = { GAK_iop_manufacturing_tech_research_array = 1 }
+	add_to_array = { GAK_iop_manufacturing_tech_research_array = 2 }
+	add_to_array = { GAK_iop_manufacturing_tech_research_array = 3 }
+#	add_to_array = { GAK_iop_manufacturing_tech_research_array = 4 }
+#	add_to_array = { GAK_iop_manufacturing_tech_research_array = 5 }
+	add_to_array = { GAK_iop_manufacturing_tech_research_array = 6 }
+	add_to_array = { GAK_iop_manufacturing_tech_research_array = 7 }
+	add_to_array = { GAK_iop_manufacturing_tech_research_array = 8 }
+	add_to_array = { GAK_iop_manufacturing_tech_research_array = 9 }
+	add_to_array = { GAK_iop_manufacturing_tech_research_array = 10 }
+	add_to_array = { GAK_iop_manufacturing_tech_research_array = 11 }
+	add_to_array = { GAK_iop_manufacturing_tech_research_array = 12 }
+	add_to_array = { GAK_iop_manufacturing_tech_research_array = 13 }
+	add_to_array = { GAK_iop_manufacturing_tech_research_array = 14 }
+	add_to_array = { GAK_iop_manufacturing_tech_research_array = 15 }
+	add_to_array = { GAK_iop_manufacturing_tech_research_array = 16 }
+	add_to_array = { GAK_iop_manufacturing_tech_research_array = 17 }
+	add_to_array = { GAK_iop_manufacturing_tech_research_array = 18 }
+	add_to_array = { GAK_iop_manufacturing_tech_research_array = 19 }
+	add_to_array = { GAK_iop_manufacturing_tech_research_array = 20 }
+	add_to_array = { GAK_iop_manufacturing_tech_research_array = 21 }
+	add_to_array = { GAK_iop_manufacturing_tech_research_array = 22 }
+	add_to_array = { GAK_iop_manufacturing_tech_research_array = 23 }
+	add_to_array = { GAK_iop_manufacturing_tech_research_array = 24 }
+	add_to_array = { GAK_iop_manufacturing_tech_research_array = 25 }
+	add_to_array = { GAK_iop_manufacturing_tech_research_array = 26 }
+	add_to_array = { GAK_iop_manufacturing_tech_research_array = 1 } # dummy
+
+	1 = {
+		set_variable = { GAK_iop_manufacturing_tech_status = 3 }
+		set_variable = { GAK_iop_manufacturing_tech_eta_base = 100 }
+	}
+	2 = {
+		set_variable = { GAK_iop_manufacturing_tech_status = 2 }
+		set_variable = { GAK_iop_manufacturing_tech_eta_base = 200 }
+	}
+	3 = {
+		set_variable = { GAK_iop_manufacturing_tech_status = 1 }
+		set_variable = { GAK_iop_manufacturing_tech_eta_base = 365 }
+	}
+	4 = {
+		set_variable = { GAK_iop_manufacturing_tech_status = 1 }
+		set_variable = { GAK_iop_manufacturing_tech_eta_base = 100 }
+	}
+	5 = {
+		set_variable = { GAK_iop_manufacturing_tech_status = 1 }
+		set_variable = { GAK_iop_manufacturing_tech_eta_base = 100 }
+	}
+	6 = {
+		set_variable = { GAK_iop_manufacturing_tech_status = 2 }
+		set_variable = { GAK_iop_manufacturing_tech_eta_base = 100 }
+	}
+	7 = {
+		set_variable = { GAK_iop_manufacturing_tech_status = 1 }
+		set_variable = { GAK_iop_manufacturing_tech_eta_base = 150 }
+	}
+	8 = {
+		set_variable = { GAK_iop_manufacturing_tech_status = 1 }
+		set_variable = { GAK_iop_manufacturing_tech_eta_base = 175 }
+	}
+	9 = {
+		set_variable = { GAK_iop_manufacturing_tech_status = 2 }
+		set_variable = { GAK_iop_manufacturing_tech_eta_base = 100 }
+	}
+	10 = {
+		set_variable = { GAK_iop_manufacturing_tech_status = 1 }
+		set_variable = { GAK_iop_manufacturing_tech_eta_base = 200 }
+	}
+	11 = {
+		set_variable = { GAK_iop_manufacturing_tech_status = 1 }
+		set_variable = { GAK_iop_manufacturing_tech_eta_base = 365 }
+	}
+	12 = {
+		set_variable = { GAK_iop_manufacturing_tech_status = 2 }
+		set_variable = { GAK_iop_manufacturing_tech_eta_base = 100 }
+	}
+	13 = {
+		set_variable = { GAK_iop_manufacturing_tech_status = 1 }
+		set_variable = { GAK_iop_manufacturing_tech_eta_base = 200 }
+	}
+	14 = {
+		set_variable = { GAK_iop_manufacturing_tech_status = 2 }
+		set_variable = { GAK_iop_manufacturing_tech_eta_base = 100 }
+	}
+	15 = {
+		set_variable = { GAK_iop_manufacturing_tech_status = 1 }
+		set_variable = { GAK_iop_manufacturing_tech_eta_base = 125 }
+	}
+	16 = {
+		set_variable = { GAK_iop_manufacturing_tech_status = 1 }
+		set_variable = { GAK_iop_manufacturing_tech_eta_base = 150 }
+	}
+	17 = {
+		set_variable = { GAK_iop_manufacturing_tech_status = 1 }
+		set_variable = { GAK_iop_manufacturing_tech_eta_base = 180 }
+	}
+	18 = {
+		set_variable = { GAK_iop_manufacturing_tech_status = 2 }
+		set_variable = { GAK_iop_manufacturing_tech_eta_base = 100 }
+	}
+	19 = {
+		set_variable = { GAK_iop_manufacturing_tech_status = 1 }
+		set_variable = { GAK_iop_manufacturing_tech_eta_base = 120 }
+	}
+	20 = {
+		set_variable = { GAK_iop_manufacturing_tech_status = 1 }
+		set_variable = { GAK_iop_manufacturing_tech_eta_base = 150 }
+	}
+	21 = {
+		set_variable = { GAK_iop_manufacturing_tech_status = 2 }
+		set_variable = { GAK_iop_manufacturing_tech_eta_base = 100 }
+	}
+	22 = {
+		set_variable = { GAK_iop_manufacturing_tech_status = 1 }
+		set_variable = { GAK_iop_manufacturing_tech_eta_base = 150 }
+	}
+	23 = {
+		set_variable = { GAK_iop_manufacturing_tech_status = 1 }
+		set_variable = { GAK_iop_manufacturing_tech_eta_base = 365 }
+	}
+	24 = {
+		set_variable = { GAK_iop_manufacturing_tech_status = 2 }
+		set_variable = { GAK_iop_manufacturing_tech_eta_base = 100 }
+	}
+	25 = {
+		set_variable = { GAK_iop_manufacturing_tech_status = 1 }
+		set_variable = { GAK_iop_manufacturing_tech_eta_base = 150 }
+	}
+	26 = {
+		set_variable = { GAK_iop_manufacturing_tech_status = 1 }
+		set_variable = { GAK_iop_manufacturing_tech_eta_base = 200 }
+	}
+
+	clear_array = GAK_iop_manufacturing_production_product_array
+
+	add_to_array = { GAK_iop_manufacturing_production_product_array = 1 }
+	add_to_array = { GAK_iop_manufacturing_production_product_array = 2 }
+	add_to_array = { GAK_iop_manufacturing_production_product_array = 3 }
+	add_to_array = { GAK_iop_manufacturing_production_product_array = 17 }
+	add_to_array = { GAK_iop_manufacturing_production_product_array = 1 } # dummy
+
+	1 = {
+		set_variable = { GAK_iop_manufacturing_production_product_count = 200 }
+		set_variable = { GAK_iop_manufacturing_production_product_count_weekly = 30 }
+		set_variable = { GAK_iop_manufacturing_production_product_frame = 2 }
+		set_variable = { GAK_iop_manufacturing_production_product_purchase_cost_factor = 0.001 }
+	}
+	2 = {
+		set_variable = { GAK_iop_manufacturing_production_product_count = 0 }
+		set_variable = { GAK_iop_manufacturing_production_product_count_weekly = 0 }
+		set_variable = { GAK_iop_manufacturing_production_product_frame = 1 }
+		set_variable = { GAK_iop_manufacturing_production_product_purchase_cost_factor = 0.005 }
+	}
+	3 = {
+		set_variable = { GAK_iop_manufacturing_production_product_count = 0 }
+		set_variable = { GAK_iop_manufacturing_production_product_count_weekly = 0 }
+		set_variable = { GAK_iop_manufacturing_production_product_frame = 1 }
+		set_variable = { GAK_iop_manufacturing_production_product_purchase_cost_factor = 0.01 }
+	}
+	17 = {
+		set_variable = { GAK_iop_manufacturing_production_product_count = 0 }
+		set_variable = { GAK_iop_manufacturing_production_product_count_weekly = 0 }
+		set_variable = { GAK_iop_manufacturing_production_product_frame = 1 }
+		set_variable = { GAK_iop_manufacturing_production_product_purchase_cost_factor = 0.003 }
+	}
+
+	set_variable = { GAK_iop_manufacturing_production_product_selected = 1 }
+
+	set_country_flag = GAK_iop_manufacturing_active
+	custom_effect_tooltip = GAK_iop_manufacturing_active_tt
+
+	GAK_iop_manufacturing_reload = yes
+}
+
+GAK_iop_manufacturing_reload = {
+	add_to_variable = { GAK_iop_manufacturing_dirty = 1 }
+	add_to_variable = { GAK_iop_manufacturing_research_dirty = 1 }
+}
+
+GAK_iop_manufacturing_tech_research_select = {
+	set_variable = { GAK_iop_manufacturing_tech_selected = temp_tech }
+
+	set_variable = { temp_tech:GAK_iop_manufacturing_tech_eta = temp_tech:GAK_iop_manufacturing_tech_eta_base }
+
+	set_temp_variable = { temp_modifier = 1 }
+	add_to_temp_variable = { temp_modifier = modifier@GAK_iop_research_speed_factor }
+
+	multiply_variable = { temp_tech:GAK_iop_manufacturing_tech_eta = temp_modifier }
+	round_variable = temp_tech:GAK_iop_manufacturing_tech_eta
+
+	set_variable = { temp_tech:GAK_iop_manufacturing_tech_progress = 0 }
+
+	GAK_iop_manufacturing_reload = yes
+}
+
+GAK_iop_manufacturing_tech_research_pulse = {
+	if = {
+		limit = {
+			check_variable = { GAK_iop_manufacturing_tech_selected > 0 }
+		}
+		subtract_from_variable = { GAK_iop_manufacturing_tech_selected:GAK_iop_manufacturing_tech_eta = 1 }
+
+		if = {
+			limit = {
+				check_variable = { GAK_iop_manufacturing_tech_selected:GAK_iop_manufacturing_tech_eta < 1 } # dummy proofing
+			}
+			GAK_iop_manufacturing_tech_research_end = yes
+		}
+		else = {
+			set_variable = { GAK_iop_manufacturing_tech_selected:GAK_iop_manufacturing_tech_progress = 100 }
+			set_temp_variable = { temp_tech_progress = GAK_iop_manufacturing_tech_selected:GAK_iop_manufacturing_tech_eta }
+			multiply_temp_variable = { temp_tech_progress = 100 }
+			divide_temp_variable = { temp_tech_progress = GAK_iop_manufacturing_tech_selected:GAK_iop_manufacturing_tech_eta_base }
+			subtract_from_variable = { GAK_iop_manufacturing_tech_selected:GAK_iop_manufacturing_tech_progress = temp_tech_progress }
+		}
+	}
+
+	GAK_iop_manufacturing_reload = yes
+}
+
+GAK_iop_manufacturing_production_product_pulse = {
+	for_each_loop = {
+		array = GAK_iop_manufacturing_production_product_array
+	
+		add_to_variable = { v:GAK_iop_manufacturing_production_product_count = v:GAK_iop_manufacturing_production_product_count_weekly }
+	}
+
+	GAK_iop_manufacturing_reload = yes
+}
+
+GAK_iop_manufacturing_tech_research_end = {
+	if = {
+		limit = {
+			check_variable = { GAK_iop_manufacturing_tech_selected = 1 }
+		}
+		set_technology = { tech_first_gen_frame = 1 popup = no }
+		set_variable = { 1.GAK_iop_manufacturing_tech_status = 3 }
+		set_variable = { 2.GAK_iop_manufacturing_tech_status = 2 }
+		set_variable = { 1.GAK_iop_manufacturing_production_product_count_weekly = 30 }
+	}
+	else_if = {
+		limit = {
+			check_variable = { GAK_iop_manufacturing_tech_selected = 2 }
+		}
+		set_technology = { tech_second_gen_frame = 1 popup = no }
+		set_variable = { 2.GAK_iop_manufacturing_tech_status = 3 }
+		set_variable = { 3.GAK_iop_manufacturing_tech_status = 2 }
+		set_variable = { 2.GAK_iop_manufacturing_production_product_count_weekly = 20 }
+	}
+	else_if = {
+		limit = {
+			check_variable = { GAK_iop_manufacturing_tech_selected = 3 }
+		}
+		set_technology = { tech_third_gen_frame = 1 popup = no }
+		set_variable = { 3.GAK_iop_manufacturing_tech_status = 3 }
+		set_variable = { 3.GAK_iop_manufacturing_production_product_count_weekly = 10 }
+	}
+	else_if = {
+		limit = {
+			check_variable = { GAK_iop_manufacturing_tech_selected = 6 }
+		}
+		set_technology = { tech_cold_weather_upgrades = 1 popup = no }
+		set_variable = { 6.GAK_iop_manufacturing_tech_status = 3 }
+		set_variable = { 7.GAK_iop_manufacturing_tech_status = 2 }
+	}
+	else_if = {
+		limit = {
+			check_variable = { GAK_iop_manufacturing_tech_selected = 7 }
+		}
+		set_technology = { tech_extreme_environment_upgrades = 1 popup = no }
+		set_variable = { 7.GAK_iop_manufacturing_tech_status = 3 }
+		set_variable = { 8.GAK_iop_manufacturing_tech_status = 2 }
+	}
+	else_if = {
+		limit = {
+			check_variable = { GAK_iop_manufacturing_tech_selected = 8 }
+		}
+		set_technology = { tech_desert_upgrades = 1 popup = no }
+		set_variable = { 8.GAK_iop_manufacturing_tech_status = 3 }
+	}
+	else_if = {
+		limit = {
+			check_variable = { GAK_iop_manufacturing_tech_selected = 9 }
+		}
+		set_technology = { tech_zener_link_extensions = 1 popup = no }
+		set_variable = { 9.GAK_iop_manufacturing_tech_status = 3 }
+		set_variable = { 10.GAK_iop_manufacturing_tech_status = 2 }
+	}
+	else_if = {
+		limit = {
+			check_variable = { GAK_iop_manufacturing_tech_selected = 10 }
+		}
+		set_technology = { tech_zener_net = 1 popup = no }
+		set_variable = { 10.GAK_iop_manufacturing_tech_status = 3 }
+		set_variable = { 11.GAK_iop_manufacturing_tech_status = 2 }
+	}
+	else_if = {
+		limit = {
+			check_variable = { GAK_iop_manufacturing_tech_selected = 11 }
+		}
+		set_technology = { tech_zener_web = 1 popup = no }
+		set_variable = { 11.GAK_iop_manufacturing_tech_status = 3 }
+	}
+	else_if = {
+		limit = {
+			check_variable = { GAK_iop_manufacturing_tech_selected = 12 }
+		}
+		set_technology = { tech_dummy_links = 1 popup = no }
+		set_variable = { 12.GAK_iop_manufacturing_tech_status = 3 }
+		set_variable = { 13.GAK_iop_manufacturing_tech_status = 2 }
+	}
+	else_if = {
+		limit = {
+			check_variable = { GAK_iop_manufacturing_tech_selected = 13 }
+		}
+		set_technology = { tech_smart_links = 1 popup = no }
+		set_variable = { 13.GAK_iop_manufacturing_tech_status = 3 }
+	}
+	else_if = {
+		limit = {
+			check_variable = { GAK_iop_manufacturing_tech_selected = 14 }
+		}
+		set_technology = { tech_weapon_imprints = 1 popup = no }
+		set_variable = { 14.GAK_iop_manufacturing_tech_status = 3 }
+		set_variable = { 15.GAK_iop_manufacturing_tech_status = 2 }
+	}
+	else_if = {
+		limit = {
+			check_variable = { GAK_iop_manufacturing_tech_selected = 15 }
+		}
+		set_technology = { tech_secondary_imprints = 1 popup = no }
+		set_variable = { 15.GAK_iop_manufacturing_tech_status = 3 }
+		set_variable = { 16.GAK_iop_manufacturing_tech_status = 2 }
+	}
+	else_if = {
+		limit = {
+			check_variable = { GAK_iop_manufacturing_tech_selected = 16 }
+		}
+		set_technology = { tech_heavy_weapon_imprints = 1 popup = no }
+		set_variable = { 16.GAK_iop_manufacturing_tech_status = 3 }
+		set_variable = { 17.GAK_iop_manufacturing_tech_status = 2 }
+	}
+	else_if = {
+		limit = {
+			check_variable = { GAK_iop_manufacturing_tech_selected = 17 }
+		}
+		set_technology = { tech_heavy_ordnance_corps = 1 popup = no }
+		set_variable = { 17.GAK_iop_manufacturing_tech_status = 3 }
+		set_variable = { 17.GAK_iop_manufacturing_production_product_count_weekly = 15 }
+	}
+	else_if = {
+		limit = {
+			check_variable = { GAK_iop_manufacturing_tech_selected = 18 }
+		}
+		set_technology = { tech_independent_combat_protocols = 1 popup = no }
+		set_variable = { 18.GAK_iop_manufacturing_tech_status = 3 }
+		set_variable = { 19.GAK_iop_manufacturing_tech_status = 2 }
+	}
+	else_if = {
+		limit = {
+			check_variable = { GAK_iop_manufacturing_tech_selected = 19 }
+		}
+		set_technology = { tech_self_repair_kits = 1 popup = no }
+		set_variable = { 19.GAK_iop_manufacturing_tech_status = 3 }
+		set_variable = { 20.GAK_iop_manufacturing_tech_status = 2 }
+	}
+	else_if = {
+		limit = {
+			check_variable = { GAK_iop_manufacturing_tech_selected = 20 }
+		}
+		set_technology = { tech_doll_to_doll_imprints = 1 popup = no }
+		set_variable = { 20.GAK_iop_manufacturing_tech_status = 3 }
+	}
+	else_if = {
+		limit = {
+			check_variable = { GAK_iop_manufacturing_tech_selected = 21 }
+		}
+		set_technology = { tech_grey_box = 1 popup = no }
+		set_variable = { 21.GAK_iop_manufacturing_tech_status = 3 }
+		set_variable = { 22.GAK_iop_manufacturing_tech_status = 2 }
+	}
+	else_if = {
+		limit = {
+			check_variable = { GAK_iop_manufacturing_tech_selected = 22 }
+		}
+		set_technology = { tech_built_in_black_box = 1 popup = no }
+		set_variable = { 22.GAK_iop_manufacturing_tech_status = 3 }
+		set_variable = { 23.GAK_iop_manufacturing_tech_status = 2 }
+	}
+	else_if = {
+		limit = {
+			check_variable = { GAK_iop_manufacturing_tech_selected = 23 }
+		}
+		set_technology = { tech_zener_net_black_box = 1 popup = no }
+		set_variable = { 24.GAK_iop_manufacturing_tech_status = 3 }
+	}
+	else_if = {
+		limit = {
+			check_variable = { GAK_iop_manufacturing_tech_selected = 24 }
+		}
+		set_technology = { tech_hardened_internals = 1 popup = no }
+		set_variable = { 24.GAK_iop_manufacturing_tech_status = 3 }
+		set_variable = { 25.GAK_iop_manufacturing_tech_status = 2 }
+	}
+	else_if = {
+		limit = {
+			check_variable = { GAK_iop_manufacturing_tech_selected = 25 }
+		}
+		set_technology = { tech_subdermal_armor = 1 popup = no }
+		set_variable = { 25.GAK_iop_manufacturing_tech_status = 3 }
+		set_variable = { 26.GAK_iop_manufacturing_tech_status = 2 }
+	}
+	else_if = {
+		limit = {
+			check_variable = { GAK_iop_manufacturing_tech_selected = 26 }
+		}
+		set_technology = { tech_combat_synth_skin = 1 popup = no }
+		set_variable = { 26.GAK_iop_manufacturing_tech_status = 3 }
+	}
+
+	set_country_flag = GAK_iop_manufacturing_research_completed_flag
+	set_variable = { GAK_iop_manufacturing_research_completed_tech = GAK_iop_manufacturing_tech_selected }
+
+	clear_variable = GAK_iop_manufacturing_tech_selected
+}

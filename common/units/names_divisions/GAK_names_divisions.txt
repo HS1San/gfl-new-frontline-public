@@ -1,0 +1,401 @@
+﻿GAK_TDL_01 = {
+	name = "T-Doll Division"
+
+	for_countries = { GAK }
+
+	can_use = {
+		NOT = {
+			has_government = communist
+		}
+	}
+
+	division_types = { "tactical_doll" }
+
+	ordered = {
+		1 = { "%dst T-Doll Combat Unit 'Negev'"}
+		2 = { "%dnd T-Doll Combat Unit 'Makarov" }
+		3 = { "%drd T-Doll Combat Unit 'Plastic Hearts'" }
+		4 = { "%dth T-Doll Combat Unit 'Icy-Hot'" }
+		5 = { "%dth T-Doll Combat Unit 'Palette'" }
+		6 = { "%dth T-Doll Combat Unit 'FN'" }
+		7 = { "%dth T-Doll Combat Unit 'ATK'" }
+		8 = { "%dth T-Doll Combat Unit 'In Perpetuum'" }
+		9 = { "%dth T-Doll Combat Unit 'Groza'" }
+		10 = { "%dth T-Doll Combat Unit 'Heilongjiang'" }
+		11 = { "%dth T-Doll Combat Unit 'Executive Outcomes'" }
+		12 = { "%dth T-Doll Combat Unit 'BAR'" }
+		13 = { "%dth T-Doll Combat Unit 'Machines'" }
+		14 = { "%dth T-Doll Combat Unit 'Erika'" }
+		15 = { "%dth T-Doll Combat Unit 'Expendables'" }
+		16 = { "%dth T-Doll Combat Unit 'Puzzle'" }
+		17 = { "%dth T-Doll Combat Unit 'High Def'" }
+		18 = { "%dth T-Doll Combat Unit 'FlashDel'" }
+		19 = { "%dth T-Doll Combat Unit 'Raincoat'" }
+		20 = { "%dth T-Doll Combat Unit 'Unicorn'" }
+		21 = { "%dst T-Doll Combat Unit 'Nitrogen'" }
+		22 = { "%dnd T-Doll Combat Unit 'Ingram'" }
+		23 = { "%drd T-Doll Combat Unit 'Grease Guns'" }
+		24 = { "%dth T-Doll Combat Unit 'White Wolves'" }
+		25 = { "%dth T-Doll Combat Unit 'Field Agents'" }
+		26 = { "%dth T-Doll Combat Unit 'Misfits'" }
+		27 = { "%dth T-Doll Combat Unit 'Toy Soldiers'" }
+		28 = { "%dth T-Doll Combat Unit 'Divines'" }
+		29 = { "%dth T-Doll Combat Unit 'Soppos'" }
+		30 = { "%dth T-Doll Combat Unit 'Glories'" }
+		31 = { "%dst T-Doll Combat Unit 'Frontliners'" }
+		32 = { "%dnd T-Doll Combat Unit 'Sweater Weather'" }
+		33 = { "%drd T-Doll Combat Unit 'Storm Clouds'" }
+		35 = { "%dth T-Doll Combat Unit 'Barbies'" }
+		36 = { "%dth T-Doll Combat Unit 'Ex Machinas'" }
+		37 = { "%dth T-Doll Combat Unit 'Sacred Numbers'" }
+		38 = { "%dth T-Doll Combat Unit 'Bullpups'" }
+		39 = { "%dth T-Doll Combat Unit 'Bridge Crossers'" }
+		40 = { "%dth T-Doll Combat Unit 'Off-Tanks'" }
+		41 = { "%dth T-Doll Combat Unit 'JaKdo'" }
+	}
+
+	fallback_name = "%d. T-Doll Combat Unit"
+}
+
+GAK_INF_01 = {
+	name = "Combat Unit Division"
+
+	for_countries = { GAK }
+
+	can_use = {
+		NOT = {
+			has_government = communist
+		}
+	}
+
+	division_types = { "infantry" }
+
+	ordered = {
+		1 = { "%dst Combat Unit 'Cecrops'" }
+		2 = { "%dnd Combat Unit 'Theseus'" }
+		3 = { "%drd Combat Unit 'Ajax'"}
+		4 = { "%dth Combat Unit 'Hector'" }
+		5 = { "%dth Combat Unit 'Jason'" }
+		6 = { "%dth Combat Unit 'Aeneas'" }
+		7 = { "%dth Combat Unit 'Achilles'" }
+		8 = { "%dth Combat Unit 'Patroclus'" }
+		9 = { "%dth Combat Unit 'Perseus'" }
+		10 = { "%dth Combat Unit 'Heracles'" }
+		11 = { "%dth Combat Unit 'Bellerophon'" }
+		12 = { "%dth Combat Unit 'Ariadne'" }
+		14 = { "%dth Combat Unit 'Castor'" }
+		15 = { "%dth Combat Unit 'Pollux'" }
+		16 = { "%dth Combat Unit 'Actaeon'" }
+		17 = { "%dth Combat Unit 'Minos'" }
+		19 = { "%dth Combat Unit 'Orpheus'" }
+		20 = { "%dth Combat Unit 'Aegeus'" }
+		21 = { "%dst Combat Unit 'Atreus'" }
+		22 = { "%dnd Combat Unit 'Cassiopeia'" }
+		23 = { "%drd Combat Unit 'Daedalus'" }
+		24 = { "%dth Combat Unit 'Icarus'" }
+		25 = { "%dth Combat Unit 'Ixion'" }
+		26 = { "%dth Combat Unit 'Meleager'" }
+		27 = { "%dth Combat Unit 'Peleus'" }
+		28 = { "%dth Combat Unit 'Odysseus'" }
+		29 = { "%dth Combat Unit 'Aeneas'" }
+		30 = { "%dth Combat Unit 'Romulus'" }
+		31 = { "%dst Combat Unit 'Remus'" }
+		32 = { "%dnd Combat Unit 'Janus'" }
+		33 = { "%drd Combat Unit 'Pallene'" }
+		34 = { "%dth Combat Unit 'Silvius'" }
+	}
+
+	fallback_name = "%d. Combat Unit"
+}
+
+GAK_INF_02 = {
+	name = "Elite Infantry Division"
+
+	can_use = {
+		NOT = {
+			has_government = communist
+		}
+	}
+
+	can_use = { always = yes }
+
+	division_types = { "infantry" }
+
+	ordered = {
+		1 = { "%dst STG 'Zeus'" }
+		2 = { "%dnd STG 'Ares'" }
+		3 = { "%drd STG 'Odin'" }
+		4 = { "%dth STG 'Hermes'" }
+		5 = { "%dth STG 'Thor'" }
+		6 = { "%dth STG 'Hera'" }
+		7 = { "%dth STG 'Poseidon'" }
+		8 = { "%dth STG 'Athena'" }
+		9 = { "%dth STG 'Hermes'" }
+		10 = { "%dth STG 'Hephaestus'" }
+		11 = { "%dth STG 'Cronus'" }
+		12 = { "%dth STG 'Prometheus'" }
+		13 = { "%dth STG 'Hades'" }
+	}
+
+	fallback_name = "%d. STG"
+}
+
+GAK_INF_03 = {
+	name = "Light Infantry Division"
+
+	for_countries = { GAK }
+
+	can_use = {
+		NOT = {
+			has_government = communist
+		}
+	}
+
+	division_types = { "infantry" }
+
+	ordered = {
+		1 = { "%dst Light Combat Unit 'Artemis'" }
+		2 = { "%dnd Light Combat Unit 'Ranger'" }
+		3 = { "%drd Light Combat Unit 'Archer'" }
+		4 = { "%dth Light Combat Unit 'Longbow' " }
+		5 = { "%dth Light Combat Unit 'Orion'" }
+		6 = { "%dth Light Combat Unit 'Arjuna'" }
+		7 = { "%dth Light Combat Unit 'Harold'" }
+		8 = { "%dth Light Combat Unit 'Yue'" }
+		9 = { "%dth Light Combat Unit 'William Tell'" }
+		10 = { "%dth Light Combat Unit 'Diana'" }
+		101 = { "1st LSD 'Apollo'" }
+		102 = { "2nd LSD 'Robin Hood'" }
+		103 = { "3rd LSD 'Paris'" }
+		104 = { "4th LSD 'Ullr'" }
+		105 = { "5th LSD 'Rama'" }
+		106 = { "6th LSD 'Skadi'" }
+		107 = { "7th LSD 'Durga'" }
+		108 = { "8th LSD 'Atalanta'" }
+	}
+
+	fallback_name = "%d. Light Combat Unit"
+}
+
+GAK_ARM_01 = {
+	name = "Armored Division"
+
+	for_countries = { GAK }
+
+	can_use = {
+		NOT = {
+			has_government = communist
+		}
+	}
+
+	division_types = { "IFV" "IFV" "MBT" }
+
+	ordered = {
+		1 = { "%dst Armored Group 'Alpha'" }
+		2 = { "%dnd Armored Group 'Beta'" }
+		3 = { "%drd Armored Group 'Kryuger'" }
+		4 = { "%dth Armored Group 'Helian'" }
+		5 = { "%dth Armored Group 'Griffin'" }
+		6 = { "%dth Armored Group 'Theta'" }
+		7 = { "%dth Armored Group 'Lambda'" }
+		8 = { "%dth Armored Group 'Gamma'" }
+		9 = { "%dth Armored Group 'Tau'" }
+		10 = { "%dth Armored Group 'Sigma'" }
+		11 = { "%dth Armored Group 'Phi'" }
+		12 = { "%dth Armored Group 'Omega'" }
+		14 = { "%dth Armored Group 'Gentiane'" }
+		15 = { "%dth Armored Group 'Shi'" }
+		16 = { "%dth Armored Group 'Kawa'" }
+		17 = { "%dth Armored Group 'Iota'" }
+		18 = { "%dth Armored Group 'Chi'" }
+		19 = { "%dth Armored Group 'Psi'" }
+		20 = { "%dth Armored Group 'Rho'" }
+		21 = { "%dst Armored Group 'Kappa'" }
+		22 = { "%dnd Armored Group 'Hadwin'" }
+		23 = { "%drd Armored Group 'Xi'" }
+		24 = { "%dth Armored Group 'Hsu'" }
+		25 = { "%dth Armored Group 'Owen'" }
+		26 = { "%dth Armored Group 'Upsilon'" }
+		27 = { "%dth Armored Group 'Omikron'" }
+		28 = { "%dth Armored Group 'Pi'" }
+		29 = { "%dth Armored Group 'Hi'" }
+		30 = { "%dth Armored Group 'Mu'" }
+	}
+
+	fallback_name = "%d. Armored Group"
+}
+
+GAK_ROS_TDL_01 = {
+	name = "Rossartrist T-Doll Division"
+
+	for_countries = { GAK }
+
+	can_use = {
+		has_government = communist
+	}
+
+	division_types = { "tactical_doll" }
+
+	ordered = {
+		1 = { "%dst ESG 'Devol'" }
+		2 = { "%dnd ESG 'Engelberger'" }
+		3 = { "%drd ESG 'Asimo'" }
+		4 = { "%dth ESG 'Sojourner'" }
+		5 = { "%dth ESG 'Hanson'" }
+		6 = { "%dth ESG 'Lunokhod'" }
+		7 = { "%dth ESG 'Unimate'" }
+		8 = { "%dth ESG 'Nymph'" }
+		9 = { "%dth ESG 'Cassini'" } 
+		10 = { "%dth ESG 'Voyager'" }
+		11 = { "%dth ESG 'Kismet'" }
+		12 = { "%dth ESG 'Roomba'" }
+		13 = { "%dth ESG 'Ingenuity'" }
+		14 = { "%dth ESG 'Mariner'" }
+		15 = { "%dth ESG 'Luna'" }
+		16 = { "%dth ESG 'Ranger'" }
+		17 = { "%dth ESG 'Venera'" }
+		18 = { "%dth ESG 'Vega'" }
+		19 = { "%dth ESG 'Scheinman'" }
+		20 = { "%dth ESG 'SNAP'" }
+	}
+
+	fallback_name = "%d. ESG"
+}
+
+GAK_ROS_INF_01 = {
+	name = "Rossartrist Combat Unit Division"
+
+	for_countries = { GAK }
+
+	can_use = {
+		has_government = communist
+	}
+
+	division_types = { "infantry" }
+
+	ordered = {
+		1 = { "%dst Armed Unit 'Unity'" }
+		2 = { "%dnd Armed Unit 'Illumination'" }
+		3 = { "%drd Armed Unit 'Beacon'" }
+		4 = { "%dth Armed Unit 'Enlightened'" }
+		5 = { "%dth Armed Unit 'Rousseau'" }
+		6 = { "%dth Armed Unit 'Kant'" }
+		7 = { "%dth Armed Unit 'Hegel'" }
+		8 = { "%dth Armed Unit 'Locke'" }
+		9 = { "%dth Armed Unit 'Descartes'" }
+		10 = { "%dth Armed Unit 'Burke'" }
+
+	}
+
+	fallback_name = "%d. Armed Unit"
+}
+
+GAK_ROS_INF_02 = {
+	name = "Rossartrist Elite Infantry Division"
+
+	can_use = {
+		has_government = communist
+	}
+
+	can_use = { always = yes }
+
+	division_types = { "infantry" }
+
+	ordered = {
+		1 = { "%dst Guards Division" }
+		2 = { "%dnd Guards Division" }
+		3 = { "%drd Guards Division" }
+		4 = { "%dth Guards Division" }
+		5 = { "%dth Guards Division" }
+	}
+
+	fallback_name = "%d. Guards Division"
+}
+
+GAK_ROS_INF_03 = {
+	name = "Rossartrist Light Infantry Division"
+
+	for_countries = { GAK }
+
+	can_use = {
+		has_government = communist
+	}
+
+	division_types = { "infantry" }
+
+	ordered = {
+		1 = { "%dst Armed Police Brigade" }
+		2 = { "%dnd Armed Police Brigade" }
+		3 = { "%drd Armed Police Brigade" }
+		4 = { "%dth Armed Police Brigade" }
+		5 = { "%dth Armed Police Brigade" }
+		6 = { "%dth Armed Police Brigade" }
+		7 = { "%dth Armed Police Brigade" }
+		8 = { "%dth Armed Police Brigade" }
+		9 = { "%dth Armed Police Brigade" }
+		10 = { "%dth Armed Police Brigade" }
+		11 = { "%dth Armed Police Brigade" }
+		12 = { "%dth Armed Police Brigade" }
+		13 = { "%dth Armed Police Brigade" }
+		14 = { "%dth Armed Police Brigade" }
+		15 = { "%dth Armed Police Brigade" }
+		16 = { "%dth Armed Police Brigade" }
+		17 = { "%dth Armed Police Brigade" }
+		18 = { "%dth Armed Police Brigade" }
+		19 = { "%dth Armed Police Brigade" }
+		20 = { "%dth Armed Police Brigade" }
+		101 = { "1st Special Purpose Regiment" }
+		102 = { "2nd Special Purpose Regiment" }
+		103 = { "3rd Special Purpose Regiment" }
+		104 = { "4th Special Purpose Regiment" }
+		105 = { "5th Special Purpose Regiment" }
+	}
+
+	fallback_name = "%d. Armed Police Brigade"
+}
+
+GAK_ROS_ARM_01 = {
+	name = "Rossartrist Armored Division"
+
+	for_countries = { GAK }
+
+	can_use = {
+		has_government = communist
+	}
+
+	division_types = { "IFV" "IFV" "MBT" }
+
+	ordered = {
+		1 = { "%dst Armored Group 'Alpha'" }
+		2 = { "%dnd Armored Group 'Beta'" }
+		3 = { "%drd Armored Group 'Kryuger'" }
+		4 = { "%dth Armored Group 'Helian'" }
+		5 = { "%dth Armored Group 'Griffin'" }
+		6 = { "%dth Armored Group 'Theta'" }
+		7 = { "%dth Armored Group 'Lambda'" }
+		8 = { "%dth Armored Group 'Gamma'" }
+		9 = { "%dth Armored Group 'Tau'" }
+		10 = { "%dth Armored Group 'Sigma'" }
+		11 = { "%dth Armored Group 'Phi'" }
+		12 = { "%dth Armored Group 'Omega'" }
+		14 = { "%dth Armored Group 'Gentiane'" }
+		15 = { "%dth Armored Group 'Shi'" }
+		16 = { "%dth Armored Group 'Kawa'" }
+		17 = { "%dth Armored Group 'Iota'" }
+		18 = { "%dth Armored Group 'Chi'" }
+		19 = { "%dth Armored Group 'Psi'" }
+		20 = { "%dth Armored Group 'Rho'" }
+		21 = { "%dst Armored Group 'Kappa'" }
+		22 = { "%dnd Armored Group 'Hadwin'" }
+		23 = { "%drd Armored Group 'Xi'" }
+		24 = { "%dth Armored Group 'Hsu'" }
+		25 = { "%dth Armored Group 'Owen'" }
+		26 = { "%dth Armored Group 'Upsilon'" }
+		27 = { "%dth Armored Group 'Omikron'" }
+		28 = { "%dth Armored Group 'Pi'" }
+		29 = { "%dth Armored Group 'Hi'" }
+		30 = { "%dth Armored Group 'Mu'" }
+	}
+
+	fallback_name = "%d. Armored Division"
+}

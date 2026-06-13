@@ -1,0 +1,3622 @@
+﻿focus_tree = {
+	id = GAK_focus
+	country = {
+		factor = 0
+		modifier = {
+			add = 10
+			tag = GAK
+		}
+	}
+	default = no
+
+	initial_show_position = { focus = GAK_strange_new_world }
+
+	shared_focus = GAK_strange_new_world
+	shared_focus = GAK_the_long_haul
+
+	shared_focus = GAK_lighting_the_match
+	shared_focus = GAK_cutting_through_the_fog
+
+	shared_focus = GAK_the_day_after
+	shared_focus = GAK_cleaning_our_wounds
+
+	shared_focus = GAK_assemble_the_council
+
+	shared_focus = GAK_torch_over_siberia
+	shared_focus = GAK_reclaiming_the_atom
+}
+
+shared_focus = {
+	id = GAK_strange_new_world
+	icon = GFX_GAK_Strange_New_World
+	allow_branch = {
+		has_country_flag = GAK_pre_regional_tree_1
+	}
+	cost = 1
+	x = 9
+	y = 0
+	completion_reward = {
+		log = "[GetDateText]: [Root.GetName]: Focus GAK_strange_new_world"
+		country_event = { id = griffin_and_kryuger_pre_regional.1 hours = 6 }
+		hidden_effect = {
+			country_event = { id = griffin_and_kryuger_pre_regional.43 days = 5 }
+		}
+	}
+}
+
+shared_focus = {
+	id = GAK_a_new_headquarters
+	icon = GFX_GAK_Our_New_Headquarters
+	cost = 1
+	x = 0
+	y = 1
+	completion_reward = {
+		log = "[GetDateText]: [Root.GetName]: Focus GAK_a_new_headquarters"
+		576 = {
+			add_building_construction = {
+				type = supply_node
+				level = 1
+				instant_build = yes
+				province = 12615
+			}
+		}
+		build_railway = {
+			level = 1
+			start_province = 12615
+			target_province = 12595
+		}
+		country_event = { id = griffin_and_kryuger_pre_regional.2 hours = 6 }
+	}
+	relative_position_id = GAK_strange_new_world
+	prerequisite = { focus = GAK_strange_new_world }
+}
+
+shared_focus = {
+	id = GAK_evaluate_the_situation
+	icon = GFX_GAK_Evaluate_Our_Situation
+	cost = 1
+	x = -1
+	y = 1
+	completion_reward = {
+		log = "[GetDateText]: [Root.GetName]: Focus GAK_evaluate_the_situation"
+		add_stability = 0.05
+		country_event = { id = griffin_and_kryuger_pre_regional.7 hours = 2 }
+	}
+	relative_position_id = GAK_a_new_headquarters
+	prerequisite = { focus = GAK_a_new_headquarters }
+}
+
+shared_focus = {
+	id = GAK_a_meeting_of_founders
+	icon = GFX_GAK_A_Meeting_Of_Founders
+	cost = 1
+	x = 1
+	y = 1
+	completion_reward = {
+		log = "[GetDateText]: [Root.GetName]: Focus GAK_a_meeting_of_founders"
+		add_command_power = 50
+		add_political_power = 50
+		army_experience = 15
+		country_event = { id = griffin_and_kryuger_pre_regional.3 hours = 24 }
+	}
+	relative_position_id = GAK_a_new_headquarters
+	prerequisite = { focus = GAK_a_new_headquarters }
+	
+}
+
+shared_focus = {
+	id = GAK_assemble_the_general_staff
+	icon = GFX_GAK_Assemble_The_General_Staff
+	cost = 1
+	x = 1
+	y = 1
+	completion_reward = {
+		log = "[GetDateText]: [Root.GetName]: Focus GAK_assemble_the_general_staff"
+		add_command_power = 30
+		army_experience = 15
+		custom_effect_tooltip = GAK_feodor_kamolovich_kamolov_army_recruited_tt
+		set_country_flag = GAK_feodor_kamolovich_kamolov_army_recruited
+		custom_effect_tooltip = GAK_franklin_army_recruited_tt
+		set_country_flag = GAK_franklin_army_recruited
+		custom_effect_tooltip = GAK_shi_jun_army_recruited_tt
+		set_country_flag = GAK_shi_jun_army_recruited
+		custom_effect_tooltip = GAK_kawasaki_army_recruited_tt
+		set_country_flag = GAK_kawasaki_army_recruited
+		TNO_improve_army_professionalism_med = yes
+		country_event = { id = griffin_and_kryuger_pre_regional.8 hours = 5 }
+		hidden_effect = {
+			country_event = { id = griffin_and_kryuger_pre_regional.6 days = 3 }
+		}
+	}
+	relative_position_id = GAK_evaluate_the_situation
+	prerequisite = { focus = GAK_evaluate_the_situation }
+	prerequisite = { focus = GAK_a_meeting_of_founders }
+}
+
+shared_focus = {
+	id = GAK_ensuring_the_future
+	icon = GFX_GAK_Ensuring_The_Future
+	cost = 1
+	x = 0
+	y = 1
+	completion_reward = {
+		log = "[GetDateText]: [Root.GetName]: Focus GAK_ensuring_the_future"
+		reverse_add_opinion_modifier = { target = TOM modifier = GAK_border_clashes }
+		add_war_support = 0.05
+		TNO_worsen_military_supervision_policy_effectiveness_med = yes
+		country_event = { id = griffin_and_kryuger_pre_regional.4 hours = 4 }
+	}
+	relative_position_id = GAK_assemble_the_general_staff
+	prerequisite = { focus = GAK_assemble_the_general_staff }
+}
+
+shared_focus = {
+	id = GAK_no_turning_back
+	icon = GFX_GAK_No_Turning_Back
+	cost = 1
+	x = 0
+	y = 1
+	completion_reward = {
+		log = "[GetDateText]: [Root.GetName]: Focus GAK_no_turning_back"
+		add_war_support = 0.05
+		add_stability = -0.05
+		country_event = { id = griffin_and_kryuger_pre_regional.9 hours = 3 }
+	}
+	relative_position_id = GAK_ensuring_the_future
+	prerequisite = { focus = GAK_ensuring_the_future }
+}
+
+shared_focus = {
+	id = GAK_a_war_of_lightning
+	icon = GFX_GAK_Lightning_Warfare
+	cost = 1
+	x = 0
+	y = 1
+	available = {
+		TOM = { has_border_war = no }
+	}
+	select_effect = {
+		TOM = {
+			set_country_flag = cannot_raid
+			set_country_flag = russia_is_raid_target
+		}
+	}
+	completion_reward = {
+		log = "[GetDateText]: [Root.GetName]: Focus GAK_a_war_of_lightning"
+		clr_country_flag = cannot_raid
+		clr_country_flag = russia_is_raid_target
+		set_country_flag = {
+			flag = russia_is_raid_target
+			days = 90
+			value = 1
+		}
+		TOM = {
+			clr_country_flag = cannot_raid
+			clr_country_flag = russia_is_raid_target
+		}
+		start_border_war = {
+			change_state_after_war = no
+			attacker = {
+				state = 888
+				num_provinces = 4
+				on_win = raiding.1
+				on_lose = raiding.3
+				on_cancel = raiding.2
+			}
+			defender = {
+				state = 576
+				num_provinces = 4
+				on_win = raiding.6
+				on_lose = raiding.4
+				on_cancel = raiding.5
+			}
+		}
+		hidden_effect = {
+			set_border_war_data = {
+				attacker = 888
+				defender = 576
+				combat_width = 20
+			}
+		}
+		country_event = { id = griffin_and_kryuger_pre_regional.12 days = 4 }
+		add_timed_idea = { idea = GAK_war_of_lighting days = 30 }
+	}
+	relative_position_id = GAK_no_turning_back
+	prerequisite = { focus = GAK_no_turning_back }
+}
+
+shared_focus = {
+	id = GAK_a_candle_in_the_siberian_wind
+	icon = GFX_GAK_Candle_In_The_Siberian_Wind
+	cost = 1
+	x = 0
+	y = 1
+	available = {
+		NOT = { has_border_war = yes }
+	}
+	completion_reward = {
+		log = "[GetDateText]: [Root.GetName]: Focus GAK_a_candle_in_the_siberian_wind"
+		add_command_power = 50
+		add_political_power = 50
+		add_stability = 0.025
+		custom_effect_tooltip = GAK_new_focus_tree_tt
+		GAK_clear_focus_tree = yes
+		set_country_flag = GAK_pre_regional_tree_2
+		mark_focus_tree_layout_dirty = yes
+	}
+	relative_position_id = GAK_a_war_of_lightning
+	prerequisite = { focus = GAK_a_war_of_lightning }
+}
+
+shared_focus = {
+	id = GAK_the_long_haul
+	icon = GFX_GAK_The_Long_Haul
+	allow_branch = {
+		has_country_flag = GAK_pre_regional_tree_2
+	}
+	cost = 2
+	x = 0
+	y = 0
+	completion_reward = {
+		log = "[GetDateText]: [Root.GetName]: Focus GAK_the_long_haul"
+		add_ideas = GAK_a_foggy_future
+	}
+}
+
+shared_focus = {
+	id = GAK_logistics_run_the_world
+	icon = GFX_GAK_Logistics_Run_The_World
+	cost = 2
+	x = -10
+	y = 1
+	completion_reward = {
+		log = "[GetDateText]: [Root.GetName]: Focus GAK_logistics_run_the_world"
+		army_funding_minimal_increase_low = yes
+		
+	}
+	relative_position_id = GAK_the_long_haul
+	prerequisite = { focus = GAK_the_long_haul }
+}
+
+shared_focus = {
+	id = GAK_reintegrating_iop
+	icon = GFX_GAK_Reintegrating_IOP
+	cost = 2
+	x = -1
+	y = 1
+	completion_reward = {
+		log = "[GetDateText]: [Root.GetName]: Focus GAK_reintegrating_iop"
+		swap_ideas = {
+			remove_idea = GAK_where_is_IOP
+			add_idea = GAK_IOP_reintegrated
+		}
+		country_event = { id = griffin_and_kryuger_pre_regional.14 hours = 36 }
+	}
+	relative_position_id = GAK_logistics_run_the_world
+	prerequisite = { focus = GAK_logistics_run_the_world }
+}
+
+shared_focus = {
+	id = GAK_iop_quality_promised
+	icon = GFX_GAK_IoP_Quality_Promised
+	cost = 2
+	x = 0
+	y = 2
+	completion_reward = {
+		log = "[GetDateText]: [Root.GetName]: Focus GAK_iop_quality_promised"
+		army_experience = 20
+		add_equipment_to_stockpile = {
+			type = tactical_doll_equipment_1
+			amount = 100
+			producer = GAK
+		}
+		GAK_iop_manufacturing_initial = yes
+	}
+	relative_position_id = GAK_reintegrating_iop
+	prerequisite = { focus = GAK_reintegrating_iop }
+}
+
+shared_focus = {
+	id = GAK_16labs_lab
+	icon = GFX_GAK_16Lab
+	cost = 2
+	x = 0
+	y = 2
+	completion_reward = {
+		log = "[GetDateText]: [Root.GetName]: Focus GAK_16labs_lab"
+		TNO_improve_research_facilities_high = yes
+		576 = {
+			add_extra_state_shared_building_slots = 1
+			add_building_construction = {
+				type = offices
+				level = 1
+				instant_build = yes
+			}
+		}
+		swap_ideas = {
+			remove_idea = GAK_IOP_reintegrated
+			add_idea = GAK_IOP_reintegrated_2
+		}
+		country_event = { id = griffin_and_kryuger_pre_regional.16 hours = 36 }
+	}
+	relative_position_id = GAK_iop_quality_promised
+	prerequisite = { focus = GAK_iop_quality_promised }
+}
+
+shared_focus = {
+	id = GAK_kalinas_nightmare
+	icon = GFX_GAK_Kalinas_Nightmare
+	cost = 2
+	x = 1
+	y = 1
+	completion_reward = {
+		log = "[GetDateText]: [Root.GetName]: Focus GAK_kalinas_nightmare"
+			swap_ideas = {
+				remove_idea = GAK_nothing_to_spare
+				add_idea = GAK_just_enough
+			}
+			576 = {
+			add_building_construction = {
+				type = supply_node
+				level = 1
+				instant_build = yes
+				province = 10544
+			}
+			}
+			build_railway = {
+				level = 1
+				start_province = 12615
+				target_province = 10544
+			}
+			country_event = { id = griffin_and_kryuger_pre_regional.13 hours = 36 }
+	}
+	relative_position_id = GAK_logistics_run_the_world
+	prerequisite = { focus = GAK_logistics_run_the_world }
+}
+
+shared_focus = {
+	id = GAK_buying_dope_and_beer
+	icon = GFX_GAK_Buying_Dope_And_Beer
+	cost = 2
+	x = 0
+	y = 2
+	completion_reward = {
+		log = "[GetDateText]: [Root.GetName]: Focus GAK_buying_dope_and_beer"
+		add_ideas = GAK_dope_and_beer
+		set_temp_variable = { temp_econ_spending_amount = 0.01 }
+		econ_spend_money_once_effect_raw_money = yes
+		country_event = { id = griffin_and_kryuger_pre_regional.15 hours = 36 }
+	}
+	relative_position_id = GAK_kalinas_nightmare
+	prerequisite = { focus = GAK_kalinas_nightmare }
+}
+
+shared_focus = {
+	id = GAK_griffin_trucking
+	icon = GFX_GAK_Griffin_Trucking
+	cost = 2
+	x = 0
+	y = 2
+	completion_reward = {
+		log = "[GetDateText]: [Root.GetName]: Focus GAK_griffin_trucking"
+		add_equipment_to_stockpile = {
+			type = motorized_equipment
+			amount = 100
+			producer = GAK
+		}
+		swap_ideas = {
+			remove_idea = GAK_just_enough
+			add_idea = GAK_refurbished_logistics
+		}
+		set_temp_variable = { temp_econ_GDP_boost_percentage = 0.20 }
+		econ_GDP_boost_once_percentage = yes
+	}
+	relative_position_id = GAK_buying_dope_and_beer
+	prerequisite = { focus = GAK_buying_dope_and_beer }
+}
+
+shared_focus = {
+	id = GAK_no_rest_for_the_weary
+	icon = GFX_GAK_No_Rest_For_The_Weary
+	cost = 2
+	x = 1
+	y = 1
+	completion_reward = {
+		log = "[GetDateText]: [Root.GetName]: Focus GAK_no_rest_for_the_weary"
+		add_popularity = {
+			ideology = paternalism
+			popularity = 0.05
+		}
+	}
+	relative_position_id = GAK_16labs_lab
+	prerequisite = { focus = GAK_16labs_lab }
+	prerequisite = { focus = GAK_griffin_trucking }
+}
+
+shared_focus = {
+	id = GAK_checking_the_books
+	icon = GFX_GAK_Checking_The_Books
+	cost = 2
+	x = -4
+	y = 1
+	completion_reward = {
+		log = "[GetDateText]: [Root.GetName]: Focus GAK_checking_the_books"
+		TNO_improve_admin_efficiency_low = yes
+		add_stability = 0.05
+		set_country_flag = GAK_war_for_the_company_kryuger_selected
+		GAK_war_for_the_company_initial = yes
+	}
+	relative_position_id = GAK_the_long_haul
+	prerequisite = { focus = GAK_the_long_haul }
+	mutually_exclusive = { focus = GAK_preparing_the_tinder }
+}
+
+shared_focus = {
+	id = GAK_the_documents_that_bind
+	icon = GFX_GAK_The_Documents_That_Bind
+	cost = 2
+	x = -2
+	y = 1
+	completion_reward = {
+		log = "[GetDateText]: [Root.GetName]: Focus GAK_the_documents_that_bind"
+		TNO_improve_admin_efficiency_low = yes
+	}
+	relative_position_id = GAK_checking_the_books
+	prerequisite = { focus = GAK_checking_the_books }
+}
+
+shared_focus = {
+	id = GAK_a_clear_picture
+	icon = GFX_GAK_Building_Lyons_MO
+	cost = 2
+	x = 0
+	y = 2
+	completion_reward = {
+		log = "[GetDateText]: [Root.GetName]: Focus GAK_a_clear_picture"
+		TNO_worsen_public_meetings_policy_effectiveness_low = yes
+		TNO_worsen_political_parties_policy_effectiveness_low = yes
+	}
+	relative_position_id = GAK_the_documents_that_bind
+	prerequisite = { focus = GAK_the_documents_that_bind }
+}
+
+shared_focus = {
+	id = GAK_form_2065
+	icon = GFX_GAK_Form_2065
+	cost = 2
+	x = 0
+	y = 2
+	completion_reward = {
+		log = "[GetDateText]: [Root.GetName]: Focus GAK_form_2065"
+		set_temp_variable = { temp_value = -5 }
+		GAK_war_for_the_company_influence_change = yes
+		custom_effect_tooltip = GAK_war_for_the_company_kryuger_unlock
+		country_event = { id = griffin_and_kryuger_pre_regional.20 hours = 24 }
+	}
+	relative_position_id = GAK_a_clear_picture
+	prerequisite = { focus = GAK_a_clear_picture }
+}
+
+shared_focus = {
+	id = GAK_restart_support_missions
+	icon = GFX_GAK_Restart_Support_Missions
+	cost = 2
+	x = 0
+	y = 2
+	completion_reward = {
+		log = "[GetDateText]: [Root.GetName]: Focus GAK_restart_support_missions"
+		TNO_improve_poverty_low = yes
+		add_stability = 0.05
+		set_temp_variable = { gdp_growth_temp = 0.75 }
+		econ_gdp_growth_change = yes
+	}
+	relative_position_id = GAK_checking_the_books
+	prerequisite = { focus = GAK_checking_the_books }
+}
+
+shared_focus = {
+	id = GAK_working_with_locals
+	icon = GFX_GAK_Working_With_Locals
+	cost = 2
+	x = 0
+	y = 2
+	completion_reward = {
+		log = "[GetDateText]: [Root.GetName]: Focus GAK_working_with_locals"
+		add_command_power = 15
+		add_stability = 0.05
+		set_temp_variable = { gdp_growth_temp = 0.75 }
+		econ_gdp_growth_change = yes
+	}
+	relative_position_id = GAK_restart_support_missions
+	prerequisite = { focus = GAK_restart_support_missions }
+}
+
+shared_focus = {
+	id = GAK_which_side_are_you_on
+	icon = GFX_GAK_Which_Side_Are_You_On
+	cost = 2
+	x = 2
+	y = 1
+	completion_reward = {
+		log = "[GetDateText]: [Root.GetName]: Focus GAK_which_side_are_you_on"
+		add_political_power = 50
+		custom_effect_tooltip = GAK_war_for_the_company_kryuger_unlock
+	}
+	relative_position_id = GAK_checking_the_books
+	prerequisite = { focus = GAK_checking_the_books }
+}
+
+shared_focus = {
+	id = GAK_asking_questions
+	icon = GFX_GAK_Asking_Questions
+	cost = 2
+	x = 0
+	y = 2
+	completion_reward = {
+		log = "[GetDateText]: [Root.GetName]: Focus GAK_asking_questions"
+		add_stability = -0.05
+		custom_effect_tooltip = GAK_war_for_the_company_kryuger_unlock
+	}
+	relative_position_id = GAK_which_side_are_you_on
+	prerequisite = { focus = GAK_which_side_are_you_on }
+}
+
+shared_focus = {
+	id = GAK_kryuger_is_watching
+	icon = GFX_GAK_Kryuger_Is_Watching
+	cost = 2
+	x = 0
+	y = 2
+	completion_reward = {
+		log = "[GetDateText]: [Root.GetName]: Focus GAK_kryuger_is_watching"
+		TNO_worsen_public_meetings_policy_effectiveness_low = yes
+		custom_effect_tooltip = GAK_war_for_the_company_kryuger_unlock
+		country_event = { id = griffin_and_kryuger_pre_regional.21 hours = 48 }
+	}
+	relative_position_id = GAK_asking_questions
+	prerequisite = { focus = GAK_asking_questions }
+}
+
+shared_focus = {
+	id = GAK_connecting_the_dots
+	icon = GFX_GAK_Connecting_The_Dots
+	cost = 2
+	x = 0
+	y = 2
+	completion_reward = {
+		log = "[GetDateText]: [Root.GetName]: Focus GAK_connecting_the_dots"
+		add_political_power = 100
+		country_event = { id = griffin_and_kryuger_pre_regional.22 hours = 24 }
+	}
+	relative_position_id = GAK_working_with_locals
+	prerequisite = { focus = GAK_working_with_locals }
+	prerequisite = { focus = GAK_form_2065 }
+	prerequisite = { focus = GAK_kryuger_is_watching }
+}
+
+shared_focus = {
+	id = GAK_preparing_the_tinder
+	icon = GFX_GAK_Preparing_The_Tinder
+	cost = 2
+	x = 4
+	y = 1
+	completion_reward = {
+		log = "[GetDateText]: [Root.GetName]: Focus GAK_preparing_the_tinder"
+		add_political_power = 100
+		set_country_flag = GAK_war_for_the_company_lyons_selected
+		GAK_war_for_the_company_initial = yes
+		country_event = { id = griffin_and_kryuger_pre_regional.24 hours = 24 }
+	}
+	relative_position_id = GAK_the_long_haul
+	prerequisite = { focus = GAK_the_long_haul }
+	mutually_exclusive = { focus = GAK_checking_the_books }
+}
+
+shared_focus = {
+	id = GAK_we_are_surrounded
+	icon = GFX_GAK_New_Our_Neighbours
+	cost = 2
+	x = -2
+	y = 1
+	completion_reward = {
+		log = "[GetDateText]: [Root.GetName]: Focus GAK_we_are_surrounded"
+		576 = {
+			add_building_construction = {
+				type = bunker
+				level = 1
+				instant_build = yes
+				province = 10544
+			}
+			add_building_construction = {
+				type = bunker
+				level = 1
+				instant_build = yes
+				province = 12555
+			}
+			add_building_construction = {
+				type = bunker
+				level = 1
+				instant_build = yes
+				province = 12655
+			}
+			add_building_construction = {
+				type = bunker
+				level = 1
+				instant_build = yes
+				province = 12615
+			}
+		}
+		country_event = { id = griffin_and_kryuger_pre_regional.23 hours = 24 }
+	}
+	relative_position_id = GAK_preparing_the_tinder
+	prerequisite = { focus = GAK_preparing_the_tinder }
+}
+
+shared_focus = {
+	id = GAK_are_you_ready
+	icon = GFX_GAK_Enlist_With_Griffin_Today
+	cost = 2
+	x = 0
+	y = 2
+	completion_reward = {
+		log = "[GetDateText]: [Root.GetName]: Focus GAK_are_you_ready"
+		army_experience = 25
+		random_army_leader = {
+			limit = {
+				NOT = { is_character = GAK_berezovich_kryuger }
+			}
+			add_skill_level = 1
+		}
+		custom_effect_tooltip = GAK_war_for_the_company_lyons_unlock
+		country_event = { id = griffin_and_kryuger_pre_regional.25 hours = 24 }
+	}
+	relative_position_id = GAK_we_are_surrounded
+	prerequisite = { focus = GAK_we_are_surrounded }
+}
+
+shared_focus = {
+	id = GAK_because_he_isnt
+	icon = GFX_GAK_Because_He_Isnt
+	cost = 2
+	x = 0
+	y = 2
+	completion_reward = {
+		log = "[GetDateText]: [Root.GetName]: Focus GAK_because_he_isnt"
+		add_stability = -0.05
+		add_political_power = 75
+		custom_effect_tooltip = GAK_war_for_the_company_lyons_unlock
+	}
+	relative_position_id = GAK_are_you_ready
+	prerequisite = { focus = GAK_are_you_ready }
+}
+
+shared_focus = {
+	id = GAK_open_the_floodgates
+	icon = GFX_GAK_Open_The_Gates
+	cost = 2
+	x = 0
+	y = 2
+	completion_reward = {
+		log = "[GetDateText]: [Root.GetName]: Focus GAK_open_the_floodgates"
+		add_manpower = 7500
+		TNO_improve_conscription_policy_effectiveness_med = yes
+		set_temp_variable = { gdp_growth_temp = 0.75 }
+		econ_gdp_growth_change = yes
+		hidden_effect = {
+			country_event = { id = griffin_and_kryuger_pre_regional.44 days = 5 }
+		}
+	}
+	relative_position_id = GAK_preparing_the_tinder
+	prerequisite = { focus = GAK_preparing_the_tinder }
+}
+
+shared_focus = {
+	id = GAK_a_common_future
+	icon = GFX_GAK_A_Common_Future
+	cost = 2
+	x = 0
+	y = 2
+	completion_reward = {
+		log = "[GetDateText]: [Root.GetName]: Focus GAK_a_common_future"
+		add_political_power = 75
+		add_stability = 0.05
+		add_popularity = {
+			ideology = communist
+			popularity = 0.05
+		}
+		set_temp_variable = { gdp_growth_temp = 0.75 }
+		econ_gdp_growth_change = yes
+		custom_effect_tooltip = GAK_war_for_the_company_lyons_unlock
+		country_event = { id = griffin_and_kryuger_pre_regional.27 hours = 24 }
+	}
+	relative_position_id = GAK_open_the_floodgates
+	prerequisite = { focus = GAK_open_the_floodgates }
+}
+
+shared_focus = {
+	id = GAK_clarity_of_command
+	icon = GFX_GAK_Clarity_Of_Command
+	cost = 2
+	x = 2
+	y = 1
+	completion_reward = {
+		log = "[GetDateText]: [Root.GetName]: Focus GAK_clarity_of_command"
+		add_command_power = 15
+		hidden_effect = {
+			swap_ideas = {
+				remove_idea = tno_military_supervision_rules_of_engagement
+				add_idea = tno_military_supervision_no_supervision
+			}
+		}
+		effect_tooltip = {
+			swap_ideas = {
+				remove_idea = tno_military_supervision_rules_of_engagement_dummy
+				add_idea = tno_military_supervision_no_supervision_dummy
+			}
+		}
+	}
+	relative_position_id = GAK_preparing_the_tinder
+	prerequisite = { focus = GAK_preparing_the_tinder }
+}
+
+shared_focus = {
+	id = GAK_do_your_duty
+	icon = GFX_GAK_Do_Your_Duty
+	cost = 2
+	x = 0
+	y = 2
+	completion_reward = {
+		log = "[GetDateText]: [Root.GetName]: Focus GAK_do_your_duty"
+		TNO_improve_army_professionalism_med = yes
+		country_event = { id = griffin_and_kryuger_pre_regional.26 hours = 72 }
+	}
+	relative_position_id = GAK_clarity_of_command
+	prerequisite = { focus = GAK_clarity_of_command }
+}
+
+shared_focus = {
+	id = GAK_the_thin_red_line
+	icon = GFX_GAK_The_Thin_Red_Line
+	cost = 2
+	x = 0
+	y = 2
+	completion_reward = {
+		log = "[GetDateText]: [Root.GetName]: Focus GAK_the_thin_red_line"
+		add_political_power = 75
+		custom_effect_tooltip = GAK_war_for_the_company_lyons_unlock
+		country_event = { id = griffin_and_kryuger_pre_regional.28 hours = 4 }
+	}
+	relative_position_id = GAK_do_your_duty
+	prerequisite = { focus = GAK_do_your_duty }
+}
+
+shared_focus = {
+	id = GAK_setting_the_stage
+	icon = GFX_GAK_Setting_The_Stage
+	cost = 2
+	x = 0
+	y = 2
+	completion_reward = {
+		log = "[GetDateText]: [Root.GetName]: Focus GAK_setting_the_stage"
+		set_temp_variable = { temp_value = 5 }
+		GAK_war_for_the_company_influence_change = yes
+		add_political_power = 150
+		country_event = { id = griffin_and_kryuger_pre_regional.29 hours = 48 }
+	}
+	relative_position_id = GAK_a_common_future
+	prerequisite = { focus = GAK_a_common_future }
+	prerequisite = { focus = GAK_because_he_isnt }
+	prerequisite = { focus = GAK_the_thin_red_line }
+}
+
+shared_focus = {
+	id = GAK_no_commander_left_behind
+	icon = GFX_GAK_No_Commander_Left_Behind
+	cost = 2
+	x = 10
+	y = 1
+	completion_reward = {
+		log = "[GetDateText]: [Root.GetName]: Focus GAK_no_commander_left_behind"
+		swap_ideas = {
+			remove_idea = GAK_where_is_everyone
+			add_idea = GAK_a_sputtering_engine
+		}
+		country_event = { id = griffin_and_kryuger_pre_regional.17 hours = 6 }
+	}
+	relative_position_id = GAK_the_long_haul
+	prerequisite = { focus = GAK_the_long_haul }
+}
+
+shared_focus = {
+	id = GAK_hazard_pay
+	icon = GFX_GAK_Hazard_Pay
+	cost = 2
+	x = -1
+	y = 1
+	completion_reward = {
+		log = "[GetDateText]: [Root.GetName]: Focus GAK_hazard_pay"
+		set_temp_variable = { temp_econ_spending_amount = 0.015 }
+		econ_spend_money_once_effect_raw_money = yes
+		add_stability = 0.05
+		swap_ideas = {
+			remove_idea = GAK_a_sputtering_engine
+			add_idea = GAK_nearly_whole
+		}
+	}
+	relative_position_id = GAK_no_commander_left_behind
+	prerequisite = { focus = GAK_no_commander_left_behind }
+	mutually_exclusive = { focus = GAK_you_signed_up_for_this }
+}
+
+shared_focus = {
+	id = GAK_you_signed_up_for_this
+	icon = GFX_GAK_You_Signed_Up_For_This
+	cost = 2
+	x = 1
+	y = 1
+	completion_reward = {
+		log = "[GetDateText]: [Root.GetName]: Focus GAK_you_signed_up_for_this"
+		add_political_power = -50
+		add_stability = -0.05
+		swap_ideas = {
+			remove_idea = GAK_a_sputtering_engine
+			add_idea = GAK_nearly_whole
+		}
+	}
+	relative_position_id = GAK_no_commander_left_behind
+	prerequisite = { focus = GAK_no_commander_left_behind }
+	mutually_exclusive = { focus = GAK_hazard_pay }
+}
+
+shared_focus = {
+	id = GAK_lets_keep_it_brief
+	icon = GFX_GAK_Lets_Keep_It_Brief
+	cost = 2
+	x = 1
+	y = 2
+	completion_reward = {
+		log = "[GetDateText]: [Root.GetName]: Focus GAK_lets_keep_it_brief"
+		every_unit_leader = {
+			add_unit_leader_trait = winter_specialist
+		}
+		country_event = { id = griffin_and_kryuger_pre_regional.18 hours = 2 }
+	}
+	relative_position_id = GAK_hazard_pay
+	prerequisite = {
+		focus = GAK_hazard_pay
+		focus = GAK_you_signed_up_for_this
+	}
+}
+
+shared_focus = {
+	id = GAK_hurry_up_and_wait
+	icon = GFX_GAK_Hurry_Up_And_Wait
+	cost = 2
+	x = 0
+	y = 2
+	completion_reward = {
+		log = "[GetDateText]: [Root.GetName]: Focus GAK_hurry_up_and_wait"
+		army_experience = 20
+		add_doctrine_cost_reduction = {
+			name = land_doc_bonus
+			cost_reduction = 0.75
+			uses = 1
+			category = land_doctrine
+		}
+		576 = {
+			add_building_construction = {
+				type = bunker
+				level = 2
+				instant_build = yes
+				province = 10544
+			}
+			add_building_construction = {
+				type = bunker
+				level = 2
+				instant_build = yes
+				province = 12555
+			}
+			add_building_construction = {
+				type = bunker
+				level = 2
+				instant_build = yes
+				province = 12655
+			}
+			add_building_construction = {
+				type = bunker
+				level = 2
+				instant_build = yes
+				province = 12615
+			}
+			add_building_construction = {
+				type = bunker
+				level = 2
+				instant_build = yes
+				province = 4785
+			}
+			add_building_construction = {
+				type = bunker
+				level = 2
+				instant_build = yes
+				province = 7707
+			}
+		}
+		country_event = { id = griffin_and_kryuger_pre_regional.19 hours = 4 }
+	}
+	relative_position_id = GAK_lets_keep_it_brief
+	prerequisite = { focus = GAK_lets_keep_it_brief }
+}
+
+shared_focus = {
+	id = GAK_a_team_again
+	icon = GFX_GAK_A_Team_Again
+	cost = 2
+	x = 0
+	y = 1
+	completion_reward = {
+		log = "[GetDateText]: [Root.GetName]: Focus GAK_a_team_again"
+		swap_ideas = {
+			remove_idea = GAK_nearly_whole
+			add_idea = GAK_a_new_family
+		}
+	}
+	relative_position_id = GAK_hurry_up_and_wait
+	prerequisite = { focus = GAK_hurry_up_and_wait }
+}
+
+shared_focus = {
+	id = GAK_the_die_is_cast
+	icon = GFX_GAK_The_Die_Is_Cast
+	cost = 2
+	x = -10
+	y = 1
+	completion_reward = {
+		log = "[GetDateText]: [Root.GetName]: Focus GAK_the_die_is_cast"
+		GAK_war_for_the_company_end = yes
+	}
+	relative_position_id = GAK_a_team_again
+	prerequisite = { focus = GAK_a_team_again }
+	prerequisite = { focus = GAK_connecting_the_dots focus = GAK_setting_the_stage }
+	prerequisite = { focus = GAK_no_rest_for_the_weary }
+}
+
+shared_focus = {
+	id = GAK_lighting_the_match
+	icon = GFX_focus_generic_burn_it_down # TNO Icon
+	allow_branch = {
+		has_country_flag = GAK_lyons_pre_regional_tree
+	}
+	cost = 1
+	x = 9
+	y = 0
+	completion_reward = {
+		log = "[GetDateText]: [Root.GetName]: Focus GAK_lighting_the_match"
+		add_political_power = 100
+	}
+}
+
+shared_focus = {
+	id = GAK_counting_the_pieces
+	icon = GFX_GAK_Counting_The_Pieces
+	cost = 1
+	x = -1
+	y = 1
+	completion_reward = {
+		log = "[GetDateText]: [Root.GetName]: Focus GAK_counting_the_pieces"
+		TNO_improve_training_policy_effectiveness_med = yes
+		TNO_improve_military_supervision_policy_effectiveness_med = yes
+	}
+	relative_position_id = GAK_lighting_the_match
+	prerequisite = { focus = GAK_lighting_the_match }
+}
+
+shared_focus = {
+	id = GAK_scouring_the_board
+	icon = GFX_GAK_Changing_The_Game
+	cost = 1
+	x = 1
+	y = 1
+	completion_reward = {
+		log = "[GetDateText]: [Root.GetName]: Focus GAK_scouring_the_board"
+		TNO_improve_admin_efficiency_med = yes
+		country_event = { id = griffin_and_kryuger_pre_regional.31 hours = 24 }
+	}
+	relative_position_id = GAK_lighting_the_match
+	prerequisite = { focus = GAK_lighting_the_match }
+}
+
+shared_focus = {
+	id = GAK_the_ranks_of_pawns
+	icon = GFX_GAK_The_Ranks_Of_Pawns
+	cost = 1
+	x = -1
+	y = 1
+	completion_reward = {
+		log = "[GetDateText]: [Root.GetName]: Focus GAK_the_ranks_of_pawns"
+		TNO_improve_admin_efficiency_low = yes
+		TNO_improve_research_facilities_low = yes
+	}
+	relative_position_id = GAK_counting_the_pieces
+	prerequisite = { focus = GAK_counting_the_pieces }
+	prerequisite = { focus = GAK_scouring_the_board }
+	mutually_exclusive = { focus = GAK_the_gallant_knights }
+	mutually_exclusive = { focus = GAK_the_distant_queen }
+}
+
+shared_focus = {
+	id = GAK_the_gallant_knights
+	icon = GFX_GAK_The_Gallant_Knights
+	cost = 1
+	x = 1
+	y = 1
+	completion_reward = {
+		log = "[GetDateText]: [Root.GetName]: Focus GAK_the_gallant_knights"
+		TNO_improve_army_professionalism_med = yes
+		TNO_improve_conscription_policy_effectiveness_monthly_med = yes
+		army_experience = 25
+	}
+	relative_position_id = GAK_counting_the_pieces
+	prerequisite = { focus = GAK_counting_the_pieces }
+	prerequisite = { focus = GAK_scouring_the_board }
+	mutually_exclusive = { focus = GAK_the_ranks_of_pawns }
+	mutually_exclusive = { focus = GAK_the_distant_queen }
+}
+
+shared_focus = {
+	id = GAK_the_distant_queen
+	icon = GFX_GAK_The_Distant_Queen
+	cost = 1
+	x = 3
+	y = 1
+	completion_reward = {
+		log = "[GetDateText]: [Root.GetName]: Focus GAK_the_distant_queen"
+		TNO_improve_army_professionalism_med = yes
+		TNO_improve_military_supervision_policy_effectiveness_monthly_med = yes
+		add_political_power = 75
+	}
+	relative_position_id = GAK_counting_the_pieces
+	prerequisite = { focus = GAK_counting_the_pieces }
+	prerequisite = { focus = GAK_scouring_the_board }
+	mutually_exclusive = { focus = GAK_the_ranks_of_pawns }
+	mutually_exclusive = { focus = GAK_the_gallant_knights }
+}
+
+shared_focus = {
+	id = GAK_queen_to_f7
+	icon = GFX_GAK_Queen_To_F7
+	cost = 1
+	x = 0
+	y = 1
+	completion_reward = {
+		log = "[GetDateText]: [Root.GetName]: Focus GAK_queen_to_f7"
+		set_temp_variable = { temp_econ_GDP_boost_percentage = 0.10 }
+		econ_GDP_boost_once_percentage = yes
+		country_event = { id = griffin_and_kryuger_pre_regional.32 hours = 24 }
+	}
+	relative_position_id = GAK_the_gallant_knights
+	prerequisite = {
+		focus = GAK_the_ranks_of_pawns
+		focus = GAK_the_gallant_knights
+		focus = GAK_the_distant_queen
+	}
+}
+
+shared_focus = {
+	id = GAK_changing_the_charter
+	icon = GFX_GAK_Changing_The_Charter
+	cost = 1
+	x = -1
+	y = 1
+	completion_reward = {
+		log = "[GetDateText]: [Root.GetName]: Focus GAK_changing_the_charter"
+		TNO_improve_trade_unions_policy_effectiveness_low = yes
+		TNO_improve_public_meetings_policy_effectiveness_low = yes
+		country_event = { id = griffin_and_kryuger_pre_regional.41 hours = 24 }
+	}
+	relative_position_id = GAK_queen_to_f7
+	prerequisite = { focus = GAK_queen_to_f7 }
+}
+
+shared_focus = {
+	id = GAK_the_special_advisory_council
+	icon = GFX_GAK_The_Special_Advisory_Council
+	cost = 1
+	x = 0
+	y = 1
+	completion_reward = {
+		log = "[GetDateText]: [Root.GetName]: Focus GAK_the_special_advisory_council"
+		hidden_effect = {
+			swap_ideas = {
+				remove_idea = tno_vote_franchise_registered_voting
+				add_idea = tno_vote_franchise_elite_voting
+			}
+		}
+		effect_tooltip = {
+			swap_ideas = {
+				remove_idea = tno_vote_franchise_registered_voting_dummy
+				add_idea = tno_vote_franchise_elite_voting_dummy
+			}
+		}
+		TNO_worsen_vote_franchise_policy_effectiveness_low = yes
+		add_stability = 0.05
+	}
+	relative_position_id = GAK_changing_the_charter
+	prerequisite = { focus = GAK_changing_the_charter }
+}
+
+shared_focus = {
+	id = GAK_nobodys_perfect
+	icon = GFX_GAK_Nobodys_Perfect
+	cost = 1
+	x = 1
+	y = 1
+	completion_reward = {
+		log = "[GetDateText]: [Root.GetName]: Focus GAK_nobodys_perfect"
+		add_political_power = 75
+		TNO_improve_press_rights_policy_effectiveness_monthly_low = yes
+		TNO_improve_poverty_low = yes
+	}
+	relative_position_id = GAK_queen_to_f7
+	prerequisite = { focus = GAK_queen_to_f7 }
+}
+
+shared_focus = {
+	id = GAK_meeting_baser_needs
+	icon = GFX_GAK_Meeting_Baser_Needs
+	cost = 1
+	x = 0
+	y = 1
+	completion_reward = {
+		log = "[GetDateText]: [Root.GetName]: Focus GAK_meeting_baser_needs"
+		TNO_improve_minimum_wage_policy_effectiveness_med = yes
+		TNO_improve_pensions_policy_effectiveness_med = yes
+		TNO_improve_poverty_low = yes
+		set_temp_variable = { temp_econ_spending_amount = 0.01 }
+		econ_spend_money_once_effect_raw_money = yes
+	}
+	relative_position_id = GAK_nobodys_perfect
+	prerequisite = { focus = GAK_nobodys_perfect }
+}
+
+shared_focus = {
+	id = GAK_one_final_chance
+	icon = GFX_GAK_One_Final_Chance
+	cost = 1
+	x = 1
+	y = 1
+	completion_reward = {
+		log = "[GetDateText]: [Root.GetName]: Focus GAK_one_final_chance"
+		add_war_support = 0.05
+		add_popularity = { ideology = communist popularity = 0.05 }
+		country_event = { id = griffin_and_kryuger_pre_regional.33 hours = 24 }
+	}
+	relative_position_id = GAK_the_special_advisory_council
+	prerequisite = { focus = GAK_the_special_advisory_council }
+	prerequisite = { focus = GAK_meeting_baser_needs }
+}
+
+shared_focus = {
+	id = GAK_checkmate
+	icon = GFX_GAK_Checkmate
+	cost = 1
+	x = 0
+	y = 1
+	completion_reward = {
+		log = "[GetDateText]: [Root.GetName]: Focus GAK_checkmate"
+		country_event = { id = griffin_and_kryuger_pre_regional.42 days = 1 }
+		remove_ideas = GAK_a_foggy_future
+		add_timed_idea = {
+			idea = GAK_lyons_roar
+			days = 180
+		}
+		clr_country_flag = GAK_war_for_the_company_active
+		GAK_clear_focus_tree = yes
+		set_country_flag = GAK_lyons_smuta_tree
+		mark_focus_tree_layout_dirty = yes
+	}
+	relative_position_id = GAK_one_final_chance
+	prerequisite = { focus = GAK_one_final_chance }
+}
+
+shared_focus = {
+	id = GAK_cutting_through_the_fog
+	icon = GFX_GAK_Cutting_Through_The_Fog
+	allow_branch = {
+		has_country_flag = GAK_kryuger_pre_regional_tree
+	}
+	cost = 1
+	x = 9
+	y = 0
+	completion_reward = {
+		log = "[GetDateText]: [Root.GetName]: Focus GAK_cutting_through_the_fog"
+		add_political_power = 100
+		add_command_power = 25
+	}
+}
+
+shared_focus = {
+	id = GAK_who_art_thou_lyons
+	icon = GFX_GAK_Who_Art_Thou_Lyons
+	cost = 1
+	x = 0
+	y = 1
+	completion_reward = {
+		log = "[GetDateText]: [Root.GetName]: Focus GAK_who_art_thou_lyons"
+		add_stability = 0.05
+		add_popularity = { ideology = paternalism popularity = 0.05 }
+	}
+	relative_position_id = GAK_cutting_through_the_fog
+	prerequisite = { focus = GAK_cutting_through_the_fog }
+}
+
+shared_focus = {
+	id = GAK_who_pays_you
+	icon = GFX_GAK_Worth_Every_Ruble
+	cost = 1
+	x = -2
+	y = 1
+	completion_reward = {
+		log = "[GetDateText]: [Root.GetName]: Focus GAK_who_pays_you"
+		add_command_power = 15
+		TNO_improve_military_supervision_policy_effectiveness_med = yes
+		set_temp_variable = { temp_econ_spending_amount = 0.01 }
+		econ_spend_money_once_effect_raw_money = yes
+		set_temp_variable = { temp_econ_GDP_boost_percentage = 0.10 }
+		econ_GDP_boost_once_percentage = yes
+	}
+	relative_position_id = GAK_who_art_thou_lyons
+	prerequisite = { focus = GAK_who_art_thou_lyons }
+}
+
+shared_focus = {
+	id = GAK_where_do_your_loyalties_lie
+	icon = GFX_GAK_Where_Do_Your_Loyalties_Lie
+	cost = 1
+	x = 0
+	y = 1
+	completion_reward = {
+		log = "[GetDateText]: [Root.GetName]: Focus GAK_where_do_your_loyalties_lie"
+		TNO_improve_admin_efficiency_low = yes
+		TNO_pensions_improve = yes
+	}
+	relative_position_id = GAK_who_pays_you
+	prerequisite = { focus = GAK_who_pays_you }
+}
+
+shared_focus = {
+	id = GAK_putting_up_the_hints
+	icon = GFX_GAK_Putting_Up_The_Hints
+	cost = 1
+	x = 0
+	y = 1
+	completion_reward = {
+		log = "[GetDateText]: [Root.GetName]: Focus GAK_putting_up_the_hints"
+		TNO_worsen_press_rights_policy_effectiveness_med = yes
+		TNO_improve_admin_efficiency_low = yes
+	}
+	relative_position_id = GAK_who_art_thou_lyons
+	prerequisite = { focus = GAK_who_art_thou_lyons }
+}
+
+shared_focus = {
+	id = GAK_and_connecting_the_strings
+	icon = GFX_GAK_And_Connecting_The_Strings
+	cost = 1
+	x = 0
+	y = 1
+	completion_reward = {
+		log = "[GetDateText]: [Root.GetName]: Focus GAK_and_connecting_the_strings"
+		add_political_power = 75
+		TNO_political_parties_worsen = yes
+	}
+	relative_position_id = GAK_putting_up_the_hints
+	prerequisite = { focus = GAK_putting_up_the_hints }
+}
+
+shared_focus = {
+	id = GAK_checking_the_walls
+	icon = GFX_GAK_Checking_The_Walls
+	cost = 1
+	x = 2
+	y = 1
+	completion_reward = {
+		log = "[GetDateText]: [Root.GetName]: Focus GAK_checking_the_walls"
+		TNO_improve_security_policy_effectiveness_low = yes
+		TNO_improve_military_supervision_policy_effectiveness_med = yes
+	}
+	relative_position_id = GAK_who_art_thou_lyons
+	prerequisite = { focus = GAK_who_art_thou_lyons }
+}
+
+shared_focus = {
+	id = GAK_tapping_the_lines
+	icon = GFX_GAK_Tapping_The_Lines
+	cost = 1
+	x = 0
+	y = 1
+	completion_reward = {
+		log = "[GetDateText]: [Root.GetName]: Focus GAK_tapping_the_lines"
+		TNO_improve_security_policy_effectiveness_low = yes
+		TNO_worsen_press_rights_policy_effectiveness_med = yes
+	}
+	relative_position_id = GAK_checking_the_walls
+	prerequisite = { focus = GAK_checking_the_walls }
+}
+
+shared_focus = {
+	id = GAK_friend_now_traitor
+	icon = GFX_GAK_Friend_Now_Traitor
+	cost = 1
+	x = 0
+	y = 1
+	completion_reward = {
+		log = "[GetDateText]: [Root.GetName]: Focus GAK_friend_now_traitor"
+		add_political_power = 50
+		TNO_improve_penal_system_policy_effectiveness_high = yes
+	}
+	relative_position_id = GAK_and_connecting_the_strings
+	prerequisite = { focus = GAK_and_connecting_the_strings }
+	prerequisite = { focus = GAK_tapping_the_lines }
+	prerequisite = { focus = GAK_where_do_your_loyalties_lie }
+}
+
+shared_focus = {
+	id = GAK_assembling_the_case
+	icon = GFX_GAK_Assembling_The_Case
+	cost = 1
+	x = -1
+	y = 1
+	completion_reward = {
+		log = "[GetDateText]: [Root.GetName]: Focus GAK_assembling_the_case"
+		TNO_improve_military_supervision_policy_effectiveness_med = yes
+		set_temp_variable = { temp_econ_spending_amount = 0.01 }
+		econ_spend_money_once_effect_raw_money = yes
+	}
+	relative_position_id = GAK_friend_now_traitor
+	prerequisite = { focus = GAK_friend_now_traitor }
+}
+
+shared_focus = {
+	id = GAK_collecting_the_staff
+	icon = GFX_GAK_Collecting_The_Staff
+	cost = 1
+	x = 1
+	y = 1
+	completion_reward = {
+		log = "[GetDateText]: [Root.GetName]: Focus GAK_collecting_the_staff"
+		TNO_improve_security_policy_effectiveness_monthly_med = yes
+		TNO_improve_training_policy_effectiveness_med = yes
+		add_command_power = 15
+	}
+	relative_position_id = GAK_friend_now_traitor
+	prerequisite = { focus = GAK_friend_now_traitor }
+}
+
+shared_focus = {
+	id = GAK_dust_in_the_wind
+	icon = GFX_GAK_Dust_In_The_Wind
+	cost = 1
+	x = 1
+	y = 1
+	completion_reward = {
+		log = "[GetDateText]: [Root.GetName]: Focus GAK_dust_in_the_wind"
+		add_political_power = 100
+		clr_country_flag = GAK_war_for_the_company_active
+		GAK_clear_focus_tree = yes
+		set_country_flag = GAK_kryuger_smuta_tree
+		mark_focus_tree_layout_dirty = yes
+		remove_ideas = GAK_a_foggy_future 
+		add_timed_idea = {
+			idea = GAK_merc_with_a_state
+			days = 180
+		}
+		country_event = { id = griffin_and_kryuger_pre_regional.30 hours = 24 }
+	}
+	relative_position_id = GAK_assembling_the_case
+	prerequisite = { focus = GAK_assembling_the_case }
+	prerequisite = { focus = GAK_collecting_the_staff }
+}
+
+shared_focus = {
+	id = GAK_the_day_after
+	icon = GFX_GAK_The_Day_After
+	allow_branch = {
+		has_country_flag = GAK_lyons_smuta_tree
+	}
+	cost = 2
+	x = 9
+	y = 0
+	completion_reward = {
+		log = "[GetDateText]: [Root.GetName]: Focus GAK_the_day_after"
+		add_political_power = 25
+	}
+}
+
+shared_focus = {
+	id = GAK_assure_the_staff
+	icon = GFX_GAK_Staff_Positions_Vacant
+	cost = 2
+	x = -2
+	y = 1
+	completion_reward = {
+		log = "[GetDateText]: [Root.GetName]: Focus GAK_assure_the_staff"
+		add_stability = 0.05
+		add_manpower = 1500
+	}
+	relative_position_id = GAK_the_day_after
+	prerequisite = { focus = GAK_the_day_after }
+}
+
+shared_focus = {
+	id = GAK_taking_stock
+	icon = GFX_GAK_Taking_Stock
+	cost = 2
+	x = 0
+	y = 1
+	completion_reward = {
+		log = "[GetDateText]: [Root.GetName]: Focus GAK_taking_stock"
+		add_equipment_to_stockpile = {
+			type = support_equipment
+			amount = 450
+			producer = GAK
+		}
+		add_equipment_to_stockpile = {
+			type = infantry_equipment_1
+			amount = 3000
+			producer = GAK
+		}
+		add_equipment_to_stockpile = {
+			type = anti_tank_equipment
+			amount = 3000
+			producer = GAK
+		}
+	}
+	relative_position_id = GAK_the_day_after
+	prerequisite = { focus = GAK_the_day_after }
+}
+
+shared_focus = {
+	id = GAK_clean_house
+	icon = GFX_GAK_Clean_House
+	cost = 2
+	x = 2
+	y = 1
+	completion_reward = {
+		log = "[GetDateText]: [Root.GetName]: Focus GAK_clean_house"
+		custom_effect_tooltip = GAK_clean_house_tt
+		hidden_effect = {
+			remove_ideas = GAK_Helianthus_hog
+			add_ideas = GAK_the_advisory_council_hog
+		}
+		clr_country_flag = GAK_helianthus_army_recruited
+		add_popularity = {
+			ideology = communist
+			popularity = 0.05
+		}
+	}
+	relative_position_id = GAK_the_day_after
+	prerequisite = { focus = GAK_the_day_after }
+}
+
+shared_focus = {
+	id = GAK_kindling_the_flame
+	icon = GFX_GAK_Kindling_The_Flame
+	cost = 2
+	x = 2
+	y = 1
+	completion_reward = {
+		log = "[GetDateText]: [Root.GetName]: Focus GAK_kindling_the_flame"
+		add_war_support = 0.05
+		add_stability = 0.05
+		RUS_Smuta_Enable = yes
+		hidden_effect = { #work smarter not harder
+			set_temp_variable = { Y = 0.02 }
+			RUS_Smuta_SuppliesWeeklyGain_Add_Y = yes
+		}
+	}
+	relative_position_id = GAK_assure_the_staff
+	prerequisite = { focus = GAK_assure_the_staff }
+	prerequisite = { focus = GAK_taking_stock }
+	prerequisite = { focus = GAK_clean_house }
+}
+
+shared_focus = {
+	id = GAK_fill_the_arsenals
+	icon = GFX_GAK_Fill_The_Arsenals
+	cost = 2
+	x = -6
+	y = 1
+	completion_reward = {
+		log = "[GetDateText]: [Root.GetName]: Focus GAK_fill_the_arsenals"
+		set_temp_variable = { Y = 0.02 }
+		RUS_Smuta_SuppliesWeeklyGain_Add_Y = yes
+	}
+	relative_position_id = GAK_kindling_the_flame
+	prerequisite = { focus = GAK_kindling_the_flame }
+}
+
+shared_focus = {
+	id = GAK_goods_from_the_west
+	icon = GFX_GAK_Goods_From_The_West
+	cost = 2
+	x = -1
+	y = 1
+	completion_reward = {
+		log = "[GetDateText]: [Root.GetName]: Focus GAK_goods_from_the_west"
+		set_temp_variable = { Y = 0.2 }
+		RUS_Smuta_Supplies_Add_Y = yes
+		set_temp_variable = { temp_econ_spending_amount = 0.01 }
+		econ_spend_money_once_effect_raw_money = yes
+	}
+	relative_position_id = GAK_fill_the_arsenals
+	prerequisite = { focus = GAK_fill_the_arsenals }
+}
+
+shared_focus = {
+	id = GAK_domestic_manufacturing
+	icon = GFX_GAK_Domestic_Manufacturing
+	cost = 2
+	x = 1
+	y = 1
+	completion_reward = {
+		log = "[GetDateText]: [Root.GetName]: Focus GAK_domestic_manufacturing"
+		set_temp_variable = { Y = 0.3 }
+		RUS_Smuta_Supplies_Add_Y = yes
+		set_temp_variable = { Y = 20 }
+		RUS_Smuta_Chaos_Add_Y = yes
+		set_temp_variable = { temp_econ_GDP_boost_percentage = 0.10 }
+		econ_GDP_boost_once_percentage = yes
+	}
+	relative_position_id = GAK_fill_the_arsenals
+	prerequisite = { focus = GAK_fill_the_arsenals }
+}
+
+shared_focus = {
+	id = GAK_a_war_economy_of_our_own
+	icon = GFX_GAK_A_War_Economy_Of_Our_Own
+	cost = 2
+	x = -1
+	y = 2
+	completion_reward = {
+		log = "[GetDateText]: [Root.GetName]: Focus GAK_a_war_economy_of_our_own"
+		set_temp_variable = { Y = 0.35 }
+		RUS_Smuta_Supplies_Add_Y = yes
+		set_temp_variable = { Y = 0.05 }
+		RUS_Smuta_SuppliesWeeklyGain_Add_Y = yes
+		set_temp_variable = { Y = 45 }
+		RUS_Smuta_Chaos_Add_Y = yes
+	}
+	relative_position_id = GAK_domestic_manufacturing
+	prerequisite = { focus = GAK_domestic_manufacturing }
+	prerequisite = { focus = GAK_goods_from_the_west }
+}
+
+shared_focus = {
+	id = GAK_strike_down_the_old
+	icon = GFX_GAK_Strike_Down_The_Old
+	cost = 2
+	x = 0
+	y = 1
+	completion_reward = {
+		log = "[GetDateText]: [Root.GetName]: Focus GAK_strike_down_the_old"
+		add_war_support = 0.05
+		set_temp_variable = { Y = -25 }
+		RUS_Smuta_Chaos_Add_Y = yes
+		add_political_power = 50
+		hidden_effect = {
+			country_event = { id = griffin_and_kryuger_pre_regional.40 days = 10 }
+		}
+	}
+	relative_position_id = GAK_kindling_the_flame
+	prerequisite = { focus = GAK_kindling_the_flame }
+}
+
+shared_focus = {
+	id = GAK_meet_in_the_middle
+	icon = GFX_GAK_Meet_In_The_Middle
+	cost = 2
+	x = -2
+	y = 1
+	completion_reward = {
+		custom_effect_tooltip = GAK_meet_in_the_middle_tt
+		log = "[GetDateText]: [Root.GetName]: Focus GAK_meet_in_the_middle"
+		TNO_improve_admin_efficiency_low = yes
+		576 = {
+			add_extra_state_shared_building_slots = 1
+			add_building_construction = {
+				type = offices
+				level = 1
+				instant_build = yes
+			}
+		}
+		add_stability = -0.025
+		add_popularity = {
+			ideology = communist
+			popularity = -0.025
+		}
+	}
+	relative_position_id = GAK_strike_down_the_old
+	prerequisite = { focus = GAK_strike_down_the_old }
+	mutually_exclusive = { focus = GAK_justice_overdue }
+	mutually_exclusive = { focus = GAK_extreme_prejudice }
+}
+
+shared_focus = {
+	id = GAK_justice_overdue
+	icon = GFX_GAK_Justice_Overdue
+	cost = 2
+	x = 0
+	y = 1
+	completion_reward = {
+		custom_effect_tooltip = GAK_justice_overdue_tt
+		log = "[GetDateText]: [Root.GetName]: Focus GAK_justice_overdue"
+		set_temp_variable = { Y = -30 }
+		RUS_Smuta_Chaos_Add_Y = yes
+		add_popularity = {
+			ideology = communist
+			popularity = 0.04
+		}
+	}
+	relative_position_id = GAK_strike_down_the_old
+	prerequisite = { focus = GAK_strike_down_the_old }
+	mutually_exclusive = { focus = GAK_meet_in_the_middle }
+	mutually_exclusive = { focus = GAK_extreme_prejudice }
+}
+
+shared_focus = {
+	id = GAK_extreme_prejudice
+	icon = GFX_GAK_Extreme_Prejudice
+	cost = 2
+	x = 2
+	y = 1
+	completion_reward = {
+		custom_effect_tooltip = GAK_extreme_prejudice_tt
+		log = "[GetDateText]: [Root.GetName]: Focus GAK_extreme_prejudice"
+		TNO_worsen_admin_efficiency_low = yes
+		hidden_effect = {
+			swap_ideas = {
+				remove_idea = tno_security_maintenance_of_order
+				add_idea = tno_security_political_control
+			}
+		}
+		effect_tooltip = {
+			swap_ideas = {
+				remove_idea = tno_security_maintenance_of_order_dummy
+				add_idea = tno_security_political_control_dummy
+			}
+		}
+	}
+	relative_position_id = GAK_strike_down_the_old
+	prerequisite = { focus = GAK_strike_down_the_old }
+	mutually_exclusive = { focus = GAK_meet_in_the_middle }
+	mutually_exclusive = { focus = GAK_justice_overdue }
+}
+
+shared_focus = {
+	id = GAK_rossartres_vision
+	icon = GFX_GAK_Rossartres_Vision
+	cost = 2
+	x = -1
+	y = 1
+	completion_reward = {
+		log = "[GetDateText]: [Root.GetName]: Focus GAK_rossartres_vision"
+		TNO_improve_admin_efficiency_med = yes
+		add_stability = -0.05
+		add_political_power = -30
+		set_temp_variable = { Y = 1.2 }
+		RUS_Smuta_Smuta_CoringCost_MultiplyBy_Y = yes
+		hidden_effect = {
+			swap_ideas = {
+				remove_idea = tno_political_parties_multiparty_system
+				add_idea = tno_political_parties_one_party_state
+			}
+		}
+		effect_tooltip = {
+			swap_ideas = {
+				remove_idea = tno_political_parties_multiparty_system_dummy
+				add_idea = tno_political_parties_one_party_state_dummy
+			}
+		}
+		
+	}
+	relative_position_id = GAK_justice_overdue
+	prerequisite = { focus = GAK_meet_in_the_middle focus = GAK_extreme_prejudice focus = GAK_justice_overdue }
+	mutually_exclusive = { focus = GAK_a_little_longer }
+}
+
+shared_focus = {
+	id = GAK_a_little_longer
+	icon = GFX_GAK_A_Moment_To_Breathe
+	cost = 2
+	x = 1
+	y = 1
+	completion_reward = {
+		log = "[GetDateText]: [Root.GetName]: Focus GAK_a_little_longer"
+		add_stability = 0.1
+		hidden_effect = {
+			swap_ideas = {
+				remove_idea = tno_political_parties_multiparty_system
+				add_idea = tno_political_parties_controlled_opposition
+			}
+		}
+		effect_tooltip = {
+			swap_ideas = {
+				remove_idea = tno_political_parties_multiparty_system_dummy
+				add_idea = tno_political_parties_controlled_opposition_dummy
+			}
+		}
+		
+	}
+	relative_position_id = GAK_justice_overdue
+	prerequisite = { focus = GAK_meet_in_the_middle focus = GAK_extreme_prejudice focus = GAK_justice_overdue }
+	mutually_exclusive = { focus = GAK_rossartres_vision }
+}
+
+shared_focus = {
+	id = GAK_lyons_a_clean_slate
+	icon = GFX_GAK_A_Clean_Slate_Lyons
+	cost = 2
+	x = 1
+	y = 1
+	completion_reward = {
+		log = "[GetDateText]: [Root.GetName]: Focus GAK_lyons_a_clean_slate"
+		576 = {
+			add_extra_state_shared_building_slots = 1
+			add_building_construction = {
+				type = prisons
+				level = 1
+				instant_build = yes
+			}
+		}
+	}
+	relative_position_id = GAK_rossartres_vision
+	prerequisite = { focus = GAK_rossartres_vision focus = GAK_a_little_longer }
+}
+
+shared_focus = {
+	id = GAK_for_the_populace
+	icon = GFX_GAK_A_Hand_To_The_People
+	cost = 2
+	x = 6
+	y = 1
+	completion_reward = {
+		log = "[GetDateText]: [Root.GetName]: Focus GAK_for_the_populace"
+		set_temp_variable = { Y = -25 }
+		RUS_Smuta_Chaos_Add_Y = yes
+		add_political_power = -10
+	}
+	relative_position_id = GAK_kindling_the_flame
+	prerequisite = { focus = GAK_kindling_the_flame }
+}
+
+shared_focus = {
+	id = GAK_wild_promises
+	icon = GFX_GAK_Wild_Promises
+	cost = 2
+	x = -1
+	y = 1
+	completion_reward = {
+		custom_effect_tooltip = GAK_wild_promises_tt
+		log = "[GetDateText]: [Root.GetName]: Focus GAK_wild_promises"
+		add_popularity = {
+			ideology = communist
+			popularity = 0.05
+		}
+		set_temp_variable = { Y = -20 }
+		RUS_Smuta_Chaos_Add_Y = yes
+	}
+	relative_position_id = GAK_for_the_populace
+	prerequisite = { focus = GAK_for_the_populace }
+}
+
+shared_focus = {
+	id = GAK_greater_potentials
+	icon = GFX_GAK_Greater_Potentials
+	cost = 2
+	x = 1
+	y = 1
+	completion_reward = {
+		log = "[GetDateText]: [Root.GetName]: Focus GAK_greater_potentials"
+		set_temp_variable = { Y = 0.8 }
+		RUS_Smuta_Smuta_CoringCost_MultiplyBy_Y = yes
+		add_manpower = 1500
+	}
+	relative_position_id = GAK_for_the_populace
+	prerequisite = { focus = GAK_for_the_populace }
+}
+
+shared_focus = {
+	id = GAK_an_appeal_to_humanity
+	icon = GFX_GAK_An_Appeal_To_Humanity
+	cost = 2
+	x = 1
+	y = 2
+	completion_reward = {
+		log = "[GetDateText]: [Root.GetName]: Focus GAK_an_appeal_to_humanity"
+		add_popularity = {
+			ideology = communist
+			popularity = 0.1
+		}
+		add_stability = 0.1
+	}
+	relative_position_id = GAK_wild_promises
+	prerequisite = { focus = GAK_wild_promises }
+	prerequisite = { focus = GAK_greater_potentials }
+}
+
+shared_focus = {
+	id = GAK_the_first_promethean
+	icon = GFX_GAK_The_First_Promethean
+	cost = 2
+	x = 6
+	y = 1
+	available = {
+		RUS_Smuta_ScriptedTrigger_OnlyOneContenderLeft = yes
+	}
+	completion_reward = {
+		log = "[GetDateText]: [Root.GetName]: Focus GAK_the_first_promethean"
+		add_political_power = 200
+		RUS_Smuta_Disable = yes
+		country_event = { id = griffin_and_kryuger_smuta.4 hours = 2 }
+		hidden_effect = {
+			country_event = { id = griffin_and_kryuger_pre_regional.41 hours = 24 }
+		}
+	}
+	relative_position_id = GAK_a_war_economy_of_our_own
+	prerequisite = { focus = GAK_a_war_economy_of_our_own }
+	prerequisite = { focus = GAK_an_appeal_to_humanity }
+	prerequisite = { focus = GAK_lyons_a_clean_slate }
+}
+
+shared_focus = {
+	id = GAK_cleaning_our_wounds
+	icon = GFX_GAK_Cleaning_Our_Wounds
+	allow_branch = {
+		has_country_flag = GAK_kryuger_smuta_tree
+	}
+	cost = 2
+	x = 9
+	y = 0
+	completion_reward = {
+		log = "[GetDateText]: [Root.GetName]: Focus GAK_cleaning_our_wounds"
+		RUS_Smuta_Enable = yes
+	}
+}
+
+shared_focus = {
+	id = GAK_trust_in_the_boss
+	icon = GFX_GAK_Trust_In_The_Boss
+	cost = 2
+	x = 0
+	y = 1
+	completion_reward = {
+		log = "[GetDateText]: [Root.GetName]: Focus GAK_trust_in_the_boss"
+		add_popularity = {
+			ideology = paternalism
+			popularity = 0.15
+		}
+		add_stability = 0.1
+		TNO_improve_army_professionalism_med = yes
+	}
+	relative_position_id = GAK_cleaning_our_wounds
+	prerequisite = { focus = GAK_cleaning_our_wounds }
+}
+
+shared_focus = {
+	id = GAK_kalina_in_overtime
+	icon = GFX_GAK_Kalina_On_Overtime
+	cost = 2
+	x = -5
+	y = 1
+	completion_reward = {
+		log = "[GetDateText]: [Root.GetName]: Focus GAK_kalina_in_overtime"
+		set_temp_variable = { Y = 0.05 }
+		RUS_Smuta_SuppliesWeeklyGain_Add_Y = yes
+		set_temp_variable = { Y = 0.2 }
+		RUS_Smuta_Supplies_Add_Y = yes
+	}
+	relative_position_id = GAK_trust_in_the_boss
+	prerequisite = { focus = GAK_trust_in_the_boss }
+}
+
+shared_focus = {
+	id = GAK_recycle_reuse_resupply
+	icon = GFX_GAK_Reuse_Recycle_Resupply
+	cost = 2
+	x = -1
+	y = 2
+	completion_reward = {
+		log = "[GetDateText]: [Root.GetName]: Focus GAK_recycle_reuse_resupply"
+		set_temp_variable = { Y = 0.4 }
+		RUS_Smuta_Supplies_Add_Y = yes
+		add_equipment_to_stockpile = {
+			type = infantry_equipment_1
+			amount = 800
+			producer = GAK
+		}
+		TNO_improve_industrial_expertise_low = yes
+	}
+	relative_position_id = GAK_kalina_in_overtime
+	prerequisite = { focus = GAK_kalina_in_overtime }
+}
+
+shared_focus = {
+	id = GAK_logistical_base_not_paid_enough
+	icon = GFX_GAK_Logistical_Base_Not_Paid_Enough
+	cost = 2
+	x = 1
+	y = 2
+	completion_reward = {
+		log = "[GetDateText]: [Root.GetName]: Focus GAK_logistical_base_not_paid_enough"
+		set_temp_variable = { Y = 0.05 }
+		RUS_Smuta_SuppliesWeeklyGain_Add_Y = yes
+		build_railway = {
+			level = 3
+			start_province = 12615
+			target_province = 10544
+		}
+		build_railway = {
+			level = 3
+			start_province = 12615
+			target_province = 12595
+		}
+		set_temp_variable = { temp_econ_GDP_boost_percentage = 0.10 }
+		econ_GDP_boost_once_percentage = yes
+	}
+	relative_position_id = GAK_kalina_in_overtime
+	prerequisite = { focus = GAK_kalina_in_overtime }
+}
+
+shared_focus = {
+	id = GAK_more_coffee_please
+	icon = GFX_GAK_More_Coffee_Please
+	cost = 2
+	x = 1
+	y = 3
+	completion_reward = {
+		log = "[GetDateText]: [Root.GetName]: Focus GAK_more_coffee_please"
+		set_temp_variable = { Y = 0.05 }
+		RUS_Smuta_SuppliesWeeklyGain_Add_Y = yes
+		TNO_improve_admin_efficiency_low = yes
+	}
+	relative_position_id = GAK_recycle_reuse_resupply
+	prerequisite = { focus = GAK_recycle_reuse_resupply }
+	prerequisite = { focus = GAK_logistical_base_not_paid_enough }
+}
+
+shared_focus = {
+	id = GAK_office_politics
+	icon = GFX_GAK_Office_Politics
+	cost = 2
+	x = 0
+	y = 1
+	completion_reward = {
+		log = "[GetDateText]: [Root.GetName]: Focus GAK_office_politics"
+		add_popularity = {
+			ideology = paternalism
+			popularity = 0.05
+		}
+		add_command_power = 25
+	}
+	relative_position_id = GAK_trust_in_the_boss
+	prerequisite = { focus = GAK_trust_in_the_boss }
+}
+
+shared_focus = {
+	id = GAK_remember_your_oaths
+	icon = GFX_GAK_Remember_Your_Oaths
+	cost = 2
+	x = -2
+	y = 1
+	completion_reward = {
+		log = "[GetDateText]: [Root.GetName]: Focus GAK_remember_your_oaths"
+		add_war_support = 0.05
+		add_command_power = 15
+	}
+	relative_position_id = GAK_office_politics
+	prerequisite = { focus = GAK_office_politics }
+}
+
+shared_focus = {
+	id = GAK_terminating_contracts
+	icon = GFX_GAK_Terminating_Contracts
+	cost = 2
+	x = 2
+	y = 1
+	completion_reward = {
+		log = "[GetDateText]: [Root.GetName]: Focus GAK_terminating_contracts"
+		add_manpower = -100
+		add_stability = 0.05
+		set_temp_variable = { Y = -15 }
+		RUS_Smuta_Chaos_Add_Y = yes
+	}
+	relative_position_id = GAK_office_politics
+	prerequisite = { focus = GAK_office_politics }
+}
+
+shared_focus = {
+	id = GAK_kryuger_a_clean_slate
+	icon = GFX_GAK_A_Clean_Slate_Kryuger
+	cost = 2
+	x = -2
+	y = 1
+	completion_reward = {
+		log = "[GetDateText]: [Root.GetName]: Focus GAK_kryuger_a_clean_slate"
+		add_stability = 0.05
+		set_temp_variable = { money_reserves_temp = 0.05 }
+		econ_money_reserves_change_raw_money = yes
+		set_temp_variable = { Y = 0.1 }
+		RUS_Smuta_Supplies_Add_Y = yes
+	}
+	relative_position_id = GAK_terminating_contracts
+	prerequisite = { focus = GAK_remember_your_oaths }
+	prerequisite = { focus = GAK_terminating_contracts }
+}
+
+shared_focus = {
+	id = GAK_those_that_do_exist
+	icon = GFX_GAK_Find_Those_Who_Don_t_Exist
+	cost = 2
+	x = -2
+	y = 1
+	completion_reward = {
+		log = "[GetDateText]: [Root.GetName]: Focus GAK_those_that_do_exist"
+		custom_effect_tooltip = GAK_those_that_do_exist_tt
+	}
+	relative_position_id = GAK_kryuger_a_clean_slate
+	prerequisite = { focus = GAK_kryuger_a_clean_slate }
+}
+
+shared_focus = {
+	id = GAK_the_rain_in_siberia
+	icon = GFX_GAK_The_Rain_In_Siberia
+	cost = 2
+	x = 2
+	y = 1
+	completion_reward = {
+		log = "[GetDateText]: [Root.GetName]: Focus GAK_the_rain_in_siberia"
+		custom_effect_tooltip = GAK_the_rain_in_siberia_tt
+	}
+	relative_position_id = GAK_kryuger_a_clean_slate
+	prerequisite = { focus = GAK_kryuger_a_clean_slate }
+}
+
+shared_focus = {
+	id = GAK_defying_the_odds
+	icon = GFX_GAK_DEFYing_The_Odds
+	cost = 2
+	x = 2
+	y = 1
+	completion_reward = {
+		log = "[GetDateText]: [Root.GetName]: Focus GAK_defying_the_odds"
+		custom_effect_tooltip = GAK_defying_the_odds_tt
+	}
+	relative_position_id = GAK_those_that_do_exist
+	prerequisite = { focus = GAK_those_that_do_exist }
+	prerequisite = { focus = GAK_the_rain_in_siberia }
+}
+
+shared_focus = {
+	id = GAK_humans_are_cheaper
+	icon = GFX_GAK_Humans_Are_Cheaper
+	cost = 2
+	x = -2
+	y = 1
+	completion_reward = {
+		log = "[GetDateText]: [Root.GetName]: Focus GAK_humans_are_cheaper"
+		division_template = {
+			name = "Human Auxilliary Forces"
+			priority = 2
+			division_names_group = GAK_INF_01
+			regiments = {
+				light_infantry = { x = 0 y = 0 }
+				light_infantry = { x = 1 y = 0 }
+				light_infantry = { x = 2 y = 0 }
+				light_infantry = { x = 0 y = 1 }
+				light_infantry = { x = 1 y = 1 }
+				light_infantry = { x = 2 y = 1 }
+			}
+			support = {
+				air_assault = { x = 0 y = 0 }
+				scout_helicopter_company = { x = 0 y = 1 }
+			}
+		}
+		hidden_effect = {
+			576 = {
+				create_unit = {
+					division = "division_template = \"Human Auxilliary Forces\" start_experience_factor = 0.5 start_equipment_factor = 1"
+					owner = GAK
+			}
+			}
+			576 = {
+				create_unit = {
+					division = "division_template = \"Human Auxilliary Forces\" start_experience_factor = 0.5 start_equipment_factor = 1"
+					owner = GAK
+				}
+			}
+		}
+		custom_effect_tooltip = GAK_human_units_tt
+	}
+	relative_position_id = GAK_defying_the_odds
+	prerequisite = { focus = GAK_defying_the_odds }
+	mutually_exclusive = { focus = GAK_dolls_in_demand }
+}
+
+shared_focus = {
+	id = GAK_dolls_in_demand
+	icon = GFX_GAK_Dolls_In_Premium
+	cost = 2
+	x = 2
+	y = 1
+	completion_reward = {
+		log = "[GetDateText]: [Root.GetName]: Focus GAK_dolls_in_demand"
+		division_template = {
+			name = "Ad-Hoc T-Doll Forces"
+			priority = 2
+			division_names_group = GAK_TDL_01
+			regiments = {
+				tactical_doll = { x = 0 y = 0 }
+				tactical_doll = { x = 0 y = 1 }
+				tactical_doll = { x = 0 y = 2 }
+				tactical_doll = { x = 0 y = 3 }
+				tactical_doll = { x = 0 y = 4 }
+			}
+			support = {
+				air_assault = { x = 0 y = 0 }
+				scout_helicopter_company = { x = 0 y = 1 }
+			}
+		}
+		hidden_effect = {
+			576 = {
+				create_unit = {
+					division = "name = \"Ad-Hoc T-Doll Forces\" division_template = \"T-Dolls Division\" start_experience_factor = 1 start_equipment_factor = 1"
+					owner = GAK
+				}	
+			}
+		}
+		custom_effect_tooltip = GAK_dolls_in_demand_tt
+	}
+	relative_position_id = GAK_defying_the_odds
+	prerequisite = { focus = GAK_defying_the_odds }
+	mutually_exclusive = { focus = GAK_humans_are_cheaper }
+}
+
+shared_focus = {
+	id = GAK_there_will_be_order
+	icon = GFX_GAK_A_Peaceful_Surrender
+	cost = 2
+	x = 5
+	y = 1
+	completion_reward = {
+		log = "[GetDateText]: [Root.GetName]: Focus GAK_there_will_be_order"
+		set_temp_variable = { Y = -50 }
+		RUS_Smuta_Chaos_Add_Y = yes
+		add_stability = 0.05
+		country_event = { id = griffin_and_kryuger_pre_regional.36 hours = 12 }
+		hidden_effect = {
+			country_event = { id = griffin_and_kryuger_pre_regional.37 hours = 72 }
+		}
+	}
+	relative_position_id = GAK_trust_in_the_boss
+	prerequisite = { focus = GAK_trust_in_the_boss }
+}
+
+shared_focus = {
+	id = GAK_reign_in_the_locals
+	icon = GFX_GAK_Raid_Local_Militias
+	cost = 2
+	x = -1
+	y = 2
+	completion_reward = {
+		log = "[GetDateText]: [Root.GetName]: Focus GAK_reign_in_the_locals"
+		set_temp_variable = { Y = -50 }
+		RUS_Smuta_Chaos_Add_Y = yes
+		add_equipment_to_stockpile = {
+			type = infantry_equipment_1
+			amount = 200
+			producer = GAK
+		}
+	}
+	relative_position_id = GAK_there_will_be_order
+	prerequisite = { focus = GAK_there_will_be_order }
+}
+
+shared_focus = {
+	id = GAK_commander_oversight
+	icon = GFX_GAK_Commander_Oversight
+	cost = 2
+	x = 1
+	y = 2
+	completion_reward = {
+		log = "[GetDateText]: [Root.GetName]: Focus GAK_commander_oversight"
+		add_stability = 0.025
+		set_temp_variable = { Y = -25 }
+		RUS_Smuta_Chaos_Add_Y = yes
+		country_event = { id = griffin_and_kryuger_pre_regional.38 hours = 12 }
+	}
+	relative_position_id = GAK_there_will_be_order
+	prerequisite = { focus = GAK_there_will_be_order }
+}
+
+shared_focus = {
+	id = GAK_local_authority_company_control
+	icon = GFX_GAK_Local_Authority_Company_Control
+	cost = 2
+	x = 1
+	y = 3
+	completion_reward = {
+		log = "[GetDateText]: [Root.GetName]: Focus GAK_local_authority_company_control"
+		set_temp_variable = { Y = -50 }
+		RUS_Smuta_Chaos_Add_Y = yes
+		add_stability = 0.025
+		add_command_power = 15
+		country_event = { id = griffin_and_kryuger_pre_regional.39 hours = 48 }
+	}
+	relative_position_id = GAK_reign_in_the_locals
+	prerequisite = { focus = GAK_reign_in_the_locals }
+	prerequisite = { focus = GAK_commander_oversight }
+}
+
+shared_focus = {
+	id = GAK_out_of_touch_out_of_time
+	icon = GFX_GAK_An_Unsure_Future
+	cost = 2
+	available = {
+		RUS_Smuta_ScriptedTrigger_OnlyOneContenderLeft = yes
+	}
+	x = 5
+	y = 1
+	available = {
+		RUS_Smuta_ScriptedTrigger_OnlyOneContenderLeft = yes
+	}
+	completion_reward = {
+		log = "[GetDateText]: [Root.GetName]: Focus GAK_out_of_touch_out_of_time"
+		add_political_power = 200
+		RUS_Smuta_Disable = yes
+		TNO_Country_Closing_Screen_Show = yes
+	}
+	relative_position_id = GAK_more_coffee_please
+	prerequisite = { focus = GAK_more_coffee_please }
+	prerequisite = { 
+		focus = GAK_humans_are_cheaper
+		focus = GAK_dolls_in_demand
+	}
+	prerequisite = { focus = GAK_local_authority_company_control }
+}
+
+shared_focus = {
+	id = GAK_assemble_the_council
+	icon = GFX_generic_suspend_constitution
+	allow_branch = {
+		has_country_flag = GAK_lyons_regional_tree
+	}
+	cost = 2
+	x = 19
+	y = 0
+	completion_reward = {
+		log = "[GetDateText]: [Root.GetName]: Focus GAK_assemble_the_council"
+	}
+}
+
+shared_focus = {
+	id = GAK_the_three_obstacles
+	icon = GFX_generic_suspend_constitution
+	cost = 2
+	x = -17
+	y = 1
+	completion_reward = {
+		log = "[GetDateText]: [Root.GetName]: Focus GAK_the_three_obstacles"
+	}
+	relative_position_id = GAK_assemble_the_council
+	prerequisite = { focus = GAK_assemble_the_council }
+}
+
+shared_focus = {
+	id = GAK_the_failed_experiment
+	icon = GFX_generic_suspend_constitution
+	cost = 2
+	x = -2
+	y = 1
+	completion_reward = {
+		log = "[GetDateText]: [Root.GetName]: Focus GAK_the_failed_experiment"
+	}
+	relative_position_id = GAK_the_three_obstacles
+	prerequisite = { focus = GAK_the_three_obstacles }
+}
+
+shared_focus = {
+	id = GAK_the_bloodied_sun
+	icon = GFX_generic_suspend_constitution
+	cost = 2
+	x = 0
+	y = 1
+	completion_reward = {
+		log = "[GetDateText]: [Root.GetName]: Focus GAK_the_bloodied_sun"
+	}
+	relative_position_id = GAK_the_three_obstacles
+	prerequisite = { focus = GAK_the_three_obstacles }
+}
+
+shared_focus = {
+	id = GAK_the_rotten_reich
+	icon = GFX_generic_suspend_constitution
+	cost = 2
+	x = 2
+	y = 1
+	completion_reward = {
+		log = "[GetDateText]: [Root.GetName]: Focus GAK_the_rotten_reich"
+	}
+	relative_position_id = GAK_the_three_obstacles
+	prerequisite = { focus = GAK_the_three_obstacles }
+}
+
+shared_focus = {
+	id = GAK_empty_promises
+	icon = GFX_generic_suspend_constitution
+	cost = 2
+	x = 1
+	y = 1
+	completion_reward = {
+		log = "[GetDateText]: [Root.GetName]: Focus GAK_empty_promises"
+	}
+	relative_position_id = GAK_the_failed_experiment
+	prerequisite = { focus = GAK_the_failed_experiment }
+	prerequisite = { focus = GAK_the_bloodied_sun }
+}
+
+shared_focus = {
+	id = GAK_a_stern_rebuke
+	icon = GFX_generic_suspend_constitution
+	cost = 2
+	x = -1
+	y = 1
+	completion_reward = {
+		log = "[GetDateText]: [Root.GetName]: Focus GAK_a_stern_rebuke"
+	}
+	relative_position_id = GAK_the_rotten_reich
+	prerequisite = { focus = GAK_the_rotten_reich }
+}
+
+shared_focus = {
+	id = GAK_moths_to_our_flame
+	icon = GFX_generic_suspend_constitution
+	cost = 2
+	x = 1
+	y = 1
+	completion_reward = {
+		log = "[GetDateText]: [Root.GetName]: Focus GAK_moths_to_our_flame"
+	}
+	relative_position_id = GAK_empty_promises
+	prerequisite = { focus = GAK_empty_promises }
+	prerequisite = { focus = GAK_a_stern_rebuke }
+}
+
+shared_focus = {
+	id = GAK_agenda_item_a_national_reorganization
+	icon = GFX_generic_suspend_constitution
+	cost = 2
+	x = -10
+	y = 1
+	completion_reward = {
+		log = "[GetDateText]: [Root.GetName]: Focus GAK_agenda_item_a_national_reorganization"
+	}
+	relative_position_id = GAK_assemble_the_council
+	prerequisite = { focus = GAK_assemble_the_council }
+}
+
+shared_focus = {
+	id = GAK_the_affairs_of_the_council
+	icon = GFX_generic_suspend_constitution
+	cost = 2
+	x = -2
+	y = 1
+	completion_reward = {
+		log = "[GetDateText]: [Root.GetName]: Focus GAK_the_affairs_of_the_council"
+	}
+	relative_position_id = GAK_agenda_item_a_national_reorganization
+	prerequisite = { focus = GAK_agenda_item_a_national_reorganization }
+}
+
+shared_focus = {
+	id = GAK_the_best_brightest_and_most_fanatical
+	icon = GFX_generic_suspend_constitution
+	cost = 2
+	x = 0
+	y = 1
+	completion_reward = {
+		log = "[GetDateText]: [Root.GetName]: Focus GAK_the_best_brightest_and_most_fanatical"
+	}
+	relative_position_id = GAK_the_affairs_of_the_council
+	prerequisite = { focus = GAK_the_affairs_of_the_council }
+}
+
+shared_focus = {
+	id = GAK_faceless_torchbearers
+	icon = GFX_generic_suspend_constitution
+	cost = 2
+	x = 0
+	y = 1
+	completion_reward = {
+		log = "[GetDateText]: [Root.GetName]: Focus GAK_faceless_torchbearers"
+	}
+	relative_position_id = GAK_the_best_brightest_and_most_fanatical
+	prerequisite = { focus = GAK_the_best_brightest_and_most_fanatical }
+}
+
+shared_focus = {
+	id = GAK_vertical_integration
+	icon = GFX_generic_suspend_constitution
+	cost = 2
+	x = 0
+	y = 1
+	completion_reward = {
+		log = "[GetDateText]: [Root.GetName]: Focus GAK_vertical_integration"
+	}
+	relative_position_id = GAK_agenda_item_a_national_reorganization
+	prerequisite = { focus = GAK_agenda_item_a_national_reorganization }
+}
+
+shared_focus = {
+	id = GAK_the_end_of_dreams
+	icon = GFX_generic_suspend_constitution
+	cost = 2
+	x = 0
+	y = 1
+	completion_reward = {
+		log = "[GetDateText]: [Root.GetName]: Focus GAK_the_end_of_dreams"
+	}
+	relative_position_id = GAK_vertical_integration
+	prerequisite = { focus = GAK_vertical_integration }
+}
+
+shared_focus = {
+	id = GAK_the_biggest_tent_in_the_world
+	icon = GFX_generic_suspend_constitution
+	cost = 2
+	x = 0
+	y = 1
+	completion_reward = {
+		log = "[GetDateText]: [Root.GetName]: Focus GAK_the_biggest_tent_in_the_world"
+	}
+	relative_position_id = GAK_the_end_of_dreams
+	prerequisite = { focus = GAK_the_end_of_dreams }
+}
+
+shared_focus = {
+	id = GAK_the_illusion_of_participation
+	icon = GFX_generic_suspend_constitution
+	cost = 2
+	x = 2
+	y = 1
+	completion_reward = {
+		log = "[GetDateText]: [Root.GetName]: Focus GAK_the_illusion_of_participation"
+	}
+	relative_position_id = GAK_agenda_item_a_national_reorganization
+	prerequisite = { focus = GAK_agenda_item_a_national_reorganization }
+}
+
+shared_focus = {
+	id = GAK_the_oversight_commission
+	icon = GFX_generic_suspend_constitution
+	cost = 2
+	x = 0
+	y = 1
+	completion_reward = {
+		log = "[GetDateText]: [Root.GetName]: Focus GAK_the_oversight_commission"
+	}
+	relative_position_id = GAK_the_illusion_of_participation
+	prerequisite = { focus = GAK_the_illusion_of_participation }
+}
+
+shared_focus = {
+	id = GAK_you_matter
+	icon = GFX_generic_suspend_constitution
+	cost = 2
+	x = 0
+	y = 1
+	completion_reward = {
+		log = "[GetDateText]: [Root.GetName]: Focus GAK_you_matter"
+	}
+	relative_position_id = GAK_the_oversight_commission
+	prerequisite = { focus = GAK_the_oversight_commission }
+}
+
+shared_focus = {
+	id = GAK_nothing_but_us
+	icon = GFX_generic_suspend_constitution
+	cost = 2
+	x = 2
+	y = 1
+	completion_reward = {
+		log = "[GetDateText]: [Root.GetName]: Focus GAK_nothing_but_us"
+	}
+	relative_position_id = GAK_faceless_torchbearers
+	prerequisite = { focus = GAK_faceless_torchbearers }
+	prerequisite = { focus = GAK_the_biggest_tent_in_the_world }
+	prerequisite = { focus = GAK_you_matter }
+}
+
+shared_focus = {
+	id = GAK_an_efficient_society
+	icon = GFX_generic_suspend_constitution
+	cost = 2
+	x = 0
+	y = 4
+	completion_reward = {
+		log = "[GetDateText]: [Root.GetName]: Focus GAK_an_efficient_society"
+	}
+	relative_position_id = GAK_nothing_but_us
+	prerequisite = { focus = GAK_nothing_but_us }
+}
+
+shared_focus = {
+	id = GAK_agenda_item_c_national_defense
+	icon = GFX_generic_suspend_constitution
+	cost = 2
+	x = 0
+	y = 1
+	completion_reward = {
+		log = "[GetDateText]: [Root.GetName]: Focus GAK_agenda_item_c_national_defense"
+	}
+	relative_position_id = GAK_assemble_the_council
+	prerequisite = { focus = GAK_assemble_the_council }
+}
+
+shared_focus = {
+	id = GAK_secretariat_of_national_defense
+	icon = GFX_generic_suspend_constitution
+	cost = 2
+	x = 0
+	y = 1
+	completion_reward = {
+		log = "[GetDateText]: [Root.GetName]: Focus GAK_secretariat_of_national_defense"
+	}
+	relative_position_id = GAK_agenda_item_c_national_defense
+	prerequisite = { focus = GAK_agenda_item_c_national_defense }
+}
+
+shared_focus = {
+	id = GAK_rags_to_uniforms
+	icon = GFX_generic_suspend_constitution
+	cost = 2
+	x = -3
+	y = 1
+	completion_reward = {
+		log = "[GetDateText]: [Root.GetName]: Focus GAK_rags_to_uniforms"
+	}
+	relative_position_id = GAK_secretariat_of_national_defense
+	prerequisite = { focus = GAK_secretariat_of_national_defense }
+}
+
+shared_focus = {
+	id = GAK_project_grad
+	icon = GFX_generic_suspend_constitution
+	cost = 2
+	x = -2
+	y = 1
+	completion_reward = {
+		log = "[GetDateText]: [Root.GetName]: Focus GAK_project_grad"
+	}
+	relative_position_id = GAK_rags_to_uniforms
+	prerequisite = { focus = GAK_rags_to_uniforms }
+	mutually_exclusive = { focus = GAK_project_ratnik }
+}
+
+shared_focus = {
+	id = GAK_a_rain_of_fire
+	icon = GFX_generic_suspend_constitution
+	cost = 2
+	x = 0
+	y = 3
+	completion_reward = {
+		log = "[GetDateText]: [Root.GetName]: Focus GAK_a_rain_of_fire"
+	}
+	relative_position_id = GAK_project_grad
+	prerequisite = { focus = GAK_project_grad }
+}
+
+shared_focus = {
+	id = GAK_project_ratnik
+	icon = GFX_generic_suspend_constitution
+	cost = 2
+	x = 0
+	y = 1
+	completion_reward = {
+		log = "[GetDateText]: [Root.GetName]: Focus GAK_project_ratnik"
+	}
+	relative_position_id = GAK_rags_to_uniforms
+	prerequisite = { focus = GAK_rags_to_uniforms }
+	mutually_exclusive = { focus = GAK_project_grad }
+	mutually_exclusive = { focus = GAK_project_vanguard }
+}
+
+shared_focus = {
+	id = GAK_rossartres_finest
+	icon = GFX_generic_suspend_constitution
+	cost = 2
+	x = 0
+	y = 3
+	completion_reward = {
+		log = "[GetDateText]: [Root.GetName]: Focus GAK_rossartres_finest"
+	}
+	relative_position_id = GAK_project_ratnik
+	prerequisite = { focus = GAK_project_ratnik }
+}
+
+shared_focus = {
+	id = GAK_project_vanguard
+	icon = GFX_generic_suspend_constitution
+	cost = 2
+	x = 2
+	y = 1
+	completion_reward = {
+		log = "[GetDateText]: [Root.GetName]: Focus GAK_project_vanguard"
+	}
+	relative_position_id = GAK_rags_to_uniforms
+	prerequisite = { focus = GAK_rags_to_uniforms }
+	mutually_exclusive = { focus = GAK_project_ratnik }
+}
+
+shared_focus = {
+	id = GAK_the_iron_march
+	icon = GFX_generic_suspend_constitution
+	cost = 2
+	x = 0
+	y = 3
+	completion_reward = {
+		log = "[GetDateText]: [Root.GetName]: Focus GAK_the_iron_march"
+	}
+	relative_position_id = GAK_project_vanguard
+	prerequisite = { focus = GAK_project_vanguard }
+}
+
+shared_focus = {
+	id = GAK_taking_flight
+	icon = GFX_generic_suspend_constitution
+	cost = 2
+	x = 1
+	y = 1
+	completion_reward = {
+		log = "[GetDateText]: [Root.GetName]: Focus GAK_taking_flight"
+	}
+	relative_position_id = GAK_secretariat_of_national_defense
+	prerequisite = { focus = GAK_secretariat_of_national_defense }
+}
+
+shared_focus = {
+	id = GAK_recycle_reuse_innovate
+	icon = GFX_generic_suspend_constitution
+	cost = 2
+	x = 0
+	y = 2
+	completion_reward = {
+		log = "[GetDateText]: [Root.GetName]: Focus GAK_recycle_reuse_innovate"
+	}
+	relative_position_id = GAK_taking_flight
+	prerequisite = { focus = GAK_taking_flight }
+}
+
+shared_focus = {
+	id = GAK_clouds_of_aluminium
+	icon = GFX_generic_suspend_constitution
+	cost = 2
+	x = 0
+	y = 2
+	completion_reward = {
+		log = "[GetDateText]: [Root.GetName]: Focus GAK_clouds_of_aluminium"
+	}
+	relative_position_id = GAK_recycle_reuse_innovate
+	prerequisite = { focus = GAK_recycle_reuse_innovate }
+}
+
+shared_focus = {
+	id = GAK_assemble_a_general_staff
+	icon = GFX_generic_suspend_constitution
+	cost = 2
+	x = 3
+	y = 1
+	completion_reward = {
+		log = "[GetDateText]: [Root.GetName]: Focus GAK_assemble_a_general_staff"
+	}
+	relative_position_id = GAK_secretariat_of_national_defense
+	prerequisite = { focus = GAK_secretariat_of_national_defense }
+}
+
+shared_focus = {
+	id = GAK_council_oversight
+	icon = GFX_generic_suspend_constitution
+	cost = 2
+	x = 0
+	y = 1
+	completion_reward = {
+		log = "[GetDateText]: [Root.GetName]: Focus GAK_council_oversight"
+	}
+	relative_position_id = GAK_assemble_a_general_staff
+	prerequisite = { focus = GAK_assemble_a_general_staff }
+}
+
+shared_focus = {
+	id = GAK_never_another_surprise
+	icon = GFX_generic_suspend_constitution
+	cost = 2
+	x = 0
+	y = 1
+	completion_reward = {
+		log = "[GetDateText]: [Root.GetName]: Focus GAK_never_another_surprise"
+	}
+	relative_position_id = GAK_council_oversight
+	prerequisite = { focus = GAK_council_oversight }
+}
+
+shared_focus = {
+	id = GAK_omnidirectional_assault
+	icon = GFX_generic_suspend_constitution
+	cost = 2
+	x = 0
+	y = 1
+	completion_reward = {
+		log = "[GetDateText]: [Root.GetName]: Focus GAK_omnidirectional_assault"
+	}
+	relative_position_id = GAK_never_another_surprise
+	prerequisite = { focus = GAK_never_another_surprise }
+}
+
+shared_focus = {
+	id = GAK_combined_arms_perfected
+	icon = GFX_generic_suspend_constitution
+	cost = 2
+	x = 0
+	y = 1
+	completion_reward = {
+		log = "[GetDateText]: [Root.GetName]: Focus GAK_combined_arms_perfected"
+	}
+	relative_position_id = GAK_omnidirectional_assault
+	prerequisite = { focus = GAK_omnidirectional_assault }
+}
+
+shared_focus = {
+	id = GAK_a_safe_society
+	icon = GFX_generic_suspend_constitution
+	cost = 2
+	x = -1
+	y = 2
+	completion_reward = {
+		log = "[GetDateText]: [Root.GetName]: Focus GAK_a_safe_society"
+	}
+	relative_position_id = GAK_clouds_of_aluminium
+	prerequisite = { focus = GAK_clouds_of_aluminium }
+	prerequisite = { focus = GAK_combined_arms_perfected }
+	prerequisite = {
+		focus = GAK_a_rain_of_fire
+		focus = GAK_rossartres_finest
+		focus = GAK_the_iron_march
+	}
+}
+
+shared_focus = {
+	id = GAK_agenda_item_b_economic_restructuring
+	icon = GFX_generic_suspend_constitution
+	cost = 2
+	x = 11
+	y = 1
+	completion_reward = {
+		log = "[GetDateText]: [Root.GetName]: Focus GAK_agenda_item_b_economic_restructuring"
+	}
+	relative_position_id = GAK_assemble_the_council
+	prerequisite = { focus = GAK_assemble_the_council }
+}
+
+shared_focus = {
+	id = GAK_agenda_item_b2_on_achieving_practical_rossartrist_economics
+	icon = GFX_generic_suspend_constitution
+	cost = 2
+	x = -3
+	y = 1
+	completion_reward = {
+		log = "[GetDateText]: [Root.GetName]: Focus GAK_agenda_item_b2_on_achieving_practical_rossartrist_economics"
+	}
+	relative_position_id = GAK_agenda_item_b_economic_restructuring
+	prerequisite = { focus = GAK_agenda_item_b_economic_restructuring }
+}
+
+shared_focus = {
+	id = GAK_secretariat_for_economic_affairs
+	icon = GFX_generic_suspend_constitution
+	cost = 2
+	x = 0
+	y = 1
+	completion_reward = {
+		log = "[GetDateText]: [Root.GetName]: Focus GAK_secretariat_for_economic_affairs"
+	}
+	relative_position_id = GAK_agenda_item_b2_on_achieving_practical_rossartrist_economics
+	prerequisite = { focus = GAK_agenda_item_b2_on_achieving_practical_rossartrist_economics }
+}
+
+shared_focus = {
+	id = GAK_office_of_economic_restructuring
+	icon = GFX_generic_suspend_constitution
+	cost = 2
+	x = -2
+	y = 1
+	completion_reward = {
+		log = "[GetDateText]: [Root.GetName]: Focus GAK_office_of_economic_restructuring"
+	}
+	relative_position_id = GAK_secretariat_for_economic_affairs
+	prerequisite = { focus = GAK_secretariat_for_economic_affairs }
+}
+
+shared_focus = {
+	id = GAK_aid_for_the_common_man
+	icon = GFX_generic_suspend_constitution
+	cost = 2
+	x = 0
+	y = 1
+	completion_reward = {
+		log = "[GetDateText]: [Root.GetName]: Focus GAK_aid_for_the_common_man"
+	}
+	relative_position_id = GAK_office_of_economic_restructuring
+	prerequisite = { focus = GAK_office_of_economic_restructuring }
+}
+
+shared_focus = {
+	id = GAK_a_common_economy
+	icon = GFX_generic_suspend_constitution
+	cost = 2
+	x = 0
+	y = 1
+	completion_reward = {
+		log = "[GetDateText]: [Root.GetName]: Focus GAK_a_common_economy"
+	}
+	relative_position_id = GAK_aid_for_the_common_man
+	prerequisite = { focus = GAK_aid_for_the_common_man }
+}
+
+shared_focus = {
+	id = GAK_the_principles_of_practical_rossartrist_economics
+	icon = GFX_generic_suspend_constitution
+	cost = 2
+	x = 0
+	y = 1
+	completion_reward = {
+		log = "[GetDateText]: [Root.GetName]: Focus GAK_the_principles_of_practical_rossartrist_economics"
+	}
+	relative_position_id = GAK_a_common_economy
+	prerequisite = { focus = GAK_a_common_economy }
+}
+
+shared_focus = {
+	id = GAK_directorate_for_industrial_development_and_coordination
+	icon = GFX_generic_suspend_constitution
+	cost = 2
+	x = 0
+	y = 1
+	completion_reward = {
+		log = "[GetDateText]: [Root.GetName]: Focus GAK_directorate_for_industrial_development_and_coordination"
+	}
+	relative_position_id = GAK_secretariat_for_economic_affairs
+	prerequisite = { focus = GAK_secretariat_for_economic_affairs }
+}
+
+shared_focus = {
+	id = GAK_standards_standards_standards
+	icon = GFX_generic_suspend_constitution
+	cost = 2
+	x = 0
+	y = 1
+	completion_reward = {
+		log = "[GetDateText]: [Root.GetName]: Focus GAK_standards_standards_standards"
+	}
+	relative_position_id = GAK_directorate_for_industrial_development_and_coordination
+	prerequisite = { focus = GAK_directorate_for_industrial_development_and_coordination }
+}
+
+shared_focus = {
+	id = GAK_into_the_mines
+	icon = GFX_generic_suspend_constitution
+	cost = 2
+	x = 0
+	y = 1
+	completion_reward = {
+		log = "[GetDateText]: [Root.GetName]: Focus GAK_into_the_mines"
+	}
+	relative_position_id = GAK_standards_standards_standards
+	prerequisite = { focus = GAK_standards_standards_standards }
+}
+
+shared_focus = {
+	id = GAK_unapologetic_automation
+	icon = GFX_generic_suspend_constitution
+	cost = 2
+	x = 0
+	y = 1
+	completion_reward = {
+		log = "[GetDateText]: [Root.GetName]: Focus GAK_unapologetic_automation"
+	}
+	relative_position_id = GAK_into_the_mines
+	prerequisite = { focus = GAK_into_the_mines }
+}
+
+shared_focus = {
+	id = GAK_a_second_siberian_lifeline
+	icon = GFX_generic_suspend_constitution
+	cost = 2
+	x = 2
+	y = 1
+	completion_reward = {
+		log = "[GetDateText]: [Root.GetName]: Focus GAK_a_second_siberian_lifeline"
+	}
+	relative_position_id = GAK_secretariat_for_economic_affairs
+	prerequisite = { focus = GAK_secretariat_for_economic_affairs }
+}
+
+shared_focus = {
+	id = GAK_eyes_turned_northwards
+	icon = GFX_generic_suspend_constitution
+	cost = 2
+	x = 0
+	y = 1
+	completion_reward = {
+		log = "[GetDateText]: [Root.GetName]: Focus GAK_eyes_turned_northwards"
+	}
+	relative_position_id = GAK_a_second_siberian_lifeline
+	prerequisite = { focus = GAK_a_second_siberian_lifeline }
+}
+
+shared_focus = {
+	id = GAK_send_in_the_excavators
+	icon = GFX_generic_suspend_constitution
+	cost = 2
+	x = 0
+	y = 1
+	completion_reward = {
+		log = "[GetDateText]: [Root.GetName]: Focus GAK_send_in_the_excavators"
+	}
+	relative_position_id = GAK_eyes_turned_northwards
+	prerequisite = { focus = GAK_eyes_turned_northwards }
+}
+
+shared_focus = {
+	id = GAK_a_northern_beacon
+	icon = GFX_generic_suspend_constitution
+	cost = 2
+	x = 0
+	y = 1
+	completion_reward = {
+		log = "[GetDateText]: [Root.GetName]: Focus GAK_a_northern_beacon"
+	}
+	relative_position_id = GAK_send_in_the_excavators
+	prerequisite = { focus = GAK_send_in_the_excavators }
+}
+
+shared_focus = {
+	id = GAK_the_invisible_restrained_hand_of_the_market
+	icon = GFX_generic_suspend_constitution
+	cost = 2
+	x = 1
+	y = 1
+	completion_reward = {
+		log = "[GetDateText]: [Root.GetName]: Focus GAK_the_invisible_restrained_hand_of_the_market"
+	}
+	relative_position_id = GAK_the_principles_of_practical_rossartrist_economics
+	prerequisite = { focus = GAK_the_principles_of_practical_rossartrist_economics }
+	prerequisite = { focus = GAK_unapologetic_automation }
+	mutually_exclusive = { focus = GAK_the_automated_economy }
+}
+
+shared_focus = {
+	id = GAK_the_automated_economy
+	icon = GFX_generic_suspend_constitution
+	cost = 2
+	x = 1
+	y = 1
+	completion_reward = {
+		log = "[GetDateText]: [Root.GetName]: Focus GAK_the_automated_economy"
+	}
+	relative_position_id = GAK_unapologetic_automation
+	prerequisite = { focus = GAK_unapologetic_automation }
+	prerequisite = { focus = GAK_a_northern_beacon }
+	mutually_exclusive = { focus = GAK_the_invisible_restrained_hand_of_the_market }
+}
+
+shared_focus = {
+	id = GAK_an_equal_society
+	icon = GFX_generic_suspend_constitution
+	cost = 2
+	x = 1
+	y = 1
+	completion_reward = {
+		log = "[GetDateText]: [Root.GetName]: Focus GAK_an_equal_society"
+	}
+	relative_position_id = GAK_the_invisible_restrained_hand_of_the_market
+	prerequisite = {
+		focus = GAK_the_invisible_restrained_hand_of_the_market
+		focus = GAK_the_automated_economy
+	}
+}
+
+shared_focus = {
+	id = GAK_agenda_item_b1_technological_foundations
+	icon = GFX_generic_suspend_constitution
+	cost = 2
+	x = 2
+	y = 1
+	completion_reward = {
+		log = "[GetDateText]: [Root.GetName]: Focus GAK_agenda_item_b1_technological_foundations"
+	}
+	relative_position_id = GAK_agenda_item_b_economic_restructuring
+	prerequisite = { focus = GAK_agenda_item_b_economic_restructuring }
+}
+
+shared_focus = {
+	id = GAK_haviers_legacy
+	icon = GFX_generic_suspend_constitution
+	cost = 2
+	x = -1
+	y = 1
+	completion_reward = {
+		log = "[GetDateText]: [Root.GetName]: Focus GAK_haviers_legacy"
+	}
+	relative_position_id = GAK_agenda_item_b1_technological_foundations
+	prerequisite = { focus = GAK_agenda_item_b1_technological_foundations }
+}
+
+shared_focus = {
+	id = GAK_directorate_for_a_doll_development
+	icon = GFX_generic_suspend_constitution
+	cost = 2
+	x = 0
+	y = 1
+	completion_reward = {
+		log = "[GetDateText]: [Root.GetName]: Focus GAK_directorate_for_a_doll_development"
+	}
+	relative_position_id = GAK_haviers_legacy
+	prerequisite = { focus = GAK_haviers_legacy }
+}
+
+shared_focus = {
+	id = GAK_their_role
+	icon = GFX_generic_suspend_constitution
+	cost = 2
+	x = 0
+	y = 1
+	completion_reward = {
+		log = "[GetDateText]: [Root.GetName]: Focus GAK_their_role"
+	}
+	relative_position_id = GAK_directorate_for_a_doll_development
+	prerequisite = { focus = GAK_directorate_for_a_doll_development }
+}
+
+shared_focus = {
+	id = GAK_our_plan
+	icon = GFX_generic_suspend_constitution
+	cost = 2
+	x = 0
+	y = 1
+	completion_reward = {
+		log = "[GetDateText]: [Root.GetName]: Focus GAK_our_plan"
+	}
+	relative_position_id = GAK_their_role
+	prerequisite = { focus = GAK_their_role }
+}
+
+shared_focus = {
+	id = GAK_cheap_tireless_replaceable
+	icon = GFX_generic_suspend_constitution
+	cost = 2
+	x = 0
+	y = 1
+	completion_reward = {
+		log = "[GetDateText]: [Root.GetName]: Focus GAK_cheap_tireless_replaceable"
+	}
+	relative_position_id = GAK_our_plan
+	prerequisite = { focus = GAK_our_plan }
+}
+
+shared_focus = {
+	id = GAK_to_uplift_the_mind
+	icon = GFX_generic_suspend_constitution
+	cost = 2
+	x = 1
+	y = 1
+	completion_reward = {
+		log = "[GetDateText]: [Root.GetName]: Focus GAK_to_uplift_the_mind"
+	}
+	relative_position_id = GAK_agenda_item_b1_technological_foundations
+	prerequisite = { focus = GAK_agenda_item_b1_technological_foundations }
+}
+
+shared_focus = {
+	id = GAK_in_the_universities_of_tomsk
+	icon = GFX_generic_suspend_constitution
+	cost = 2
+	x = 0
+	y = 1
+	completion_reward = {
+		log = "[GetDateText]: [Root.GetName]: Focus GAK_in_the_universities_of_tomsk"
+	}
+	relative_position_id = GAK_to_uplift_the_mind
+	prerequisite = { focus = GAK_to_uplift_the_mind }
+}
+
+shared_focus = {
+	id = GAK_for_the_next_generation
+	icon = GFX_generic_suspend_constitution
+	cost = 2
+	x = 0
+	y = 1
+	completion_reward = {
+		log = "[GetDateText]: [Root.GetName]: Focus GAK_for_the_next_generation"
+	}
+	relative_position_id = GAK_in_the_universities_of_tomsk
+	prerequisite = { focus = GAK_in_the_universities_of_tomsk }
+}
+
+shared_focus = {
+	id = GAK_the_engineers_of_novosibirsk
+	icon = GFX_generic_suspend_constitution
+	cost = 2
+	x = 0
+	y = 1
+	completion_reward = {
+		log = "[GetDateText]: [Root.GetName]: Focus GAK_the_engineers_of_novosibirsk"
+	}
+	relative_position_id = GAK_for_the_next_generation
+	prerequisite = { focus = GAK_for_the_next_generation }
+}
+
+shared_focus = {
+	id = GAK_the_design_bureaus_scheme
+	icon = GFX_generic_suspend_constitution
+	cost = 2
+	x = 0
+	y = 1
+	completion_reward = {
+		log = "[GetDateText]: [Root.GetName]: Focus GAK_the_design_bureaus_scheme"
+	}
+	relative_position_id = GAK_the_engineers_of_novosibirsk
+	prerequisite = { focus = GAK_the_engineers_of_novosibirsk }
+}
+
+shared_focus = {
+	id = GAK_through_decades_in_days
+	icon = GFX_generic_suspend_constitution
+	cost = 2
+	x = 1
+	y = 1
+	completion_reward = {
+		log = "[GetDateText]: [Root.GetName]: Focus GAK_through_decades_in_days"
+	}
+	relative_position_id = GAK_cheap_tireless_replaceable
+	prerequisite = { focus = GAK_cheap_tireless_replaceable }
+	prerequisite = { focus = GAK_the_design_bureaus_scheme }
+}
+
+shared_focus = {
+	id = GAK_a_rossartrist_society
+	icon = GFX_generic_suspend_constitution
+	cost = 2
+	x = 10
+	y = 1
+	completion_reward = {
+		log = "[GetDateText]: [Root.GetName]: Focus GAK_a_rossartrist_society"
+	}
+	relative_position_id = GAK_an_efficient_society
+	prerequisite = { focus = GAK_an_efficient_society }
+	prerequisite = { focus = GAK_a_safe_society }
+	prerequisite = { focus = GAK_an_equal_society }
+}
+
+shared_focus = {
+	id = GAK_torch_over_siberia
+	icon = GFX_generic_suspend_constitution
+	allow_branch = {
+		has_country_flag = GAK_lyons_super_regional_tree
+	}
+	cost = 2
+	x = 6
+	y = 0
+	completion_reward = {
+		log = "[GetDateText]: [Root.GetName]: Focus GAK_torch_over_siberia"
+	}
+}
+
+shared_focus = {
+	id = GAK_reconvene_the_general_staff
+	icon = GFX_generic_suspend_constitution
+	cost = 2
+	x = -6
+	y = 1
+	completion_reward = {
+		log = "[GetDateText]: [Root.GetName]: Focus GAK_reconvene_the_general_staff"
+	}
+	relative_position_id = GAK_torch_over_siberia
+	prerequisite = { focus = GAK_torch_over_siberia }
+}
+
+shared_focus = {
+	id = GAK_military_industrial_integration
+	icon = GFX_generic_suspend_constitution
+	cost = 2
+	x = 0
+	y = 1
+	completion_reward = {
+		log = "[GetDateText]: [Root.GetName]: Focus GAK_military_industrial_integration"
+	}
+	relative_position_id = GAK_reconvene_the_general_staff
+	prerequisite = { focus = GAK_reconvene_the_general_staff }
+}
+
+shared_focus = {
+	id = GAK_relentless_modernization
+	icon = GFX_generic_suspend_constitution
+	cost = 2
+	x = 0
+	y = 1
+	completion_reward = {
+		log = "[GetDateText]: [Root.GetName]: Focus GAK_relentless_modernization"
+	}
+	relative_position_id = GAK_military_industrial_integration
+	prerequisite = { focus = GAK_military_industrial_integration }
+}
+
+shared_focus = {
+	id = GAK_the_assault_artillery
+	icon = GFX_generic_suspend_constitution
+	cost = 2
+	x = 0
+	y = 1
+	completion_reward = {
+		log = "[GetDateText]: [Root.GetName]: Focus GAK_the_assault_artillery"
+	}
+	relative_position_id = GAK_relentless_modernization
+	prerequisite = { focus = GAK_relentless_modernization }
+}
+
+shared_focus = {
+	id = GAK_extraordinary_council_session
+	icon = GFX_generic_suspend_constitution
+	cost = 2
+	x = 0
+	y = 1
+	completion_reward = {
+		log = "[GetDateText]: [Root.GetName]: Focus GAK_extraordinary_council_session"
+	}
+	relative_position_id = GAK_torch_over_siberia
+	prerequisite = { focus = GAK_torch_over_siberia }
+}
+
+shared_focus = {
+	id = GAK_erase_the_past
+	icon = GFX_generic_suspend_constitution
+	cost = 2
+	x = -2
+	y = 1
+	completion_reward = {
+		log = "[GetDateText]: [Root.GetName]: Focus GAK_erase_the_past"
+	}
+	relative_position_id = GAK_extraordinary_council_session
+	prerequisite = { focus = GAK_extraordinary_council_session }
+}
+
+shared_focus = {
+	id = GAK_cut_the_excess
+	icon = GFX_generic_suspend_constitution
+	cost = 2
+	x = 0
+	y = 1
+	completion_reward = {
+		log = "[GetDateText]: [Root.GetName]: Focus GAK_cut_the_excess"
+	}
+	relative_position_id = GAK_extraordinary_council_session
+	prerequisite = { focus = GAK_extraordinary_council_session }
+}
+
+shared_focus = {
+	id = GAK_uplift_the_people
+	icon = GFX_generic_suspend_constitution
+	cost = 2
+	x = 2
+	y = 1
+	completion_reward = {
+		log = "[GetDateText]: [Root.GetName]: Focus GAK_uplift_the_people"
+	}
+	relative_position_id = GAK_extraordinary_council_session
+	prerequisite = { focus = GAK_extraordinary_council_session }
+}
+
+shared_focus = {
+	id = GAK_we_were_always_here
+	icon = GFX_generic_suspend_constitution
+	cost = 2
+	x = 1
+	y = 1
+	completion_reward = {
+		log = "[GetDateText]: [Root.GetName]: Focus GAK_we_were_always_here"
+	}
+	relative_position_id = GAK_erase_the_past
+	prerequisite = { focus = GAK_erase_the_past }
+	prerequisite = { focus = GAK_cut_the_excess }
+	prerequisite = { focus = GAK_uplift_the_people }
+}
+
+shared_focus = {
+	id = GAK_gateway_to_the_world
+	icon = GFX_generic_suspend_constitution
+	cost = 2
+	x = 0
+	y = 1
+	completion_reward = {
+		log = "[GetDateText]: [Root.GetName]: Focus GAK_gateway_to_the_world"
+	}
+	relative_position_id = GAK_we_were_always_here
+	prerequisite = { focus = GAK_we_were_always_here }
+}
+
+shared_focus = {
+	id = GAK_first_council_expansion
+	icon = GFX_generic_suspend_constitution
+	cost = 2
+	x = 3
+	y = 1
+	completion_reward = {
+		log = "[GetDateText]: [Root.GetName]: Focus GAK_first_council_expansion"
+	}
+	relative_position_id = GAK_erase_the_past
+	prerequisite = { focus = GAK_erase_the_past }
+	prerequisite = { focus = GAK_cut_the_excess }
+	prerequisite = { focus = GAK_uplift_the_people }
+}
+
+shared_focus = {
+	id = GAK_back_to_work
+	icon = GFX_generic_suspend_constitution
+	cost = 2
+	x = 0
+	y = 1
+	completion_reward = {
+		log = "[GetDateText]: [Root.GetName]: Focus GAK_back_to_work"
+	}
+	relative_position_id = GAK_first_council_expansion
+	prerequisite = { focus = GAK_first_council_expansion }
+}
+
+shared_focus = {
+	id = GAK_office_for_naval_procurement
+	icon = GFX_generic_suspend_constitution
+	cost = 2
+	x = 2
+	y = 1
+	completion_reward = {
+		log = "[GetDateText]: [Root.GetName]: Focus GAK_office_for_naval_procurement"
+	}
+	relative_position_id = GAK_the_assault_artillery
+	prerequisite = { focus = GAK_the_assault_artillery }
+	prerequisite = { focus = GAK_gateway_to_the_world }
+}
+
+shared_focus = {
+	id = GAK_into_the_world
+	icon = GFX_generic_suspend_constitution
+	cost = 2
+	x = 0
+	y = 1
+	completion_reward = {
+		log = "[GetDateText]: [Root.GetName]: Focus GAK_into_the_world"
+	}
+	relative_position_id = GAK_back_to_work
+	prerequisite = { focus = GAK_back_to_work }
+}
+
+shared_focus = {
+	id = GAK_full_speed_ahead
+	icon = GFX_generic_suspend_constitution
+	cost = 2
+	x = 6
+	y = 1
+	completion_reward = {
+		log = "[GetDateText]: [Root.GetName]: Focus GAK_full_speed_ahead"
+	}
+	relative_position_id = GAK_torch_over_siberia
+	prerequisite = { focus = GAK_torch_over_siberia }
+}
+
+shared_focus = {
+	id = GAK_visions_of_the_future
+	icon = GFX_generic_suspend_constitution
+	cost = 2
+	x = -1
+	y = 1
+	completion_reward = {
+		log = "[GetDateText]: [Root.GetName]: Focus GAK_visions_of_the_future"
+	}
+	relative_position_id = GAK_full_speed_ahead
+	prerequisite = { focus = GAK_full_speed_ahead }
+}
+
+shared_focus = {
+	id = GAK_project_panopticon
+	icon = GFX_generic_suspend_constitution
+	cost = 2
+	x = 0
+	y = 1
+	completion_reward = {
+		log = "[GetDateText]: [Root.GetName]: Focus GAK_project_panopticon"
+	}
+	relative_position_id = GAK_visions_of_the_future
+	prerequisite = { focus = GAK_visions_of_the_future }
+}
+
+shared_focus = {
+	id = GAK_needs_for_today
+	icon = GFX_generic_suspend_constitution
+	cost = 2
+	x = 1
+	y = 1
+	completion_reward = {
+		log = "[GetDateText]: [Root.GetName]: Focus GAK_needs_for_today"
+	}
+	relative_position_id = GAK_full_speed_ahead
+	prerequisite = { focus = GAK_full_speed_ahead }
+}
+
+shared_focus = {
+	id = GAK_at_the_threshold
+	icon = GFX_generic_suspend_constitution
+	cost = 2
+	x = 0
+	y = 1
+	completion_reward = {
+		log = "[GetDateText]: [Root.GetName]: Focus GAK_at_the_threshold"
+	}
+	relative_position_id = GAK_needs_for_today
+	prerequisite = { focus = GAK_needs_for_today }
+}
+
+shared_focus = {
+	id = GAK_what_boundaries
+	icon = GFX_generic_suspend_constitution
+	cost = 2
+	x = 1
+	y = 1
+	completion_reward = {
+		log = "[GetDateText]: [Root.GetName]: Focus GAK_what_boundaries"
+	}
+	relative_position_id = GAK_project_panopticon
+	prerequisite = { focus = GAK_project_panopticon }
+	prerequisite = { focus = GAK_at_the_threshold }
+}
+
+shared_focus = {
+	id = GAK_one_century_ahead
+	icon = GFX_generic_suspend_constitution
+	cost = 2
+	x = 0
+	y = 1
+	completion_reward = {
+		log = "[GetDateText]: [Root.GetName]: Focus GAK_one_century_ahead"
+	}
+	relative_position_id = GAK_what_boundaries
+	prerequisite = { focus = GAK_what_boundaries }
+}
+
+shared_focus = {
+	id = GAK_westwards_march
+	icon = GFX_generic_suspend_constitution
+	cost = 2
+	x = 4
+	y = 1
+	completion_reward = {
+		log = "[GetDateText]: [Root.GetName]: Focus GAK_westwards_march"
+	}
+	relative_position_id = GAK_office_for_naval_procurement
+	prerequisite = { focus = GAK_office_for_naval_procurement }
+	prerequisite = { focus = GAK_into_the_world }
+	prerequisite = { focus = GAK_one_century_ahead }
+}
+
+shared_focus = {
+	id = GAK_reclaiming_the_atom
+	icon = GFX_generic_suspend_constitution
+	allow_branch = {
+		has_country_flag = GAK_lyons_super_regional_tree
+	}
+	cost = 2
+	x = 17
+	y = 0
+	completion_reward = {
+		log = "[GetDateText]: [Root.GetName]: Focus GAK_reclaiming_the_atom"
+	}
+}
+
+shared_focus = {
+	id = GAK_aim_high
+	icon = GFX_generic_suspend_constitution
+	cost = 2
+	x = 0
+	y = 1
+	completion_reward = {
+		log = "[GetDateText]: [Root.GetName]: Focus GAK_aim_high"
+	}
+	relative_position_id = GAK_reclaiming_the_atom
+	prerequisite = { focus = GAK_reclaiming_the_atom }
+}
+
+shared_focus = {
+	id = GAK_experimental_plants
+	icon = GFX_generic_suspend_constitution
+	cost = 2
+	x = -1
+	y = 1
+	completion_reward = {
+		log = "[GetDateText]: [Root.GetName]: Focus GAK_experimental_plants"
+	}
+	relative_position_id = GAK_aim_high
+	prerequisite = { focus = GAK_aim_high }
+}
+
+shared_focus = {
+	id = GAK_grand_reopening
+	icon = GFX_generic_suspend_constitution
+	cost = 2
+	x = 1
+	y = 1
+	completion_reward = {
+		log = "[GetDateText]: [Root.GetName]: Focus GAK_grand_reopening"
+	}
+	relative_position_id = GAK_aim_high
+	prerequisite = { focus = GAK_aim_high }
+}
+
+shared_focus = {
+	id = GAK_centrifuges_now
+	icon = GFX_generic_suspend_constitution
+	cost = 2
+	x = 1
+	y = 1
+	completion_reward = {
+		log = "[GetDateText]: [Root.GetName]: Focus GAK_centrifuges_now"
+	}
+	relative_position_id = GAK_experimental_plants
+	prerequisite = { focus = GAK_experimental_plants }
+	prerequisite = { focus = GAK_grand_reopening }
+}
+
+shared_focus = {
+	id = GAK_design
+	icon = GFX_generic_suspend_constitution
+	cost = 2
+	x = -1
+	y = 1
+	completion_reward = {
+		log = "[GetDateText]: [Root.GetName]: Focus GAK_design"
+	}
+	relative_position_id = GAK_centrifuges_now
+	prerequisite = { focus = GAK_centrifuges_now }
+}
+
+shared_focus = {
+	id = GAK_delivery
+	icon = GFX_generic_suspend_constitution
+	cost = 2
+	x = 1
+	y = 1
+	completion_reward = {
+		log = "[GetDateText]: [Root.GetName]: Focus GAK_delivery"
+	}
+	relative_position_id = GAK_centrifuges_now
+	prerequisite = { focus = GAK_centrifuges_now }
+}
+
+shared_focus = {
+	id = GAK_deterrence
+	icon = GFX_generic_suspend_constitution
+	cost = 2
+	x = 1
+	y = 1
+	completion_reward = {
+		log = "[GetDateText]: [Root.GetName]: Focus GAK_deterrence"
+	}
+	relative_position_id = GAK_design
+	prerequisite = { focus = GAK_design }
+	prerequisite = { focus = GAK_delivery }
+}

@@ -1,0 +1,849 @@
+﻿shared_focus = {
+	id = JFT_a_new_dawn
+	icon = GFX_PRD_No_Dissidents
+	allow_branch = {
+		has_country_flag = JFT_regional_tree
+	}
+	cost = 5
+	x = 14
+	y = 0
+	completion_reward = {
+		log = "[GetDateText]: [Root.GetName]: Focus JFT_a_new_dawn"
+	}
+}
+
+shared_focus = {
+	id = JFT_the_aftermath
+	icon = GFX_PRD_Jefuty_The_Aftermath
+	cost = 2
+	x = -4
+	y = 1
+	completion_reward = {
+		log = "[GetDateText]: [Root.GetName]: Focus JFT_the_aftermath"
+	}
+	relative_position_id = JFT_a_new_dawn
+	prerequisite = { focus = JFT_a_new_dawn }
+}
+
+shared_focus = {
+	id = JFT_removing_the_legacy_of_paradeus
+	icon = GFX_PRD_Jefuty_Removing_Paradeus_Legacy
+	cost = 2
+	x = -2
+	y = 1
+	completion_reward = {
+		log = "[GetDateText]: [Root.GetName]: Focus JFT_removing_the_legacy_of_paradeus"
+	}
+	relative_position_id = JFT_the_aftermath
+	prerequisite = { focus = JFT_the_aftermath }
+}
+
+shared_focus = {
+	id = JFT_paradeus_no_more
+	icon = GFX_PRD_Jefuty_Paradeus_No_More
+	cost = 2
+	x = 0
+	y = 1
+	completion_reward = {
+		log = "[GetDateText]: [Root.GetName]: Focus JFT_paradeus_no_more"
+	}
+	relative_position_id = JFT_removing_the_legacy_of_paradeus
+	prerequisite = { focus = JFT_removing_the_legacy_of_paradeus }
+}
+
+shared_focus = {
+	id = JFT_fighting_the_brainwashing
+	icon = GFX_PRD_No_Dissidents
+	cost = 2
+	x = 0
+	y = 1
+	completion_reward = {
+		log = "[GetDateText]: [Root.GetName]: Focus JFT_fighting_the_brainwashing"
+	}
+	relative_position_id = JFT_the_aftermath
+	prerequisite = { focus = JFT_the_aftermath }
+}
+
+shared_focus = {
+	id = JFT_a_free_thinking_people
+	icon = GFX_PRD_No_Dissidents
+	cost = 2
+	x = 0
+	y = 1
+	completion_reward = {
+		log = "[GetDateText]: [Root.GetName]: Focus JFT_a_free_thinking_people"
+	}
+	relative_position_id = JFT_fighting_the_brainwashing
+	prerequisite = { focus = JFT_fighting_the_brainwashing }
+}
+
+shared_focus = {
+	id = JFT_the_first_census
+	icon = GFX_PRD_Jefuty_The_First_Census
+	cost = 2
+	x = 2
+	y = 1
+	completion_reward = {
+		log = "[GetDateText]: [Root.GetName]: Focus JFT_the_first_census"
+	}
+	relative_position_id = JFT_the_aftermath
+	prerequisite = { focus = JFT_the_aftermath }
+}
+
+shared_focus = {
+	id = JFT_food_and_grain_today
+	icon = GFX_PRD_Jefuty_Food_and_Grain_Today
+	cost = 2
+	x = 0
+	y = 1
+	completion_reward = {
+		log = "[GetDateText]: [Root.GetName]: Focus JFT_food_and_grain_today"
+	}
+	relative_position_id = JFT_the_first_census
+	prerequisite = { focus = JFT_the_first_census }
+}
+
+shared_focus = {
+	id = JFT_who_will_we_be
+	icon = GFX_PRD_Jefuty_Who_To_Lead
+	cost = 2
+	x = 2
+	y = 1
+	completion_reward = {
+		log = "[GetDateText]: [Root.GetName]: Focus JFT_who_will_we_be"
+	}
+	relative_position_id = JFT_paradeus_no_more
+	prerequisite = { focus = JFT_paradeus_no_more }
+	prerequisite = { focus = JFT_a_free_thinking_people }
+	prerequisite = { focus = JFT_food_and_grain_today }
+}
+
+shared_focus = {
+	id = JFT_support_batov
+	icon = GFX_PRD_Jefuty_Support_Batov
+	cost = 2
+	x = -2
+	y = 1
+	completion_reward = {
+		log = "[GetDateText]: [Root.GetName]: Focus JFT_support_batov"
+	}
+	relative_position_id = JFT_who_will_we_be
+	prerequisite = { focus = JFT_who_will_we_be }
+	mutually_exclusive = { focus = JFT_support_glushkov }
+}
+
+shared_focus = {
+	id = JFT_make_glushkov_irrelevant
+	icon = GFX_PRD_No_Dissidents
+	cost = 2
+	x = -1
+	y = 1
+	completion_reward = {
+		log = "[GetDateText]: [Root.GetName]: Focus JFT_make_glushkov_irrelevant"
+	}
+	relative_position_id = JFT_support_batov
+	prerequisite = { focus = JFT_support_batov }
+}
+
+shared_focus = {
+	id = JFT_kazakov_the_security_minister
+	icon = GFX_PRD_No_Dissidents
+	cost = 2
+	x = 1
+	y = 1
+	completion_reward = {
+		log = "[GetDateText]: [Root.GetName]: Focus JFT_kazakov_the_security_minister"
+	}
+	relative_position_id = JFT_support_batov
+	prerequisite = { focus = JFT_support_batov }
+}
+
+shared_focus = {
+	id = JFT_a_peoples_military_junta
+	icon = GFX_PRD_No_Dissidents
+	cost = 2
+	x = 1
+	y = 1
+	completion_reward = {
+		log = "[GetDateText]: [Root.GetName]: Focus JFT_a_peoples_military_junta"
+	}
+	relative_position_id = JFT_make_glushkov_irrelevant
+	prerequisite = { focus = JFT_make_glushkov_irrelevant }
+	prerequisite = { focus = JFT_kazakov_the_security_minister }
+}
+
+shared_focus = {
+	id = JFT_support_glushkov
+	icon = GFX_PRD_Jefuty_Support_Glushkov
+	cost = 2
+	x = 2
+	y = 1
+	completion_reward = {
+		log = "[GetDateText]: [Root.GetName]: Focus JFT_support_glushkov"
+	}
+	relative_position_id = JFT_who_will_we_be
+	prerequisite = { focus = JFT_who_will_we_be }
+	mutually_exclusive = { focus = JFT_support_batov }
+}
+
+shared_focus = {
+	id = JFT_glushkov_our_head_of_state
+	icon = GFX_PRD_No_Dissidents
+	cost = 2
+	x = -1
+	y = 1
+	completion_reward = {
+		log = "[GetDateText]: [Root.GetName]: Focus JFT_glushkov_our_head_of_state"
+	}
+	relative_position_id = JFT_support_glushkov
+	prerequisite = { focus = JFT_support_glushkov }
+}
+
+shared_focus = {
+	id = JFT_batov_our_security_minister
+	icon = GFX_PRD_No_Dissidents
+	cost = 2
+	x = 1
+	y = 1
+	completion_reward = {
+		log = "[GetDateText]: [Root.GetName]: Focus JFT_batov_our_security_minister"
+	}
+	relative_position_id = JFT_support_glushkov
+	prerequisite = { focus = JFT_support_glushkov }
+}
+
+shared_focus = {
+	id = JFT_onwards_to_utopia
+	icon = GFX_PRD_No_Dissidents
+	cost = 2
+	x = 1
+	y = 1
+	completion_reward = {
+		log = "[GetDateText]: [Root.GetName]: Focus JFT_onwards_to_utopia"
+	}
+	relative_position_id = JFT_glushkov_our_head_of_state
+	prerequisite = { focus = JFT_glushkov_our_head_of_state }
+	prerequisite = { focus = JFT_batov_our_security_minister }
+}
+
+shared_focus = {
+	id = JFT_the_economy
+	icon = GFX_PRD_No_Dissidents
+	cost = 2
+	x = 5
+	y = 1
+	completion_reward = {
+		log = "[GetDateText]: [Root.GetName]: Focus JFT_the_economy"
+	}
+	relative_position_id = JFT_a_new_dawn
+	prerequisite = { focus = JFT_a_new_dawn }
+}
+
+shared_focus = {
+	id = JFT_continued_automation
+	icon = GFX_PRD_No_Dissidents
+	cost = 2
+	x = -2
+	y = 1
+	completion_reward = {
+		log = "[GetDateText]: [Root.GetName]: Focus JFT_continued_automation"
+	}
+	relative_position_id = JFT_the_economy
+	prerequisite = { focus = JFT_the_economy }
+}
+
+shared_focus = {
+	id = JFT_a_good_life_today
+	icon = GFX_PRD_No_Dissidents
+	cost = 2
+	x = 0
+	y = 1
+	completion_reward = {
+		log = "[GetDateText]: [Root.GetName]: Focus JFT_a_good_life_today"
+	}
+	relative_position_id = JFT_continued_automation
+	prerequisite = { focus = JFT_continued_automation }
+}
+
+shared_focus = {
+	id = JFT_relics_to_heal_not_harm
+	icon = GFX_PRD_No_Dissidents
+	cost = 2
+	x = 0
+	y = 1
+	completion_reward = {
+		log = "[GetDateText]: [Root.GetName]: Focus JFT_relics_to_heal_not_harm"
+	}
+	relative_position_id = JFT_a_good_life_today
+	prerequisite = { focus = JFT_a_good_life_today }
+}
+
+shared_focus = {
+	id = JFT_close_the_old_black_market
+	icon = GFX_PRD_No_Dissidents
+	cost = 2
+	x = 1
+	y = 1
+	completion_reward = {
+		log = "[GetDateText]: [Root.GetName]: Focus JFT_close_the_old_black_market"
+	}
+	relative_position_id = JFT_the_economy
+	prerequisite = { focus = JFT_the_economy }
+}
+
+shared_focus = {
+	id = JFT_gundealers_not_welcome
+	icon = GFX_PRD_No_Dissidents
+	cost = 2
+	x = -1
+	y = 1
+	completion_reward = {
+		log = "[GetDateText]: [Root.GetName]: Focus JFT_gundealers_not_welcome"
+	}
+	relative_position_id = JFT_close_the_old_black_market
+	prerequisite = { focus = JFT_close_the_old_black_market }
+}
+
+shared_focus = {
+	id = JFT_a_war_on_drugs
+	icon = GFX_PRD_No_Dissidents
+	cost = 2
+	x = 0
+	y = 1
+	completion_reward = {
+		log = "[GetDateText]: [Root.GetName]: Focus JFT_a_war_on_drugs"
+	}
+	relative_position_id = JFT_gundealers_not_welcome
+	prerequisite = { focus = JFT_gundealers_not_welcome }
+}
+
+shared_focus = {
+	id = JFT_it_belongs_in_a_museum
+	icon = GFX_PRD_No_Dissidents
+	cost = 2
+	x = 1
+	y = 1
+	completion_reward = {
+		log = "[GetDateText]: [Root.GetName]: Focus JFT_it_belongs_in_a_museum"
+	}
+	relative_position_id = JFT_close_the_old_black_market
+	prerequisite = { focus = JFT_close_the_old_black_market }
+}
+
+shared_focus = {
+	id = JFT_a_legal_relic_market
+	icon = GFX_PRD_No_Dissidents
+	cost = 2
+	x = 0
+	y = 1
+	completion_reward = {
+		log = "[GetDateText]: [Root.GetName]: Focus JFT_a_legal_relic_market"
+	}
+	relative_position_id = JFT_it_belongs_in_a_museum
+	prerequisite = { focus = JFT_it_belongs_in_a_museum }
+}
+
+shared_focus = {
+	id = JFT_the_final_touches
+	icon = GFX_PRD_No_Dissidents
+	cost = 2
+	x = 2
+	y = 1
+	completion_reward = {
+		log = "[GetDateText]: [Root.GetName]: Focus JFT_the_final_touches"
+	}
+	relative_position_id = JFT_relics_to_heal_not_harm
+	prerequisite = { focus = JFT_relics_to_heal_not_harm }
+	prerequisite = { focus = JFT_a_war_on_drugs }
+	prerequisite = { focus = JFT_a_legal_relic_market }
+}
+
+shared_focus = {
+	id = JFT_businesses_of_the_people
+	icon = GFX_PRD_No_Dissidents
+	cost = 2
+	x = -2
+	y = 1
+	completion_reward = {
+		log = "[GetDateText]: [Root.GetName]: Focus JFT_businesses_of_the_people"
+	}
+	relative_position_id = JFT_the_final_touches
+	prerequisite = { focus = JFT_the_final_touches }
+	mutually_exclusive = { focus = JFT_glushkovs_economy }
+}
+
+shared_focus = {
+	id = JFT_private_businesses_welcome
+	icon = GFX_PRD_No_Dissidents
+	cost = 2
+	x = 0
+	y = 1
+	completion_reward = {
+		log = "[GetDateText]: [Root.GetName]: Focus JFT_private_businesses_welcome"
+	}
+	relative_position_id = JFT_businesses_of_the_people
+	prerequisite = { focus = JFT_businesses_of_the_people }
+}
+
+shared_focus = {
+	id = JFT_lobbyists_not_so_much
+	icon = GFX_PRD_No_Dissidents
+	cost = 2
+	x = 0
+	y = 1
+	completion_reward = {
+		log = "[GetDateText]: [Root.GetName]: Focus JFT_lobbyists_not_so_much"
+	}
+	relative_position_id = JFT_private_businesses_welcome
+	prerequisite = { focus = JFT_private_businesses_welcome }
+}
+
+shared_focus = {
+	id = JFT_the_trade_unions_empowered
+	icon = GFX_PRD_No_Dissidents
+	cost = 2
+	x = 0
+	y = 1
+	completion_reward = {
+		log = "[GetDateText]: [Root.GetName]: Focus JFT_the_trade_unions_empowered"
+	}
+	relative_position_id = JFT_lobbyists_not_so_much
+	prerequisite = { focus = JFT_lobbyists_not_so_much }
+}
+
+shared_focus = {
+	id = JFT_a_peoples_market_economy
+	icon = GFX_PRD_No_Dissidents
+	cost = 2
+	x = 0
+	y = 1
+	completion_reward = {
+		log = "[GetDateText]: [Root.GetName]: Focus JFT_a_peoples_market_economy"
+	}
+	relative_position_id = JFT_the_trade_unions_empowered
+	prerequisite = { focus = JFT_the_trade_unions_empowered }
+}
+
+shared_focus = {
+	id = JFT_glushkovs_economy
+	icon = GFX_PRD_No_Dissidents
+	cost = 2
+	x = 2
+	y = 1
+	completion_reward = {
+		log = "[GetDateText]: [Root.GetName]: Focus JFT_glushkovs_economy"
+	}
+	relative_position_id = JFT_the_final_touches
+	prerequisite = { focus = JFT_the_final_touches }
+	mutually_exclusive = { focus = JFT_businesses_of_the_people }
+}
+
+shared_focus = {
+	id = JFT_the_digital_age
+	icon = GFX_PRD_No_Dissidents
+	cost = 2
+	x = 0
+	y = 1
+	completion_reward = {
+		log = "[GetDateText]: [Root.GetName]: Focus JFT_the_digital_age"
+	}
+	relative_position_id = JFT_glushkovs_economy
+	prerequisite = { focus = JFT_glushkovs_economy }
+}
+
+shared_focus = {
+	id = JFT_an_automated_economy
+	icon = GFX_PRD_No_Dissidents
+	cost = 2
+	x = 0
+	y = 1
+	completion_reward = {
+		log = "[GetDateText]: [Root.GetName]: Focus JFT_an_automated_economy"
+	}
+	relative_position_id = JFT_the_digital_age
+	prerequisite = { focus = JFT_the_digital_age }
+}
+
+shared_focus = {
+	id = JFT_kiss_keep_it_stupid_simple
+	icon = GFX_PRD_No_Dissidents
+	cost = 2
+	x = -1
+	y = 1
+	completion_reward = {
+		log = "[GetDateText]: [Root.GetName]: Focus JFT_kiss_keep_it_stupid_simple"
+	}
+	relative_position_id = JFT_an_automated_economy
+	prerequisite = { focus = JFT_an_automated_economy }
+	mutually_exclusive = { focus = JFT_i_am_ogas }
+}
+
+shared_focus = {
+	id = JFT_i_am_ogas
+	icon = GFX_PRD_No_Dissidents
+	cost = 2
+	x = 1
+	y = 1
+	completion_reward = {
+		log = "[GetDateText]: [Root.GetName]: Focus JFT_i_am_ogas"
+	}
+	relative_position_id = JFT_an_automated_economy
+	prerequisite = { focus = JFT_an_automated_economy }
+	mutually_exclusive = { focus = JFT_kiss_keep_it_stupid_simple }
+}
+
+shared_focus = {
+	id = JFT_building_the_future
+	icon = GFX_PRD_No_Dissidents
+	cost = 2
+	x = 1
+	y = 1
+	completion_reward = {
+		log = "[GetDateText]: [Root.GetName]: Focus JFT_building_the_future"
+	}
+	relative_position_id = JFT_kiss_keep_it_stupid_simple
+	prerequisite = {
+		focus = JFT_kiss_keep_it_stupid_simple
+		focus = JFT_i_am_ogas
+	}
+}
+
+shared_focus = {
+	id = JFT_stabilizing_the_military
+	icon = GFX_PRD_Jefuty_Stabilizing_the_Military
+	cost = 2
+	x = 12
+	y = 1
+	completion_reward = {
+		log = "[GetDateText]: [Root.GetName]: Focus JFT_stabilizing_the_military"
+	}
+	relative_position_id = JFT_a_new_dawn
+	prerequisite = { focus = JFT_a_new_dawn }
+}
+
+shared_focus = {
+	id = JFT_a_new_officer_corps
+	icon = GFX_PRD_Jefuty_A_New_Officer_Corps
+	cost = 2
+	x = -1
+	y = 1
+	completion_reward = {
+		log = "[GetDateText]: [Root.GetName]: Focus JFT_a_new_officer_corps"
+	}
+	relative_position_id = JFT_stabilizing_the_military
+	prerequisite = { focus = JFT_stabilizing_the_military }
+}
+
+shared_focus = {
+	id = JFT_integrate_our_veteran_insurgents
+	icon = GFX_PRD_Jefuty_Integrate_Our_Veteran_Insurgents
+	cost = 2
+	x = 0
+	y = 1
+	completion_reward = {
+		log = "[GetDateText]: [Root.GetName]: Focus JFT_integrate_our_veteran_insurgents"
+	}
+	relative_position_id = JFT_a_new_officer_corps
+	prerequisite = { focus = JFT_a_new_officer_corps }
+}
+
+shared_focus = {
+	id = JFT_training_the_next_generation
+	icon = GFX_PRD_Jefuty_Training_the_Next_Generation
+	cost = 2
+	x = 0
+	y = 1
+	completion_reward = {
+		log = "[GetDateText]: [Root.GetName]: Focus JFT_training_the_next_generation"
+	}
+	relative_position_id = JFT_integrate_our_veteran_insurgents
+	prerequisite = { focus = JFT_integrate_our_veteran_insurgents }
+}
+
+shared_focus = {
+	id = JFT_updating_old_training_techniques
+	icon = GFX_PRD_Jefuty_Updating_Old_Training_Techniques
+	cost = 2
+	x = 0
+	y = 1
+	completion_reward = {
+		log = "[GetDateText]: [Root.GetName]: Focus JFT_updating_old_training_techniques"
+	}
+	relative_position_id = JFT_training_the_next_generation
+	prerequisite = { focus = JFT_training_the_next_generation }
+}
+
+shared_focus = {
+	id = JFT_a_professional_army_a_russian_army
+	icon = GFX_PRD_Jefuty_A_Professional_Army_a_Russian_Army
+	cost = 2
+	x = 0
+	y = 1
+	completion_reward = {
+		log = "[GetDateText]: [Root.GetName]: Focus JFT_a_professional_army_a_russian_army"
+	}
+	relative_position_id = JFT_updating_old_training_techniques
+	prerequisite = { focus = JFT_updating_old_training_techniques }
+}
+
+shared_focus = {
+	id = JFT_old_gear_new_army
+	icon = GFX_PRD_Jefuty_Old_Gear_New_Army
+	cost = 2
+	x = 1
+	y = 1
+	completion_reward = {
+		log = "[GetDateText]: [Root.GetName]: Focus JFT_old_gear_new_army"
+	}
+	relative_position_id = JFT_stabilizing_the_military
+	prerequisite = { focus = JFT_stabilizing_the_military }
+}
+
+shared_focus = {
+	id = JFT_secure_old_blueprints
+	icon = GFX_PRD_Jefuty_Secure_Old_Blueprints
+	cost = 2
+	x = 0
+	y = 1
+	completion_reward = {
+		log = "[GetDateText]: [Root.GetName]: Focus JFT_secure_old_blueprints"
+	}
+	relative_position_id = JFT_old_gear_new_army
+	prerequisite = { focus = JFT_old_gear_new_army }
+}
+
+shared_focus = {
+	id = JFT_our_plan_z
+	icon = GFX_PRD_Jefuty_Our_Plan_Z
+	cost = 2
+	x = 2
+	y = 1
+	completion_reward = {
+		log = "[GetDateText]: [Root.GetName]: Focus JFT_our_plan_z"
+	}
+	relative_position_id = JFT_old_gear_new_army
+	prerequisite = { focus = JFT_old_gear_new_army }
+}
+
+shared_focus = {
+	id = JFT_from_blueprints_to_weapons
+	icon = GFX_PRD_Jefuty_From_Blueprints_to_Weapons
+	cost = 2
+	x = 0
+	y = 1
+	completion_reward = {
+		log = "[GetDateText]: [Root.GetName]: Focus JFT_from_blueprints_to_weapons"
+	}
+	relative_position_id = JFT_secure_old_blueprints
+	prerequisite = { focus = JFT_secure_old_blueprints }
+}
+
+shared_focus = {
+	id = JFT_arming_the_army
+	icon = GFX_PRD_Jefuty_Arming_the_Army
+	cost = 2
+	x = 0
+	y = 1
+	completion_reward = {
+		log = "[GetDateText]: [Root.GetName]: Focus JFT_arming_the_army"
+	}
+	relative_position_id = JFT_from_blueprints_to_weapons
+	prerequisite = { focus = JFT_from_blueprints_to_weapons }
+}
+
+shared_focus = {
+	id = JFT_well_equipped_well_armed
+	icon = GFX_PRD_Jefuty_Well_Equipped_Well_Armed
+	cost = 2
+	x = 0
+	y = 1
+	completion_reward = {
+		log = "[GetDateText]: [Root.GetName]: Focus JFT_well_equipped_well_armed"
+	}
+	relative_position_id = JFT_arming_the_army
+	prerequisite = { focus = JFT_arming_the_army }
+}
+
+shared_focus = {
+	id = JFT_an_army_to_serve_russia
+	icon = GFX_PRD_Jefuty_An_Army_to_Serve_Russia
+	cost = 2
+	x = 1
+	y = 1
+	completion_reward = {
+		log = "[GetDateText]: [Root.GetName]: Focus JFT_an_army_to_serve_russia"
+	}
+	relative_position_id = JFT_a_professional_army_a_russian_army
+	prerequisite = { focus = JFT_a_professional_army_a_russian_army }
+	prerequisite = { focus = JFT_well_equipped_well_armed }
+}
+
+shared_focus = {
+	id = JFT_our_foreign_relations
+	icon = GFX_PRD_Jefuty_Embassy
+	cost = 2
+	x = -13
+	y = 1
+	completion_reward = {
+		log = "[GetDateText]: [Root.GetName]: Focus JFT_our_foreign_relations"
+	}
+	relative_position_id = JFT_a_new_dawn
+	prerequisite = { focus = JFT_a_new_dawn }
+}
+
+shared_focus = {
+	id = JFT_an_overture_to_the_west
+	icon = GFX_PRD_Jefuty_America
+	cost = 2
+	x = -2
+	y = 1
+	completion_reward = {
+		log = "[GetDateText]: [Root.GetName]: Focus JFT_an_overture_to_the_west"
+	}
+	relative_position_id = JFT_our_foreign_relations
+	prerequisite = { focus = JFT_our_foreign_relations }
+}
+
+shared_focus = {
+	id = JFT_jefutys_visit_to_dc
+	icon = GFX_PRD_Jefuty_Capitol
+	cost = 2
+	x = 0
+	y = 1
+	completion_reward = {
+		log = "[GetDateText]: [Root.GetName]: Focus JFT_jefutys_visit_to_dc"
+	}
+	relative_position_id = JFT_an_overture_to_the_west
+	prerequisite = { focus = JFT_an_overture_to_the_west }
+}
+
+shared_focus = {
+	id = JFT_meet_with_ofn_proper
+	icon = GFX_PRD_Jefuty_OFN_Meeting
+	cost = 2
+	x = 0
+	y = 1
+	completion_reward = {
+		log = "[GetDateText]: [Root.GetName]: Focus JFT_meet_with_ofn_proper"
+	}
+	relative_position_id = JFT_jefutys_visit_to_dc
+	prerequisite = { focus = JFT_jefutys_visit_to_dc }
+}
+
+shared_focus = {
+	id = JFT_condemn_the_pakt
+	icon = GFX_PRD_Jefuty_DenouncePakt
+	cost = 2
+	x = 0
+	y = 1
+	completion_reward = {
+		log = "[GetDateText]: [Root.GetName]: Focus JFT_condemn_the_pakt"
+		add_political_power = 75
+		add_popularity = { ideology = fascism popularity = -0.025 }
+		add_popularity = { ideology = national_socialism popularity = -0.025 }
+		add_popularity = { ideology = ultranationalism popularity = -0.025 }
+		GER = {
+			add_opinion_modifier = { target = PRD modifier = JFT_condemned_the_pakt }
+		}
+	}
+	relative_position_id = JFT_our_foreign_relations
+	prerequisite = { focus = JFT_our_foreign_relations }
+}
+
+shared_focus = {
+	id = JFT_the_rising_sun
+	icon = GFX_PRD_Jefuty_Japan
+	cost = 2
+	x = 2
+	y = 1
+	completion_reward = {
+		log = "[GetDateText]: [Root.GetName]: Focus JFT_the_rising_sun"
+	}
+	relative_position_id = JFT_our_foreign_relations
+	prerequisite = { focus = JFT_our_foreign_relations }
+}
+
+shared_focus = {
+	id = JFT_batovs_visit_to_tokyo
+	icon = GFX_PRD_Jefuty_Palace
+	cost = 2
+	x = 0
+	y = 1
+	completion_reward = {
+		log = "[GetDateText]: [Root.GetName]: Focus JFT_batovs_visit_to_tokyo"
+	}
+	relative_position_id = JFT_the_rising_sun
+	prerequisite = { focus = JFT_the_rising_sun }
+}
+
+shared_focus = {
+	id = JFT_negotiate_trade_deals
+	icon = GFX_PRD_Jefuty_Japan_Trade
+	cost = 2
+	x = 0
+	y = 1
+	completion_reward = {
+		log = "[GetDateText]: [Root.GetName]: Focus JFT_negotiate_trade_deals"
+	}
+	relative_position_id = JFT_batovs_visit_to_tokyo
+	prerequisite = { focus = JFT_batovs_visit_to_tokyo }
+}
+
+shared_focus = {
+	id = JFT_allies_of_convenience
+	icon = GFX_PRD_Jefuty_Alliance
+	cost = 2
+	x = 2
+	y = 1
+	completion_reward = {
+		log = "[GetDateText]: [Root.GetName]: Focus JFT_allies_of_convenience"
+	}
+	relative_position_id = JFT_meet_with_ofn_proper
+	prerequisite = { focus = JFT_meet_with_ofn_proper }
+	prerequisite = { focus = JFT_negotiate_trade_deals }
+}
+
+shared_focus = {
+	id = JFT_building_our_own_alliance
+	icon = GFX_PRD_Jefuty_Make_Alliance
+	cost = 2
+	x = 0
+	y = 1
+	completion_reward = {
+		log = "[GetDateText]: [Root.GetName]: Focus JFT_building_our_own_alliance"
+	}
+	relative_position_id = JFT_allies_of_convenience
+	prerequisite = { focus = JFT_allies_of_convenience }
+}
+
+shared_focus = {
+	id = JFT_united_in_neutrality
+	icon = GFX_PRD_Jefuty_Alliance3
+	cost = 2
+	x = -1
+	y = 1
+	completion_reward = {
+		log = "[GetDateText]: [Root.GetName]: Focus JFT_united_in_neutrality"
+	}
+	relative_position_id = JFT_building_our_own_alliance
+	prerequisite = { focus = JFT_building_our_own_alliance }
+	mutually_exclusive = { focus = JFT_the_fourth_internationale }
+}
+
+shared_focus = {
+	id = JFT_the_fourth_internationale
+	icon = GFX_PRD_Jefuty_Socintern
+	cost = 2
+	x = 1
+	y = 1
+	completion_reward = {
+		log = "[GetDateText]: [Root.GetName]: Focus JFT_the_fourth_internationale"
+		set_rule = {
+			can_create_factions = yes
+		}
+		create_faction = JFT_fourth_internationale
+	}
+	relative_position_id = JFT_building_our_own_alliance
+	prerequisite = { focus = JFT_building_our_own_alliance }
+	mutually_exclusive = { focus = JFT_united_in_neutrality }
+}

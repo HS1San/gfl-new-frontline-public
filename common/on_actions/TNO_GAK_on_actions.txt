@@ -1,0 +1,23 @@
+on_actions = {
+	on_startup = {
+		effect = {
+			every_country = {
+				limit = {
+					is_central_siberian_nation = yes
+					NOT = { tag = GAK }
+				}
+				add_timed_idea = { idea = GAK_gifts_from_the_sky days = 180 }
+			}
+		}
+	}
+	on_daily_GAK = {
+		effect = {
+			GAK_iop_manufacturing_tech_research_pulse = yes
+		}
+	}
+	on_weekly_GAK = {
+		effect = {
+			GAK_iop_manufacturing_production_product_pulse = yes
+		}
+	}
+}

@@ -1,0 +1,235 @@
+characters = {
+	GAK_berezovich_kryuger = {
+		name = GAK_berezovich_kryuger
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/GAK/Portrait_GAK_Berezovich_Kryuger.png"
+			}
+		}
+		country_leader = {
+			desc = GAK_berezovich_kryuger_desc
+			ideology = paternalism_provisional_government_subtype
+		}
+		field_marshal = {
+			desc = GAK_berezovich_kryuger_army_desc
+			traits = { war_hero skilled_staffer expert_delegator commando organizer offensive_doctrine }
+			skill = 5
+			attack_skill = 5
+			defense_skill = 2
+			planning_skill = 4
+			logistics_skill = 4
+		}
+	}
+	GAK_griffin_lyons = {
+		name = GAK_griffin_lyons
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/GAK/Portrait_GAK_Griffin_Lyons.png"
+			}
+		}
+		country_leader = {
+			desc = GAK_griffin_lyons_desc
+			ideology = communist_rossartrism_subtype
+		}
+	}
+	GAK_helianthus = {
+		name = GAK_helianthus
+		portraits = {
+			civilian = {
+				small = "gfx/interface/ideas/ministers/GAK/GAK_minister_Helianthus.png"
+				large = "gfx/leaders/GAK/Portrait_GAK_Helianthus.png"
+			}
+		}
+		field_marshal = {
+			desc = GAK_helianthus_army_desc
+			traits = { organizer infantry_expert defensive_doctrine }
+			skill = 4
+			attack_skill = 3
+			defense_skill = 4
+			planning_skill = 4
+			logistics_skill = 5
+			visible = { has_country_flag = GAK_helianthus_army_recruited }
+		}
+		advisor = {
+			slot = head_of_government
+			traits = {
+				head_of_government
+				GAK_hog_the_right_hand_woman
+			}
+			idea_token = GAK_Helianthus_hog
+			ledger = civilian
+			cost = -1
+			removal_cost = -1
+			allowed = { original_tag = GAK }
+			ai_will_do = { factor = 0 }
+		}
+	}
+	GAK_kalina = {
+		name = GAK_kalina
+		portraits = {
+			civilian = {
+				small = "gfx/interface/ideas/ministers/GAK/GAK_minister_Kalina.png"
+				large = "gfx/leaders/GAK/Portrait_GAK_Kalina.png"
+			}
+		}
+		advisor = {
+			slot = economy_minister
+			traits = {
+				economy_minister
+				GAK_eco_gem_obsessed_economist
+			}
+			idea_token = GAK_Kalina_eco
+			ledger = civilian
+			cost = -1
+			removal_cost = -1
+			allowed = { original_tag = GAK }
+			ai_will_do = { factor = 0 }
+		}
+	}
+	GAK_havier_witkin = {
+		name = GAK_havier_witkin
+		portraits = {
+			civilian = {
+				small = "gfx/interface/ideas/ministers/GAK/GAK_minister_Havier_Witkin.png"
+				large = "gfx/leaders/GAK/Portrait_GAK_Havier_Witkin.png"
+			}
+		}
+		advisor = {
+			slot = foreign_minister
+			traits = {
+				foreign_minister
+				GAK_for_the_joking_workhorse
+			}
+			idea_token = GAK_Havier_Witkin_for
+			ledger = civilian
+			cost = -1
+			removal_cost = -1
+			allowed = { original_tag = GAK }
+			ai_will_do = { factor = 0 }
+		}
+	}
+	GAK_gentiane_camus = {
+		name = GAK_gentiane_camus
+		portraits = {
+			civilian = {
+				small = "gfx/interface/ideas/ministers/GAK/GAK_minister_Gentiane_Camus.png"
+				large = "gfx/leaders/GAK/Portrait_GAK_Gentiane_Camus.png"
+			}
+		}
+		country_leader = {
+			desc = GAK_gentiane_camus_desc
+			ideology = paternalism_provisional_government_subtype
+		}
+		corps_commander = {
+			traits = { trait_lazy commando thorough_planner }
+			skill = 3
+			attack_skill = 3
+			defense_skill = 2
+			planning_skill = 5
+			logistics_skill = 5
+		}
+		advisor = {
+			slot = security_minister
+			traits = {
+				security_minister
+				GAK_sec_the_lazy_genius
+			}
+			idea_token = GAK_Gentiane_Camus_sec
+			ledger = civilian
+			cost = -1
+			removal_cost = -1
+			allowed = { original_tag = GAK }
+			ai_will_do = { factor = 0 }
+		}
+	}
+	GAK_feodor_kamolovich_kamolov = {
+		name = GAK_feodor_kamolovich_kamolov
+		portraits = {
+			army = {
+				large = "gfx/leaders/GAK/Portrait_GAK_Feodor_Kamolovich_Kamolov.png"
+			}
+		}
+		corps_commander = {
+			traits = { }
+			skill = 2
+			attack_skill = 2
+			defense_skill = 4
+			planning_skill = 1
+			logistics_skill = 2
+			visible = { has_country_flag = GAK_feodor_kamolovich_kamolov_army_recruited }
+		}
+	}
+	GAK_franklin = {
+		name = GAK_franklin
+		portraits = {
+			army = {
+				large = "gfx/leaders/GAK/Portrait_GAK_Franklin.png"
+			}
+		}
+		corps_commander = {
+			traits = { }
+			skill = 2
+			attack_skill = 1
+			defense_skill = 1
+			planning_skill = 3
+			logistics_skill = 3
+			visible = { has_country_flag = GAK_franklin_army_recruited }
+		}
+	}
+	GAK_shi_jun = {
+		name = GAK_shi_jun
+		portraits = {
+			army = {
+				large = "gfx/leaders/GAK/Portrait_GAK_Shi_Jun.png"
+			}
+		}
+		corps_commander = {
+			traits = { }
+			skill = 2
+			attack_skill = 3
+			defense_skill = 3
+			planning_skill = 2
+			logistics_skill = 1
+			visible = { has_country_flag = GAK_shi_jun_army_recruited }
+		}
+	}
+	GAK_kawasaki = {
+		name = GAK_kawasaki
+		portraits = {
+			army = {
+				large = "gfx/leaders/GAK/Portrait_GAK_Kawasaki.png"
+			}
+		}
+		corps_commander = {
+			traits = { }
+			skill = 2
+			attack_skill = 5
+			defense_skill = 1
+			planning_skill = 3
+			logistics_skill = 1
+			visible = { has_country_flag = GAK_kawasaki_army_recruited }
+		}
+	}
+	GAK_the_advisory_council = {
+		name = GAK_the_advisory_council
+		portraits = {
+			civilian = {
+				small = "GFX_idea_Generic_Position_Vacant"
+				large = "gfx/leaders/ZZZ/Portrait_ZZZ_Anarchy.png"
+			}
+		}
+		advisor = {
+			slot = head_of_government
+			traits = {
+				head_of_government
+				GAK_lyons_puppets
+			}
+			idea_token = GAK_the_advisory_council_hog
+			ledger = civilian
+			cost = -1
+			removal_cost = -1
+			allowed = { original_tag = GAK }
+			ai_will_do = { factor = 0 }
+		}
+	}
+}

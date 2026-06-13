@@ -1,0 +1,4 @@
+GAK = "countries/Central Siberia.txt"
+KCO = "countries/West Russia.txt"
+PRD = "countries/West Siberia.txt"
+SVF = "countries/Far East.txt"

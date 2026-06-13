@@ -1,0 +1,14 @@
+characters = {
+	JFT_jefuty = {
+		name = JFT_jefuty
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/JFT/Portrait_JFT_Jefuty.png"
+			}
+		}
+		country_leader = {
+			desc = JFT_jefuty_desc
+			ideology = progressivism_subtype
+		}
+	}
+}

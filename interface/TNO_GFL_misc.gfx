@@ -1,0 +1,89 @@
+spriteTypes = {
+	# Bookmark
+	spriteType = {
+		name = "GFX_texticon_bookmark_GAK"
+		textureFile = "gfx/texticons/bookmarks/texticon_bookmark_GAK.png"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_texticon_bookmark_KCO"
+		textureFile = "gfx/texticons/bookmarks/texticon_bookmark_KCO.png"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_texticon_bookmark_PRD"
+		textureFile = "gfx/texticons/bookmarks/texticon_bookmark_PRD.png"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_texticon_bookmark_SVF"
+		textureFile = "gfx/texticons/bookmarks/texticon_bookmark_SVF.png"
+		legacy_lazy_load = no
+	}
+
+	# Main Menu
+	spriteType = {
+		name = "GFX_frontend_gfl_logo"
+		texturefile = "gfx/interface/logo_tno_gfl.dds"
+	}
+
+	# Opening Screen
+	spriteType = {
+		name = "GFX_TNO_OpeningScreen_Poster_GAK"
+		textureFile = "gfx/interface/opening_screen/TNO_OpeningScreen_Poster_GAK.png"
+	}
+
+	# Subideologies
+	spriteType = {
+		name = "GFX_ideology_ultranationalism_paradeus_system_subtype"
+		texturefile = "gfx/interface/ideologies/ultranationalism_paradeus_system_subtype.png"
+	}
+	spriteType = {
+		name = "GFX_ideology_communist_rossartrism_subtype"
+		texturefile = "gfx/interface/ideologies/communist_rossartrism_subtype.png"
+	}
+
+	# Traits
+	spriteType = {
+		name = "GFX_trait_lazy_personality"
+		texturefile = "gfx/interface/traits/personal/lazy_personality.png"
+	}
+
+	# Misc
+	frameAnimatedSpriteType = {
+		name = "GFX_GFL_load_1"
+		texturefile = "gfx/loadingscreens/load_gfl_1.png"
+		noOfFrames = 20
+		animation_rate_fps = 10
+		looping = yes
+		play_on_show = yes
+		pause_on_loop = 0.0
+	}
+	frameAnimatedSpriteType = {
+		name = "GFX_GFL_load_2"
+		texturefile = "gfx/loadingscreens/load_gfl_2.png"
+		noOfFrames = 20
+		animation_rate_fps = 10
+		looping = yes
+		play_on_show = yes
+		pause_on_loop = 0.0
+	}
+	frameAnimatedSpriteType = {
+		name = "GFX_GFL_load_3"
+		texturefile = "gfx/loadingscreens/load_gfl_3.png"
+		noOfFrames = 20
+		animation_rate_fps = 10
+		looping = yes
+		play_on_show = yes
+		pause_on_loop = 0.0
+	}
+	frameAnimatedSpriteType = {
+		name = "GFX_GFL_load_4"
+		texturefile = "gfx/loadingscreens/load_gfl_4.png"
+		noOfFrames = 20
+		animation_rate_fps = 10
+		looping = yes
+		play_on_show = yes
+		pause_on_loop = 0.0
+	}
+}

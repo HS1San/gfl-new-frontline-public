@@ -1,0 +1,70 @@
+PRD_has_neighboring_faction_base = {
+	custom_trigger_tooltip = {
+		tooltip = PRD_has_neighboring_faction_base_tt
+		if = {
+			limit = {
+				check_variable = { temp_state = 863 }
+			}
+			581 = {
+				any_neighbor_state = {
+					check_variable = { PRD_jefuty_insurgency_faction_base = PREV.PREV.temp_faction }
+				}
+			}
+		}
+		else_if = {
+			limit = {
+				var:temp_state = {
+					NOT = { state = 863 }
+					any_neighbor_state = { state = 581 }
+				}
+			}
+			OR = {
+				863 = {
+					check_variable = { PRD_jefuty_insurgency_faction_base = PREV.temp_faction }
+				}
+				var:temp_state = {
+					any_neighbor_state = {
+						check_variable = { PRD_jefuty_insurgency_faction_base = PREV.PREV.temp_faction }
+					}
+				}
+			}
+		}
+		else = {
+			var:temp_state = {
+				any_neighbor_state = {
+					check_variable = { PRD_jefuty_insurgency_faction_base = PREV.PREV.temp_faction }
+				}
+			}
+		}
+	}
+}
+
+PRD_jefuty_insurgency_base_less_than = {
+	custom_trigger_tooltip = {
+		tooltip = PRD_jefuty_insurgency_base_less_than_tt
+		check_variable = { temp_faction:PRD_jefuty_insurgency_base < temp_value }
+	}
+}
+
+PRD_jefuty_insurgency_total_strength_less_than = {
+	custom_trigger_tooltip = {
+		tooltip = PRD_jefuty_insurgency_total_strength_less_than_tt
+		check_variable = { temp_faction:PRD_jefuty_insurgency_total_strength < temp_value }
+	}
+}
+
+PRD_relic_component_less_than = {
+	custom_trigger_tooltip = {
+		tooltip = PRD_relic_component_less_than_tt
+		check_variable = { PRD_relic_component < temp_value }
+	}
+}
+
+PRD_relic_component_at_least = {
+	custom_trigger_tooltip = {
+		tooltip = PRD_relic_component_at_least_tt
+		NOT = {
+			check_variable = { PRD_relic_component < temp_value }
+		}
+	}
+}

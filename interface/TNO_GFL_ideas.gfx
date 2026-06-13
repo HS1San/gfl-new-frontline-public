@@ -1,0 +1,79 @@
+spriteTypes = {
+	## National Spirits ##
+
+	# GAK
+	spriteType = {
+		name = "GFX_idea_GAK_where_is_everyone1"
+		texturefile = "gfx/interface/ideas/national_spirits/idea_GAK_where_is_everyone1.png"
+	}
+	spriteType = {
+		name = "GFX_idea_GAK_nothing_to_spare_T1"
+		texturefile = "gfx/interface/ideas/national_spirits/idea_GAK_nothing_to_spare_T1.png"
+	}
+	spriteType = {
+		name = "GFX_idea_GAK_where_is_IOP"
+		texturefile = "gfx/interface/ideas/national_spirits/idea_GAK_where_is_IOP.png"
+	}
+	spriteType = {
+		name = "GFX_idea_GAK_a_foggy_future"
+		texturefile = "gfx/interface/ideas/national_spirits/idea_GAK_a_foggy_future.png"
+	}
+	spriteType = {
+		name = "GFX_idea_GAK_where_is_everyone2"
+		texturefile = "gfx/interface/ideas/national_spirits/idea_GAK_where_is_everyone2.png"
+	}
+	spriteType = {
+		name = "GFX_idea_GAK_where_is_everyone3"
+		texturefile = "gfx/interface/ideas/national_spirits/idea_GAK_where_is_everyone3.png"
+	}
+	spriteType = {
+		name = "GFX_idea_GAK_nothing_to_spare_T2"
+		texturefile = "gfx/interface/ideas/national_spirits/idea_GAK_nothing_to_spare_T2.png"
+	}
+	spriteType = {
+		name = "GFX_idea_GAK_nothing_to_spare_T3"
+		texturefile = "gfx/interface/ideas/national_spirits/idea_GAK_nothing_to_spare_T3.png"
+	}
+	spriteType = {
+		name = "GFX_idea_GAK_IOP_reintegrated"
+		texturefile = "gfx/interface/ideas/national_spirits/idea_GAK_IOP_reintegrated.png"
+	}
+	spriteType = {
+		name = "GFX_idea_GAK_dope_and_beer"
+		texturefile = "gfx/interface/ideas/national_spirits/idea_GAK_dope_and_beer.png"
+	}
+	spriteType = {
+		name = "GFX_idea_GAK_AR_Team_Sabotage"
+		texturefile = "gfx/interface/ideas/national_spirits/idea_GAK_AR_squad.png"
+	}
+	spriteType = {
+		name = "GFX_idea_GAK_lyons_roar"
+		texturefile = "gfx/interface/ideas/national_spirits/idea_GAK_lyons_roar.png"
+	}
+	spriteType = {
+		name = "GFX_idea_GAK_merc_with_a_state"
+		texturefile = "gfx/interface/ideas/national_spirits/idea_GAK_merc_with_a_state.png"
+	}
+	spriteType = {
+		name = "GFX_idea_GAK_404_Sabotage"
+		texturefile = "gfx/interface/ideas/national_spirits/idea_GAK_404_squad.png"
+	}
+	spriteType = {
+		name = "GFX_idea_GAK_DEFY_Boost"
+		texturefile = "gfx/interface/ideas/national_spirits/idea_GAK_defy_team.png"
+	}
+	spriteType = {
+		name = "GFX_idea_GAK_gifts_from_the_sky"
+		texturefile = "gfx/interface/ideas/national_spirits/idea_GAK_gifts_from_the_sky.png"
+	}
+
+	# PRD
+	spriteType = {
+		name = "GFX_idea_PRD_collapse_technology_research"
+		texturefile = "gfx/interface/ideas/national_spirits/idea_PRD_collapse_technology_research.png"
+	}
+	spriteType = {
+		name = "GFX_idea_PRD_army_of_fear"
+		texturefile = "gfx/interface/ideas/national_spirits/idea_PRD_army_of_fear.png"
+	}
+}

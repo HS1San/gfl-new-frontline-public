@@ -1,0 +1,371 @@
+guiTypes = {
+	containerWindowType = {
+		name = "GAK_war_for_the_company_container"
+		position = { x = 0 y = 0 }
+		size = { width = 525 height = 550 }
+
+		iconType = {
+			name = "GAK_war_for_the_company_info"
+			position = { x = 440 y = 22 }
+			spriteType = GFX_BRA_info_button
+			pdx_tooltip = GAK_war_for_the_company_info_tt
+		}
+		iconType = {
+			name = "GAK_war_for_the_company_griffin"
+			position = { x = 75 y = 25 }
+			spriteType = GFX_GAK_war_for_the_company_griffin
+		}
+		iconType = {
+			name = "GAK_war_for_the_company_kryuger"
+			position = { x = 275 y = 25 }
+			spriteType = GFX_GAK_war_for_the_company_kryuger
+		}
+		iconType = {
+			name = "GAK_war_for_the_company_bar"
+			position = { x = 27 y = 266 }
+			spriteType = GFX_GAK_war_for_the_company_bar
+		}
+		iconType = {
+			name = "GAK_war_for_the_company_bar_frame"
+			position = { x = 25 y = 265 }
+			spriteType = GFX_NOV_Election_GUI_Bar_Frame
+			pdx_tooltip = GAK_war_for_the_company_bar_tt
+		}
+		iconType = {
+			name = "GAK_war_for_the_company_bar_tick"
+			position = { x = 0 y = 0 }
+			spriteType = GFX_NOV_Election_GUI_Bar_Tick
+		}
+		instantTextboxType = {
+			name = "GAK_war_for_the_company_griffin_text"
+			position = { x = 24 y = 300 }
+			font = aldrich_18_outline
+			text = GAK_griffin_lyons
+			maxWidth = 300
+			format = left
+			alwaystransparent = yes
+		}
+		instantTextboxType = {
+			name = "GAK_war_for_the_company_kryuger_text"
+			position = { x = 178 y = 300 }
+			font = aldrich_18_outline
+			text = GAK_berezovich_kryuger
+			maxWidth = 300
+			format = right
+			alwaystransparent = yes
+		}
+		instantTextBoxType = {
+			name = "GAK_war_for_the_company_status"
+			position = { x = 0 y = 340 }
+			font = aldrich_24_outline
+			text = GAK_war_for_the_company_status
+			maxWidth = 500
+			format = center
+		}
+		instantTextBoxType = {
+			name = "GAK_war_for_the_company_description"
+			position = { x = 15 y = 380 }
+			font = aldrich_18_outline
+			text = GAK_war_for_the_company_description
+			maxWidth = 475
+			format = left
+		}
+	}
+
+	containerWindowType = {
+		name = "GAK_iop_manufacturing_container"
+		position = { x = 0 y = 0 }
+		size = { width = 525 height = 700 }
+
+		iconType = {
+			name = "GAK_iop_manufacturing_logo"
+			position = { x = 100 y = 0 }
+			spriteType = GFX_GAK_iop_manufacturing_iop_logo
+		}
+
+		containerWindowType = {
+			name = "GAK_iop_manufacturing_research_container"
+			position = { x = 0 y = 250 }
+
+			buttonType = {
+				name = "GAK_iop_manufacturing_research_select_button"
+				position = { x = -5 y = 0 }
+				spriteType = GFX_research_line_bg
+				clicksound = click_default
+				pdx_tooltip = GAK_iop_manufacturing_research_select_button_tt
+				pdx_tooltip_delayed = GAK_iop_manufacturing_research_select_button_tt_delayed
+			}
+			iconType = {
+				name = "GAK_iop_manufacturing_technology"
+				position = { x = 252 y = 64 }
+				spriteType = GFX_GAK_iop_manufacturing_tech_1
+				centerposition = yes
+				alwaystransparent = yes
+			}
+			instantTextboxType = {
+				name = "GAK_iop_manufacturing_technology_title"
+				position = { x = 5 y = 10 }
+				font = aldrich_20_outline
+				text = GAK_iop_manufacturing_technology_title
+				maxWidth = 130
+				maxHeight = 30
+				format = left
+			}
+			instantTextboxType = {
+				name = "GAK_iop_manufacturing_technology_eta"
+				position = { x = 367 y = 97 }
+				font = aldrich_24_outline
+				text = GAK_iop_manufacturing_technology_eta
+				maxWidth = 125
+				maxHeight = 20
+				format = right
+			}
+			iconType = {
+				name = "GAK_iop_manufacturing_research_progressbar_frame"
+				position = { x = 10 y = 123 }
+				spriteType = GFX_research_progressbar_frame
+			}
+			iconType = {
+				name = "GAK_iop_manufacturing_research_progressbar"
+				position = { x = 10 y = 125 }
+				spriteType = Gfx_research_progressbar
+			}
+		}
+
+		containerWindowType = {
+			name = "GAK_iop_manufacturing_production_container"
+			position = { x = 0 y = 400 }
+
+			instantTextboxType = {
+				name = "GAK_iop_manufacturing_production_title"
+				position = { x = 0 y = 0 }
+				font = aldrich_36_outline
+				text = GAK_iop_manufacturing_production_title
+				maxWidth = 500
+				format = center
+			}
+
+			containerWindowType = {
+				name = "GAK_iop_manufacturing_production_product_container"
+				position = { x = 0 y = 50 }
+				size = { width = 500 height = 175 }
+				horizontalScrollbar = bottom_horizontal_slider
+
+				background = {
+					name = "Background"
+				}
+
+				gridboxType = {
+					name = "GAK_iop_manufacturing_production_product_grid"
+					position = { x = 0 y = 0 }
+					slotsize = { width = 170 height = 125 }
+					add_horizontal = yes
+					format = UPPER_LEFT
+				}
+			}
+
+			buttonType = {
+				name = "GAK_iop_manufacturing_production_purchase_title_box"
+				position = { x = 110 y = 220 }
+				size = { x = 257 y = 28 }
+				quadTextureSprite = GFX_crt_1b_tile
+				alwaystransparent = yes
+			}
+			instantTextboxType = {
+				name = "GAK_iop_manufacturing_production_purchase_title"
+				position = { x = 113 y = 223 }
+				font = aldrich_24_outline
+				text = GAK_iop_manufacturing_production_purchase_title
+				maxWidth = 254
+				maxheight = 24
+				format = left
+			}
+			instantTextboxType = {
+				name = "GAK_iop_manufacturing_production_purchase_title_amount"
+				position = { x = 109 y = 223 }
+				font = aldrich_24_outline
+				text = GAK_iop_manufacturing_production_purchase_title_amount
+				maxWidth = 254
+				maxheight = 24
+				format = right
+			}
+			buttonType = {
+				name = "GAK_iop_manufacturing_production_purchase_subtract_button"
+				position = { x = 114 y = 251 }
+				spriteType = GFX_reserves_button_minus
+				pdx_tooltip = GAK_iop_manufacturing_production_purchase_subtract_button_tt
+			}
+			iconType = {
+				name = "GAK_iop_manufacturing_production_purchase_bg"
+				position = { x = 148 y = 251 }
+				spriteType = GFX_reserves_entrycontainer
+			}
+			instantTextboxType = {
+				name = "GAK_iop_manufacturing_production_purchase_amount"
+				position = { x = 185 y = 253 }
+				font = aldrich_22_outline
+				text = GAK_iop_manufacturing_production_purchase_amount
+				maxWidth = 108
+				maxheight = 22
+				format = center
+			}
+			buttonType = {
+				name = "GAK_iop_manufacturing_production_purchase_add_button"
+				position = { x = 331 y = 251 }
+				spriteType = GFX_reserves_button_plus
+				pdx_tooltip = GAK_iop_manufacturing_production_purchase_add_button_tt 
+			}
+			buttonType = {
+				name = "GAK_iop_manufacturing_production_purchase_button"
+				position = { x = 114 y = 280 }
+				spriteType = GFX_wt_activate
+				font = aldrich_24_outline
+				text = GAK_iop_manufacturing_production_purchase_button_text
+				pdx_tooltip = GAK_iop_manufacturing_production_purchase_button_tt 
+			}
+		}
+	}
+
+	containerWindowType = {
+		name = "GAK_iop_manufacturing_production_product_entry"
+
+		iconType = {
+			name = "GAK_iop_manufacturing_production_product_bg"
+			position = { x = 0 y = 0 }
+			spriteType = GFX_GAK_iop_manufacturing_production_product_box
+		}
+		buttonType = {
+			name = "GAK_iop_manufacturing_production_product_button"
+			position = { x = 18 y = -2 }
+			spriteType = GFX_GAK_iop_manufacturing_production_product_logo_1
+			pdx_tooltip = GAK_iop_manufacturing_production_product_button_tt
+			pdx_tooltip_delayed = GAK_iop_manufacturing_production_product_button_tt_delayed
+		}
+		instantTextboxType = {
+			name = "GAK_iop_manufacturing_production_product_count_text"
+			position = { x = 10 y = 123 }
+			font = aldrich_18_outline
+			text = GAK_iop_manufacturing_production_product_count_text
+			maxWidth = 130
+			format = center
+			pdx_tooltip = GAK_iop_manufacturing_production_product_count_text_tt
+		}
+	}
+
+	containerWindowType = {
+		name = "GAK_iop_manufacturing_research_container"
+		position = { x = 550 y = 150 }
+		size = { width = 300 height = 500 }
+		moveable = yes
+
+		background = {
+			name = "Background"
+			spriteType = GFX_tiled_bg
+		}
+
+		buttonType = {
+			name = "GAK_iop_manufacturing_research_close_button"
+			position = { x = 268 y = 2 }
+			spriteType = GFX_tno_close_button
+			shortcut = "ESCAPE"
+			clicksound = click_close
+			pdx_tooltip = "CLOSE"
+		}
+
+		instantTextboxType = {
+			name = "GAK_iop_manufacturing_research_title"
+			position = { x = 0 y = 30 }
+			font = aldrich_36_outline
+			text = GAK_iop_manufacturing_research_title
+			maxWidth = 300
+			format = center
+		}
+
+		containerWindowType = {
+			name = "GAK_iop_manufacturing_tech_research_container"
+			position = { x = -10 y = 85 }
+			size = { width = 300 height = 400 }
+			verticalScrollbar = "right_vertical_slider"
+
+			background = {
+				name = "Background"
+			}
+
+			gridboxType = {
+				name = "GAK_iop_manufacturing_tech_research_grid"
+				position = { x = 155 y = 0 }
+				slotsize = { width = 250 height = 125 }
+				add_horizontal = no
+			}
+		}
+	}
+
+	containerWindowType = {
+		name = "GAK_iop_manufacturing_tech_research_entry"
+
+		iconType = {
+			name = "GAK_iop_manufacturing_tech_research_bg"
+			position = { x = 0 y = 0 }
+			spriteType = GFX_technology_researched_item_bg
+		}
+		buttonType = {
+			name = "GAK_iop_manufacturing_tech_research_button"
+			position = { x = 0 y = 0 }
+			spriteType = GFX_GAK_iop_manufacturing_tech_1
+			pdx_tooltip = GAK_iop_manufacturing_tech_research_button_tt
+			pdx_tooltip_delayed = GAK_iop_manufacturing_tech_research_button_tt_delayed
+		}
+	}
+
+	containerWindowType = {
+		name = "GAK_iop_manufacturing_research_completed_container"
+		position = { x = -225 y = -160 }
+		size = { width = 500 height = 260 }
+		fade_time = 200
+		fade_type = linear
+		show_sound = research_complete
+		hide_sound = menu_close_window
+		orientation = center
+		moveable = yes
+
+		background = {
+			name = "Background"
+			quadTextureSprite = GFX_tiled_bg
+		}
+
+		instantTextBoxType = {
+			name = "GAK_iop_manufacturing_research_completed_title"
+			position = { x = 0 y = 15 }
+			font = aldrich_36_outline
+			text = GAK_iop_manufacturing_research_completed_title
+			format = center
+			maxWidth = 500
+			maxHeight = 24
+		}
+		iconType = {
+			name = "GAK_iop_manufacturing_research_completed_icon"
+			position = { x = 246 y = 135 }
+			spriteType = GFX_GAK_iop_manufacturing_tech_1
+			centerposition = yes
+		}
+		instantTextBoxType = {
+			name = "GAK_iop_manufacturing_research_completed_name"
+			position = { x = 70 y = 48 }
+			font = aldrich_24_outline
+			text = "[GetGAKIOPManufacturingTechNameContext2]"
+			maxWidth = 360
+			maxHeight = 100
+			format = center
+		}
+		buttonType = {
+			name = "GAK_iop_manufacturing_research_completed_close_button"
+			position = { x = 195 y = 205}
+			spriteType = GFX_sort_button_100x29
+			buttonText = BUTTON_OK
+			buttonFont = aldrich_24_outline
+			shortcut = RETURN
+			clicksound = click_ok
+			frame = 1
+		}
+	}
+}
